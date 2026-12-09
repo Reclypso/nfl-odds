@@ -1,22 +1,103 @@
 {
  "parlays": [
-  {"id": "safer", "label": "Safer", "title": "Two big home favorites, just to win",
-   "legs": [["ten-det", "moneyline", "home"], ["nyg-sea", "moneyline", "home"]],
+  {
+   "id": "safer",
+   "label": "Safer",
+   "title": "Two big home favorites, just to win",
+   "legs": [
+    [
+     "ten-det",
+     "moneyline",
+     "home"
+    ],
+    [
+     "nyg-sea",
+     "moneyline",
+     "home"
+    ]
+   ],
    "why": "Both teams only need to win, not cover a spread. ESPN's Matchup Predictor rates each as a strong favorite.",
-   "risk": "Small payout. One upset loses the whole bet, and Detroit is missing tackle Penei Sewell."},
-  {"id": "medium", "label": "Medium", "title": "Three spread picks where the model and the money agree",
-   "legs": [["tb-bal", "spread", "away"], ["den-nyj", "spread", "away"], ["ind-phi", "spread", "away"]],
+   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell and its price got more expensive today (-490 to -542)."
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "title": "Three spread picks where the model and the money agree",
+   "legs": [
+    [
+     "tb-bal",
+     "spread",
+     "away"
+    ],
+    [
+     "den-nyj",
+     "spread",
+     "away"
+    ],
+    [
+     "ind-phi",
+     "spread",
+     "away"
+    ]
+   ],
    "why": "Tampa Bay and Indianapolis get points even though ESPN's model gives them a real chance to win outright. Denver has been one of the best teams against the spread this year.",
-   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot."},
-  {"id": "longshot", "label": "Longshot", "title": "Three underdogs to win outright",
-   "legs": [["tb-bal", "moneyline", "away"], ["ind-phi", "moneyline", "away"], ["lac-lv", "moneyline", "away"]],
+   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot."
+  },
+  {
+   "id": "longshot",
+   "label": "Longshot",
+   "title": "Three underdogs to win outright",
+   "legs": [
+    [
+     "tb-bal",
+     "moneyline",
+     "away"
+    ],
+    [
+     "ind-phi",
+     "moneyline",
+     "away"
+    ],
+    [
+     "lac-lv",
+     "moneyline",
+     "away"
+    ]
+   ],
    "why": "All three are underdogs at the sportsbook, but ESPN's model rates each as a toss-up or better.",
-   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season."}
+   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season."
+  }
  ],
  "teasers": [
-  {"id": "teaser-favs", "label": "Favorites teaser", "legs": [["ten-det", "home"], ["nyg-sea", "home"]],
-   "why": "Moves two home favorites from needing a win by more than a touchdown to needing a win by just a point or two."},
-  {"id": "teaser-dogs", "label": "Underdogs teaser", "legs": [["tb-bal", "away"], ["ind-phi", "away"]],
-   "why": "Moves two small underdogs up through the two most common winning margins in the NFL, 3 and 7 points."}
+  {
+   "id": "teaser-favs",
+   "label": "Favorites teaser",
+   "legs": [
+    [
+     "no-car",
+     "home"
+    ],
+    [
+     "nyg-sea",
+     "home"
+    ]
+   ],
+   "why": "Moves two home favorites down through the most common winning margins: the Panthers from -5.5 to about a pick'em and the Seahawks from -7 to -1. (The Lions were dropped from this teaser after their spread jumped to -9.5, where 6 points no longer gets under a field goal.)"
+  },
+  {
+   "id": "teaser-dogs",
+   "label": "Underdogs teaser",
+   "legs": [
+    [
+     "tb-bal",
+     "away"
+    ],
+    [
+     "ind-phi",
+     "away"
+    ]
+   ],
+   "why": "Moves two small underdogs up through the two most common winning margins in the NFL, 3 and 7 points."
+  }
  ]
 }
