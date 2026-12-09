@@ -12,8 +12,8 @@ data/raw/espn_props.json
 data/raw/*.big.json
 screenshots/phone_full.png
 # owner's local refresh harness and its run files (kept out of the public site)
-refresh.sh
-REFRESH_PROMPT.md
+/refresh.sh
+/REFRESH_PROMPT.md
 refresh.jsonl
 refresh.err
 refresh_summary.md
