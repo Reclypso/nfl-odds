@@ -1,0 +1,21 @@
+# build harness files (not part of the site)
+build.jsonl
+build.err
+build.pid
+build.start
+run_build.sh
+PROMPT.md
+DONE
+__pycache__/
+# raw pulls over 2 MB stay local
+data/raw/espn_props.json
+data/raw/*.big.json
+screenshots/phone_full.png
+# owner's local refresh harness and its run files (kept out of the public site)
+refresh.sh
+REFRESH_PROMPT.md
+refresh.jsonl
+refresh.err
+refresh_summary.md
+last_refresh.md
+REFRESH_DONE

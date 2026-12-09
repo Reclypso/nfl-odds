@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL Odds Board | This week's lines, parlays and news in plain English</title>
+<meta name="description" content="This week's NFL point spreads, moneylines, totals, best prices by sportsbook, parlay ideas and the news moving the odds. Plain English, large print.">
+<meta name="theme-color" content="#0a1222">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1222'/%3E%3Cellipse cx='32' cy='32' rx='23' ry='14' fill='%23b5651d' transform='rotate(-35 32 32)'/%3E%3Cpath d='M22 39 L42 25 M28 31l4 5 M32 28l4 5 M36 25l4 5' stroke='%23fff' stroke-width='3' stroke-linecap='round' transform='translate(0 0)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#games">Skip to this week's games</a>
+
+<div class="updated-bar" role="status">
+  <span class="live-dot" aria-hidden="true"></span>
+  <span>Last updated: <strong id="updated">loading…</strong></span>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="46" height="46"><ellipse cx="32" cy="32" rx="25" ry="15" fill="#b5651d" transform="rotate(-35 32 32)"/><path d="M21 40 43 24M27 31l4 5M31.500 28l4 5M36 25l4 5" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+      </span>
+      <div>
+        <h1>NFL Odds Board</h1>
+        <p class="tagline" id="weekline">This week's lines in plain English</p>
+      </div>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Main">
+    <div class="wrap nav-in">
+      <a href="#games">Games</a>
+      <a href="#parlays">Parlays</a>
+      <a href="#news">What's Moving the Odds</a>
+      <a href="#howto">How Bets Work</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div id="loaderror" class="notice error" hidden></div>
+
+  <section id="games" aria-labelledby="games-h">
+    <div class="section-head">
+      <h2 id="games-h">This Week's Games</h2>
+      <p class="lede" id="games-lede">Loading the latest lines…</p>
+    </div>
+
+    <div class="legend" aria-label="Quick guide to the three main bets">
+      <div class="legend-item"><h3>Spread</h3><p>The favorite (minus number) must win by <strong>more</strong> than that number. The underdog (plus number) can lose by less than it, or win, and your bet still wins.</p></div>
+      <div class="legend-item"><h3>To win (moneyline)</h3><p>Just pick the winner. A <strong>minus</strong> price is the favorite and pays less. A <strong>plus</strong> price is the underdog and pays more.</p></div>
+      <div class="legend-item"><h3>Total (over/under)</h3><p>Both teams' points added together. Bet <strong>over</strong> if you expect more points than the number, <strong>under</strong> if fewer.</p></div>
+    </div>
+
+    <div class="filters" role="group" aria-label="Show games by day" id="filters"></div>
+    <p class="hint">Tip: tap any price to add it to the <a href="#calc">parlay calculator</a>.</p>
+    <div class="cards" id="cards" aria-live="polite"></div>
+  </section>
+
+  <section id="parlays" aria-labelledby="parlays-h">
+    <div class="section-head">
+      <h2 id="parlays-h">Parlays</h2>
+      <p class="lede">A <strong>parlay</strong> joins two or more bets into one. Every pick must win for the parlay to pay. The payout is bigger, but so is the risk. These are ideas for research, not predictions.</p>
+    </div>
+    <div class="parlay-grid" id="parlaylist"></div>
+
+    <div class="calc" id="calc" aria-labelledby="calc-h">
+      <h3 id="calc-h">Parlay calculator</h3>
+      <p>Tap prices on the game cards above to add picks, or type odds below. Then enter how much you want to bet.</p>
+      <div id="calclegs" class="calc-legs"></div>
+      <div class="calc-row">
+        <label for="manualodds">Add your own odds (like -110 or +150)</label>
+        <div class="calc-inline">
+          <input id="manualodds" inputmode="text" autocomplete="off" placeholder="-110" aria-describedby="manualerr">
+          <button type="button" class="btn" id="manualadd">Add pick</button>
+        </div>
+        <p id="manualerr" class="field-error" role="alert"></p>
+      </div>
+      <div class="calc-row">
+        <label for="stake">Amount to bet ($)</label>
+        <div class="calc-inline">
+          <input id="stake" type="number" inputmode="decimal" min="1" step="1" value="10">
+          <button type="button" class="btn ghost" data-stake="10">$10</button>
+          <button type="button" class="btn ghost" data-stake="25">$25</button>
+          <button type="button" class="btn ghost" data-stake="100">$100</button>
+        </div>
+      </div>
+      <div class="calc-result" id="calcresult" aria-live="polite"></div>
+      <button type="button" class="btn ghost" id="calcclear">Clear all picks</button>
+    </div>
+
+    <div class="teasers">
+      <h3>Teasers</h3>
+      <p>A <strong>teaser</strong> is a parlay where the sportsbook moves every spread in your favor, usually by 6 points in football. In exchange, the payout is smaller than a normal parlay. All legs must still win.</p>
+      <div class="parlay-grid" id="teaserlist"></div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-h">
+    <div class="section-head">
+      <h2 id="news-h">What's Moving the Odds</h2>
+      <p class="lede">Injuries, quarterback changes, weather and betting trends that push the lines around. Newest first.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Show news by type" id="newsfilters"></div>
+    <div class="news-game">
+      <label for="newsgame">Show news for</label>
+      <select id="newsgame"><option value="">All games</option></select>
+    </div>
+    <div id="newslist" class="newslist" aria-live="polite"></div>
+    <button type="button" class="btn ghost wide" id="newsmore" hidden>Show more news</button>
+  </section>
+
+  <section id="howto" aria-labelledby="howto-h">
+    <div class="section-head">
+      <h2 id="howto-h">How Bets Work</h2>
+      <p class="lede">Short, plain-English explanations of every bet on this page.</p>
+    </div>
+
+    <div class="odds-explain">
+      <h3>How to read odds like −110 and +150</h3>
+      <div class="odds-two">
+        <div class="odds-box">
+          <div class="odds-big">−110</div>
+          <p>A <strong>minus</strong> number is how much you must bet to win $100.</p>
+          <ul><li>Bet <strong>$10</strong>, win <strong>$9.09</strong></li><li>Bet <strong>$100</strong>, win <strong>$90.91</strong></li></ul>
+        </div>
+        <div class="odds-box">
+          <div class="odds-big">+150</div>
+          <p>A <strong>plus</strong> number is how much you win on a $100 bet.</p>
+          <ul><li>Bet <strong>$10</strong>, win <strong>$15</strong></li><li>Bet <strong>$100</strong>, win <strong>$150</strong></li></ul>
+        </div>
+      </div>
+      <p>When you win, you also get your original bet back. Minus means favorite, plus means underdog.</p>
+    </div>
+
+    <div class="howto-grid">
+      <article><h3>Spread</h3><p>The favorite must win by <strong>more</strong> than this number. The underdog can lose by less than this and still win the bet. Example: at −4.5 the favorite must win by 5 or more.</p></article>
+      <article><h3>Moneyline</h3><p>A bet on who wins the game, with no points involved. Favorites pay less (−226), underdogs pay more (+188).</p></article>
+      <article><h3>Total (Over/Under)</h3><p>A bet on the combined score of both teams. If the total is 43.5, the over wins with 44 or more points and the under wins with 43 or fewer.</p></article>
+      <article><h3>First-half lines</h3><p>The same three bets (spread, moneyline, total), but only the score at halftime counts. The second half does not matter.</p></article>
+      <article><h3>Team totals</h3><p>An over/under on the points scored by <strong>one</strong> team only, no matter what the other team does.</p></article>
+      <article><h3>Player props</h3><p>Bets on one player's numbers, such as a quarterback's passing yards (over or under a number) or whether a player scores a touchdown at any time in the game.</p></article>
+      <article><h3>Parlay</h3><p>Two or more bets joined into one ticket. Every pick must win. One miss and the whole parlay loses. Bigger payout, harder to hit.</p></article>
+      <article><h3>Teaser</h3><p>A parlay where every spread is moved in your favor (usually 6 points). Easier to win each leg, but the payout is smaller.</p></article>
+      <article><h3>Best price</h3><p>Sportsbooks post slightly different numbers. Getting +3 instead of +2.5, or −105 instead of −115, costs nothing and adds up over time. We mark the best price with a ★.</p></article>
+      <article><h3>Bets % vs. money %</h3><p>"Bets" is the share of tickets on a side. "Money" is the share of dollars. If money is much higher than bets, the bigger bettors are on that side.</p></article>
+    </div>
+  </section>
+
+  <section id="sources" aria-labelledby="sources-h">
+    <div class="section-head"><h2 id="sources-h">Sources</h2>
+      <p class="lede">Every number on this page was pulled from the sources below. If a line could not be found, the page says "Not available" instead of guessing.</p></div>
+    <ul class="sources" id="sourcelist"></ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-main">Research only, not guarantees. 21+. Bet responsibly. If gambling is a problem, call <a href="tel:18004262537">1-800-GAMBLER</a>.</p>
+    <p class="foot-sub">Lines change often. Always check the price at your sportsbook before you bet. All times Pacific.</p>
+  </div>
+</footer>
+
+<a class="slipbar" id="slipbar" href="#calc" hidden></a>
+<script src="assets/app.js"></script>
+</body>
+</html>
