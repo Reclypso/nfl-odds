@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-08T18:01:44-08:00",
-  "updated_at_pt": "Tuesday, December 8, 2026 at 6:01 PM PT",
+  "updated_at": "2026-12-08T18:13:51-08:00",
+  "updated_at_pt": "Tuesday, December 8, 2026 at 6:13 PM PT",
   "season": 2026,
   "week": 14,
   "week_label": "Week 14",
@@ -50,11 +50,11 @@
    }
   ],
   "pulled_at": {
-   "espn_scoreboard": "2026-12-08T18:01:41-08:00",
-   "espn_odds": "2026-12-08T18:01:43-08:00",
-   "action_network": "2026-12-08T18:01:44-08:00",
-   "open_meteo": "2026-12-08T18:01:48-08:00",
-   "espn_injuries": "2026-12-08T18:01:48-08:00"
+   "espn_scoreboard": "2026-12-08T18:13:50-08:00",
+   "espn_odds": "2026-12-08T18:13:51-08:00",
+   "action_network": "2026-12-08T18:13:51-08:00",
+   "open_meteo": "2026-12-08T18:13:54-08:00",
+   "espn_injuries": "2026-12-08T18:13:55-08:00"
   }
  },
  "games": [
@@ -461,7 +461,7 @@
      "under_tickets": 20,
      "under_money": 21
     },
-    "sample_bets": 6230,
+    "sample_bets": 6290,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -520,8 +520,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 174,
-     "home": -209,
+     "away": 172,
+     "home": -206,
      "book": "DraftKings"
     },
     "total": {
@@ -556,8 +556,8 @@
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 160,
-      "home": -195,
+      "away": 158,
+      "home": -194,
       "book": "DraftKings"
      },
      "total": {
@@ -574,9 +574,9 @@
       "player": "Andy Dalton",
       "pos": "QB",
       "team": "ATL",
-      "line": 192.5,
-      "over": -111,
-      "under": -113,
+      "line": 191.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -690,8 +690,8 @@
       }
      },
      "moneyline": {
-      "away": 174,
-      "home": -209
+      "away": 172,
+      "home": -206
      },
      "total": {
       "line": 36.5,
@@ -734,7 +734,7 @@
       }
      },
      "moneyline": {
-      "away": 175,
+      "away": 170,
       "home": -210
      },
      "total": {
@@ -873,7 +873,7 @@
      "under_tickets": 19,
      "under_money": 15
     },
-    "sample_bets": 2766,
+    "sample_bets": 2807,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -1274,7 +1274,7 @@
      "under_tickets": 20,
      "under_money": 35
     },
-    "sample_bets": 2696,
+    "sample_bets": 2701,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -1686,7 +1686,7 @@
      "under_tickets": 20,
      "under_money": 24
     },
-    "sample_bets": 5730,
+    "sample_bets": 5755,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2087,7 +2087,7 @@
      "under_tickets": 26,
      "under_money": 30
     },
-    "sample_bets": 2448,
+    "sample_bets": 2468,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2488,7 +2488,7 @@
      "under_tickets": 22,
      "under_money": 19
     },
-    "sample_bets": 4427,
+    "sample_bets": 4498,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2547,8 +2547,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 204,
-     "home": -247,
+     "away": 206,
+     "home": -249,
      "book": "DraftKings"
     },
     "total": {
@@ -2583,8 +2583,8 @@
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 169,
-      "home": -207,
+      "away": 170,
+      "home": -210,
       "book": "DraftKings"
      },
      "total": {
@@ -2678,7 +2678,7 @@
       "pos": "WR",
       "team": "NO",
       "line": null,
-      "odds": 250,
+      "odds": 255,
       "book": "DraftKings"
      },
      {
@@ -2688,7 +2688,7 @@
       "pos": "RB",
       "team": "CAR",
       "line": null,
-      "odds": -220,
+      "odds": -225,
       "book": "DraftKings"
      },
      {
@@ -2717,8 +2717,8 @@
       }
      },
      "moneyline": {
-      "away": 204,
-      "home": -247
+      "away": 206,
+      "home": -249
      },
      "total": {
       "line": 45.5,
@@ -2900,7 +2900,7 @@
      "under_tickets": 29,
      "under_money": 28
     },
-    "sample_bets": 2357,
+    "sample_bets": 2367,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -3312,7 +3312,7 @@
      "under_tickets": 28,
      "under_money": 33
     },
-    "sample_bets": 2398,
+    "sample_bets": 2413,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -3720,7 +3720,7 @@
      "under_tickets": 44,
      "under_money": 47
     },
-    "sample_bets": 4564,
+    "sample_bets": 4599,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -3985,7 +3985,7 @@
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -115
+       "odds": -118
       },
       "home": {
        "line": 2.5,
@@ -3994,7 +3994,7 @@
      },
      "moneyline": {
       "away": -145,
-      "home": 120
+      "home": 125
      },
      "total": {
       "line": 47.5,
@@ -4132,7 +4132,7 @@
      "under_tickets": 33,
      "under_money": 21
     },
-    "sample_bets": 5235,
+    "sample_bets": 5275,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -4849,16 +4849,16 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -116
+       "odds": -120
       },
       "home": {
        "line": -6.5,
-       "odds": -104
+       "odds": 100
       }
      },
      "moneyline": {
-      "away": 230,
-      "home": -280
+      "away": 225,
+      "home": -275
      },
      "total": {
       "line": 46.5,
@@ -4952,7 +4952,7 @@
      "under_tickets": 27,
      "under_money": 24
     },
-    "sample_bets": 3710,
+    "sample_bets": 3781,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -5184,7 +5184,7 @@
      "spread": {
       "away": {
        "line": 7.0,
-       "odds": -108
+       "odds": -110
       },
       "home": {
        "line": -7.0,
@@ -5196,7 +5196,7 @@
       "home": -350
      },
      "total": {
-      "line": 40.5,
+      "line": 40.0,
       "over": -110,
       "under": -108
      }
@@ -5331,7 +5331,7 @@
      "under_tickets": 16,
      "under_money": 8
     },
-    "sample_bets": 2186,
+    "sample_bets": 2221,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -6122,7 +6122,7 @@
      "under_tickets": 20,
      "under_money": 34
     },
-    "sample_bets": 3226,
+    "sample_bets": 3271,
     "source": "Action Network tracked bets"
    },
    "predictor": {

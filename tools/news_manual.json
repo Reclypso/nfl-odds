@@ -2,6 +2,15 @@
  "_note": "Hand-written news items (injuries, QB status). tools/build_data.py merges these with auto-generated line-move, betting-split and weather items.",
  "items": [
   {
+   "game_id": "chi-mia",
+   "type": "Other",
+   "published_at": "2026-12-08T15:41-08:00",
+   "headline": "Bears waive former starting CB Tyrique Stevenson",
+   "summary": "Chicago cut the veteran cornerback on Tuesday after his playing time had already dropped. He was no longer a starter, so this should not move the Bears -16.5 line; it only thins the depth behind the starting corners.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson"
+  },
+  {
    "game_id": "min-ne",
    "type": "QB status",
    "published_at": "2026-12-07T08:40-08:00",
