@@ -2,13 +2,58 @@
  "_note": "Hand-written news items (injuries, QB status). tools/build_data.py merges these with auto-generated line-move, betting-split and weather items.",
  "items": [
   {
-   "game_id": "chi-mia",
+   "game_id": "league",
    "type": "Other",
-   "published_at": "2026-12-08T15:41-08:00",
-   "headline": "Bears waive former starting CB Tyrique Stevenson",
-   "summary": "Chicago cut the veteran cornerback on Tuesday after his playing time had already dropped. He was no longer a starter, so this should not move the Bears -16.5 line; it only thins the depth behind the starting corners.",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson"
+   "published_at": "2026-12-09T06:55-08:00",
+   "headline": "Wednesday morning: first full practice reports come out this afternoon",
+   "summary": "Most teams release their first official practice report late Wednesday. The lines for Bears-Dolphins, Texans-Commanders and Lions-Titans depend on players whose status is not settled (Malik Willis, Jayden Daniels, Jahmyr Gibbs), so re-check before you bet. Dallas and Arizona are on bye.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "kc-cin",
+   "type": "Line move",
+   "published_at": "2026-12-09T06:54-08:00",
+   "headline": "Chiefs at Bengals: total dropped overnight from 47.5 to 46.5 as the forecast turns windy and wet",
+   "summary": "The Cincinnati forecast now shows gusts up to 34 mph and a 75% chance of rain at kickoff, and the over/under fell a point. The spread stayed at Chiefs -2.5. Kansas City also designated CB L'Jarius Sneed (knee) to return from injured reserve on Tuesday, which would help its pass defense if he is activated.",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "game_id": "hou-wsh",
+   "type": "Line move",
+   "published_at": "2026-12-09T06:54-08:00",
+   "headline": "Texans at Commanders: spread moved overnight from Texans -2.5 to -3",
+   "summary": "DraftKings moved Houston to a full field-goal favorite (-118 on the Texans side) while Jayden Daniels' ankle status is still unsettled. Three is the most common winning margin in the NFL, so the half point matters: Commanders backers now get +3 instead of +2.5.",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "game_id": "min-ne",
+   "type": "Injury",
+   "published_at": "2026-12-08T16:34-08:00",
+   "headline": "Thursday night practice report: Vikings CB Isaiah Rodgers sat out, LB Blake Cashman limited",
+   "summary": "Rodgers (thigh) did not take part in Tuesday's walkthrough and Cashman (back) was limited; both are questionable, with Andrew Van Ginkel already out. WR Jordan Addison (thumb) was a full participant. The Patriots list CB Carlton Davis III and DT Christian Barmore (both knee) as questionable. The Vikings -4.5 line has not moved.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "chi-mia",
+   "type": "Injury",
+   "published_at": "2026-12-08T17:12-08:00",
+   "headline": "Dolphins put four more players on injured reserve, including TE Seydou Traore and CB Chris Johnson",
+   "summary": "Miami also shelved punter Bradley Pinion and DE Rodney McGraw on Tuesday. The roster keeps thinning for a team that is already a 16.5-point underdog, and the total dropped a point overnight, from 43.5 to 42.5.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "lar-sf",
+   "type": "Injury",
+   "published_at": "2026-12-08T15:22-08:00",
+   "headline": "49ers place S Malik Mustapha (forearm) on injured reserve",
+   "summary": "Mustapha will miss at least four games. That is one fewer regular in the 49ers' secondary against Matthew Stafford, though the 49ers -5.5 line did not move on the news.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "game_id": "min-ne",
@@ -69,7 +114,7 @@
    "type": "QB status",
    "published_at": "2026-12-07T11:20-08:00",
    "headline": "Dolphins QB Malik Willis to start practicing again, but may not be ready this week",
-   "summary": "Miami's coach said Willis will be designated to return from injured reserve but was unsure he is ready to play. No Dolphins passing-yards prop has been posted yet, a sign books are waiting to learn who starts.",
+   "summary": "Miami's coach said Willis will be designated to return from injured reserve but was unsure he is ready to play. DraftKings still has no Dolphins passing prop posted, and on Wednesday morning it had also taken down the Dolphins rushing and receiving props, a sign books are waiting to learn who starts.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -83,20 +128,11 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "den-nyj",
-   "type": "Injury",
-   "published_at": "2026-12-08T09:32-08:00",
-   "headline": "Jets WR Omar Cooper Jr. questionable (ankle) but back at practice",
-   "summary": "The Jets' coach said Cooper would practice Tuesday, a good sign for Sunday. Neither team has a major injury listed, so this line is mostly about the matchup.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
    "game_id": "hou-wsh",
    "type": "QB status",
    "published_at": "2026-12-07T12:07-08:00",
    "headline": "Commanders QB Jayden Daniels questionable: ankle MRI came back clean, he will practice",
-   "summary": "Daniels left last week's game early with a left ankle sprain. Books have not posted a Washington passing-yards prop yet, so they are still waiting. If he is ruled in, expect the Texans -2.5 line to shrink.",
+   "summary": "Daniels left last week's game early with a left ankle sprain. As of Wednesday morning DraftKings still has no Washington passing, rushing or receiving props posted, so it is waiting on his first practice. The spread ticked from Texans -2.5 to -3 overnight.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -104,8 +140,8 @@
    "game_id": "ind-phi",
    "type": "QB status",
    "published_at": "2026-12-07T14:11-08:00",
-   "headline": "Eagles QB Jalen Hurts remains on injured reserve",
-   "summary": "Hurts' agent reported positive progress in his recovery, but he is not playing. No Eagles passing-yards prop is posted yet. The Eagles have dropped from 5.5-point favorites at open to 2.5.",
+   "headline": "Eagles QB Jalen Hurts remains on injured reserve; Joe Milton is now priced as the starter",
+   "summary": "Hurts' agent reported positive progress in his recovery, but he is not playing. DraftKings posted a passing-yards prop for Joe Milton (205.5) on Wednesday morning, so the Eagles -2.5 line assumes he starts. The Eagles opened as 5.5-point favorites.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -159,16 +195,7 @@
    "type": "Injury",
    "published_at": "2026-12-07T10:04-08:00",
    "headline": "Lions RB Jahmyr Gibbs questionable with a low-ankle sprain",
-   "summary": "Tests showed a low-ankle sprain. Books still have his rushing prop posted, so they expect him to play, but check before betting Lions props or the 54.5 total.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "ten-det",
-   "type": "Injury",
-   "published_at": "2026-12-08T05:37-08:00",
-   "headline": "Lions may activate RB Isiah Pacheco if Gibbs cannot play",
-   "summary": "Detroit's coach said Pacheco (back) is in line to come off injured reserve if Gibbs sits. That gives the Lions a backup plan, which is one reason the spread has not moved.",
+   "summary": "Tests showed a low-ankle sprain. DraftKings has his rushing prop up at 95.5 yards, so it expects him to play, and the Lions' price to win got more expensive overnight (-422 to -490). If Gibbs sits, the coach said Isiah Pacheco (back) is in line to come off injured reserve.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -203,17 +230,8 @@
    "game_id": "lar-sf",
    "type": "Injury",
    "published_at": "2026-12-07T10:28-08:00",
-   "headline": "Rams RB Kyren Williams limited by a toe injury",
-   "summary": "The Rams' coach said the toe has limited Williams' workload. Books list Blake Corum with the Rams' top rushing prop this week.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "lar-sf",
-   "type": "Injury",
-   "published_at": "2026-12-07T09:30-08:00",
-   "headline": "Rams WR Davante Adams will not return from injured reserve this week",
-   "summary": "Adams (hamstring) stays out, leaving Stafford without one of his top receivers against the 11-1 49ers.",
+   "headline": "Rams RB Kyren Williams limited by a toe injury; WR Davante Adams stays on injured reserve",
+   "summary": "The Rams' coach said the toe has limited Williams' workload, and books list Blake Corum with the Rams' top rushing prop (75.5 yards). Adams (hamstring) will not return this week, so Konata Mumpfield stays the top wideout against the 11-1 49ers.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -231,7 +249,7 @@
    "type": "Injury",
    "published_at": "2026-12-08T17:43-08:00",
    "headline": "Seahawks RB Jadarian Price is out for the season; team adding Joe Mixon to the practice squad",
-   "summary": "With Price out with a knee injury, Zach Charbonnet is in line for most of Seattle's carries. His rushing prop sits at 73.5 yards.",
+   "summary": "With Price out with a knee injury, Zach Charbonnet is in line for most of Seattle's carries. His rushing prop sits at 72.5 yards.",
    "source_name": "ESPN",
    "source_url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad"
   },
@@ -240,7 +258,7 @@
    "type": "Injury",
    "published_at": "2026-12-07T12:54-08:00",
    "headline": "Giants RB Cam Skattebo questionable (calf), coach \"pretty optimistic\"",
-   "summary": "The Giants hope to have Skattebo back this week. DraftKings has not posted a Giants rushing prop yet, a sign it is waiting on his status.",
+   "summary": "The Giants hope to have Skattebo back this week. DraftKings has now posted his rushing prop, but at a low 35.5 yards, which suggests it expects a limited role if he plays.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -248,8 +266,8 @@
    "game_id": "nyg-sea",
    "type": "QB status",
    "published_at": "2026-12-04T16:19-08:00",
-   "headline": "Giants QB Jaxson Dart remains on injured reserve",
-   "summary": "Dart is still recovering from knee surgery, so the Giants stay with their fill-in quarterback on a cross-country trip. Seattle is a 7-point favorite.",
+   "headline": "Giants QB Jaxson Dart remains on injured reserve; J.J. McCarthy is priced as the starter",
+   "summary": "Dart is still recovering from knee surgery. DraftKings posted a passing-yards prop for J.J. McCarthy (212.5) on Wednesday morning, so the Seahawks -7 line assumes he starts on the cross-country trip.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -270,24 +288,6 @@
    "summary": "Three Jacksonville skill players are question marks early in the week. The extra day before Monday night helps, but check the final report before betting Jaguars props.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "league",
-   "type": "Other",
-   "published_at": "2026-12-08T17:46-08:00",
-   "headline": "It is only Tuesday: official injury reports are still to come",
-   "summary": "Teams publish practice reports Wednesday through Saturday, and final game statuses come out late in the week. Several lines above depend on quarterbacks who are not yet confirmed, so re-check before you bet.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "league",
-   "type": "Other",
-   "published_at": "2026-12-08T17:45-08:00",
-   "headline": "Dallas and Arizona are on bye; 15 games this week, none on Saturday",
-   "summary": "The Cowboys and Cardinals do not play this week. The schedule is one Thursday game, thirteen on Sunday and one on Monday night.",
-   "source_name": "ESPN NFL scoreboard",
-   "source_url": "https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2"
   }
  ]
 }

@@ -38,7 +38,8 @@ def parse_market(ev, T, a, h):
     out = {'spread': None, 'moneyline': None, 'total': None, 'team_totals': None}
     if not ev: return out
     s = {T.get(o.get('team_id')): o for o in ev.get('spread', [])}
-    if a in s and h in s and fv(s[a].get('value')) is not None:
+    # a feed row caught mid-update can show two sides that do not mirror (e.g. +5.5 / -6.5); treat that spread as not available
+    if a in s and h in s and fv(s[a].get('value')) is not None and fv(s[h].get('value')) is not None and abs(fv(s[a]['value']) + fv(s[h]['value'])) < 1e-9:
         out['spread'] = {'away': {'line': fv(s[a]['value']), 'odds': iv(s[a].get('odds'))},
                          'home': {'line': fv(s[h]['value']), 'odds': iv(s[h].get('odds'))}}
     m = {T.get(o.get('team_id')): o for o in ev.get('moneyline', [])}
