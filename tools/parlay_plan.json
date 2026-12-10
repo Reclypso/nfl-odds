@@ -17,7 +17,7 @@
     ]
    ],
    "why": "Both teams only need to win, not cover a spread. ESPN's Matchup Predictor rates each as a strong favorite.",
-   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell, and both prices got more expensive this week (Lions -490 to -542 on Wednesday, Seahawks -332 to -364 overnight)."
+   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell and RB Jahmyr Gibbs has not practiced this week, and both prices keep getting more expensive (Lions -542 to -556, Seahawks -364 to -385 on Thursday)."
   },
   {
    "id": "medium",
@@ -41,7 +41,7 @@
     ]
    ],
    "why": "Tampa Bay and Indianapolis get points even though ESPN's model gives them a real chance to win outright. Denver has been one of the best teams against the spread this year.",
-   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot."
+   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot. The Colts leg improved to +3 on Thursday, but that is because money came in on the Eagles."
   },
   {
    "id": "longshot",
@@ -65,7 +65,7 @@
     ]
    ],
    "why": "All three are underdogs at the sportsbook, but ESPN's model rates each as a toss-up or better.",
-   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season."
+   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season. The Colts (+120 to +138) and Chargers (+130 to +145) both pay more than this morning because their lines moved against them."
   }
  ],
  "teasers": [
@@ -97,7 +97,7 @@
      "away"
     ]
    ],
-   "why": "Moves two small underdogs up through the two most common winning margins in the NFL, 3 and 7 points."
+   "why": "Moves two small underdogs up through the two most common winning margins in the NFL, 3 and 7 points: the Buccaneers from +2.5 to +8.5 and the Colts from +3 to +9."
   }
  ]
 }
