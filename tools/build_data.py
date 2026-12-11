@@ -172,6 +172,8 @@ for e in sorted(sb['events'], key=lambda e: (e['date'], e['id'])):
     for bid, name in BOOKS:
         pm = parse_market((mk.get(str(bid)) or {}).get('event'), T, a, h)
         if any(pm[k] for k in ('spread', 'moneyline', 'total')):
+            # finished game: books that pulled their pre-game board leave half-empty or in-game rows; keep only complete closing rows
+            if status == 'final' and not all(pm[k] for k in ('spread', 'moneyline', 'total')): continue
             books.append({'book': name, 'spread': pm['spread'], 'moneyline': pm['moneyline'], 'total': pm['total']})
     g['books'] = books or None
     # open
@@ -222,7 +224,7 @@ def pred(gid, side):
 PARLAY_PLAN = json.load(open(os.path.join(ROOT, 'tools', 'parlay_plan.json')))
 parlays = []
 for p in PARLAY_PLAN['parlays']:
-    legs = [leg(*x) for x in p['legs'] if x[0] in G]
+    legs = [leg(*x) for x in p['legs'] if x[0] in G and G[x[0]]['status'] == 'scheduled']
     legs = [x for x in legs if x and x['odds'] is not None]
     if len(legs) < 2: continue
     for x in legs:
@@ -233,7 +235,7 @@ teasers = []
 for t in PARLAY_PLAN['teasers']:
     legs = []
     for gid, side in t['legs']:
-        m = G.get(gid, {}).get('markets', {}).get('spread')
+        m = G.get(gid, {}).get('markets', {}).get('spread') if G.get(gid, {}).get('status') == 'scheduled' else None
         if m: legs.append({'game_id': gid, 'side': side, 'team': G[gid][side]['short'], 'line': m[side]['line'], 'book': m.get('book')})
     if len(legs) >= 2:
         teasers.append({'id': t['id'], 'label': t['label'], 'points': 6, 'legs': legs, 'price': None, 'price_note': 'Price varies by book', 'why': t['why']})
@@ -271,6 +273,7 @@ def add(gid, typ, headline, summary, src, url, when=stamp, auto=True):
 for g in games:
     a, h = g['away'], g['home']; m = g['markets']; op = g.get('line_open') or {}
     nm = f"{a['short']} at {h['short']}"
+    if g['status'] != 'scheduled': continue   # no auto line-move/weather items once a game has started or finished
     # line move (spread and/or total, one item per game)
     parts = []; heads = []
     def fav(hl):

@@ -17,7 +17,7 @@
     ]
    ],
    "why": "Both teams only need to win, not cover a spread. ESPN's Matchup Predictor rates each as a strong favorite.",
-   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell and RB Jahmyr Gibbs has not practiced this week, and both prices keep getting more expensive (Lions -542 to -556, Seahawks -364 to -385 on Thursday)."
+   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell and RB Jahmyr Gibbs has not practiced this week, and both prices keep getting more expensive (Lions -556 to -597, Seahawks -385 to -419 on Friday morning)."
   },
   {
    "id": "medium",
@@ -41,7 +41,7 @@
     ]
    ],
    "why": "Tampa Bay and Indianapolis get points even though ESPN's model gives them a real chance to win outright. Denver has been one of the best teams against the spread this year.",
-   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot. The Colts leg improved to +3 on Thursday, but that is because money came in on the Eagles."
+   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot. The Colts are +3 at DraftKings (-115) but only +2.5 at four other books, so take the +3."
   },
   {
    "id": "longshot",
@@ -65,7 +65,7 @@
     ]
    ],
    "why": "All three are underdogs at the sportsbook, but ESPN's model rates each as a toss-up or better.",
-   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season. The Colts (+120 to +138) and Chargers (+130 to +145) both pay more than this morning because their lines moved against them."
+   "risk": "Small-stake flyer only. The Chargers are 1-11 and the model has been wrong about them all season. The Colts' payout slipped from +138 to +128 on Friday morning; the Chargers are still +145."
   }
  ],
  "teasers": [
@@ -82,7 +82,7 @@
      "home"
     ]
    ],
-   "why": "Moves two home favorites down through the most common winning margins: the Panthers from -5.5 to about a pick'em and the Seahawks from -7.5 to -1.5. (The Lions were dropped from this teaser after their spread jumped to -9.5, where 6 points no longer gets under a field goal.)"
+   "why": "Moves two home favorites down through the most common winning margins: the Panthers from -5.5 to about a pick'em and the Seahawks from -8.5 to -2.5. The Seahawks leg got a point worse on Friday (it was -7.5 to -1.5), but -2.5 still wins if Seattle wins by a field goal or more. (The Lions were dropped earlier in the week; at -10 a 6-point teaser no longer gets under a field goal.)"
   },
   {
    "id": "teaser-dogs",
