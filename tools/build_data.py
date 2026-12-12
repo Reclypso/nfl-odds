@@ -76,6 +76,9 @@ PROP_DEFS = [('core_bet_type_9_passing_yards', 'pass_yds', 'Passing yards', 'QB'
              ('core_bet_type_12_rushing_yards', 'rush_yds', 'Rushing yards', 'RB'),
              ('core_bet_type_16_receiving_yards', 'rec_yds', 'Receiving yards', 'WR'),
              ('core_bet_type_62_anytime_touchdown_scorer', 'anytime_td', 'Anytime touchdown', None)]
+# Week-specific: players officially out (or not activated from injured reserve) whose props still sit in the feed.
+# Their props are skipped so the card shows the next player instead of a bet that would be voided.
+RULED_OUT = {'Malik Willis', 'Quinshon Judkins', 'Parker Washington'}
 def build_props(event_id, T, a, h):
     out = []
     for key, typ, label, pos in PROP_DEFS:
@@ -94,6 +97,7 @@ def build_props(event_id, T, a, h):
             for pid, sides in per.items():
                 p = players[pid]
                 if T.get(p.get('team_id')) != team: continue
+                if p.get('full_name') in RULED_OUT: continue
                 if typ == 'anytime_td':
                     o = sides.get('noside') or next(iter(sides.values()))
                     cand.append((iv(o['odds']), {'type': typ, 'label': label, 'player': p['full_name'], 'pos': p.get('position'), 'team': team, 'line': None, 'odds': iv(o['odds']), 'book': BOOKNAME[b]}))
