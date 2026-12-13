@@ -153,8 +153,15 @@ for e in sorted(sb['events'], key=lambda e: (e['date'], e['id'])):
     if (a, h) in an_by_pair:
         ag, T = an_by_pair[(a, h)]; mk = ag.get('markets') or {}
     markets = {k: pick(mk, 'event', k, T, a, h) for k in ('spread', 'moneyline', 'total', 'team_totals')}
-    # fallback for main lines: ESPN's DraftKings feed
-    it = next(iter((eodds.get(e['id']) or {}).get('items', [])), None)
+    live = status == 'in_progress'
+    if live:
+        # once a game kicks off the Action Network rows turn into in-game prices. Do not show those as the board line:
+        # use ESPN's pre-game DraftKings entry (its closing line) and blank everything that cannot be confirmed as pre-game.
+        markets = {k: None for k in markets}
+    # fallback for main lines: ESPN's DraftKings feed (the pre-game entry, not "DraftKings - Live Odds")
+    eitems = (eodds.get(e['id']) or {}).get('items', [])
+    it = next((x for x in eitems if (x.get('provider') or {}).get('name') == 'DraftKings'), None)
+    if it is None and not live: it = next(iter(eitems), None)
     if it:
         ao, ho = it.get('awayTeamOdds', {}), it.get('homeTeamOdds', {})
         def cur(x, k): return ((x.get('current') or {}).get(k) or {}).get('american')
@@ -167,13 +174,18 @@ for e in sorted(sb['events'], key=lambda e: (e['date'], e['id'])):
             markets['moneyline'] = {'away': iv(ao['moneyLine']), 'home': iv(ho['moneyLine']), 'book': 'DraftKings'}
         if not markets['total'] and it.get('overUnder'):
             markets['total'] = {'line': fv(it['overUnder']), 'over': iv(it.get('overOdds')), 'under': iv(it.get('underOdds')), 'book': 'DraftKings'}
-    fh = {k: pick(mk, 'firsthalf', k, T, a, h) for k in ('spread', 'moneyline', 'total')}
+    fh = {k: None if live else pick(mk, 'firsthalf', k, T, a, h) for k in ('spread', 'moneyline', 'total')}
     markets['first_half'] = fh if any(fh.values()) else None
-    markets['props'] = build_props(ag['id'], T, a, h) if ag else None
+    markets['props'] = build_props(ag['id'], T, a, h) if ag and not live else None
+    if status != 'scheduled':
+        for k in ('spread', 'moneyline', 'total'):
+            if markets[k]: markets[k]['book'] = 'DraftKings (closing line)'
+    g['_detail'] = st.get('shortDetail') or st.get('detail')
+    g['_score'] = {x: int(side[x].get('score') or 0) for x in ('away', 'home')}
     g['markets'] = markets
     # book comparison
     books = []
-    for bid, name in BOOKS:
+    for bid, name in ([] if live else BOOKS):
         pm = parse_market((mk.get(str(bid)) or {}).get('event'), T, a, h)
         if any(pm[k] for k in ('spread', 'moneyline', 'total')):
             # finished game: books that pulled their pre-game board leave half-empty or in-game rows; keep only complete closing rows
@@ -264,6 +276,7 @@ meta = {
     ],
     'pulled_at': pulled,
 }
+DETAIL = {g['id']: (g.pop('_detail'), g.pop('_score')) for g in games}
 out = {'meta': meta, 'games': games, 'parlays': parlays, 'teasers': teasers}
 json.dump(out, open(os.path.join(ROOT, 'data', 'odds.json'), 'w'), indent=1, allow_nan=False)
 
@@ -274,9 +287,41 @@ def add(gid, typ, headline, summary, src, url, when=stamp, auto=True):
     items.append({'id': None, 'game_id': gid, 'type': typ, 'published_at': when, 'headline': headline, 'summary': summary,
                   'source_name': src, 'source_url': url, 'auto': auto})
 
+manual = json.load(open(os.path.join(ROOT, 'tools', 'news_manual.json')))
+MANUAL_FINALS = {it['game_id'] for it in manual['items'] if it['headline'].startswith('Final')}
 for g in games:
     a, h = g['away'], g['home']; m = g['markets']; op = g.get('line_open') or {}
     nm = f"{a['short']} at {h['short']}"
+    if g['status'] == 'in_progress':
+        det, sc = DETAIL[g['id']]
+        add(g['id'], 'Other', f"{nm} is under way: {a['short']} {sc['away']}, {h['short']} {sc['home']} ({det}) at {now.strftime('%-I:%M %p PT')}",
+            "The score is from the time of this update and will be out of date quickly. The spread, moneyline and total on this game's card are DraftKings' closing (pre-game) lines, not live prices; the sportsbook comparison, first-half lines, team totals and props are hidden because the feeds now show in-game numbers.",
+            'ESPN', g['espn_url'])
+    if g['status'] == 'final' and g.get('final') and g['id'] not in MANUAL_FINALS:
+        fa, fh_ = g['final']['away'], g['final']['home']
+        win, lose = (a, h) if fa > fh_ else (h, a)
+        head = f"Final: {win['short']} {max(fa, fh_)}, {lose['short']} {min(fa, fh_)}" if fa != fh_ else f"Final: {a['short']} {fa}, {h['short']} {fh_} (tie)"
+        bits = []; pbs = (g.get('public_betting') or {}).get('spread') or {}; pbt = (g.get('public_betting') or {}).get('total') or {}
+        if m.get('spread'):
+            hl = m['spread']['home']['line']; d = fh_ - fa + hl
+            if d == 0: bits.append(f"The closing spread ({h['short']} {hl:+g}) was a push, so spread bets were refunded.")
+            else:
+                sd, tm = ('home', h) if d > 0 else ('away', a); ln = m['spread'][sd]['line']
+                tk = pbs.get(f'{sd}_tickets')
+                bits.append(f"The {tm['short']} covered the closing spread of {ln:+g}" + (f" ({tk}% of spread bets were on them)." if tk is not None else "."))
+                head += f". {tm['short']} covered {ln:+g}"
+        if m.get('moneyline') and fa != fh_:
+            pr = m['moneyline']['away' if fa > fh_ else 'home']
+            if pr is not None: bits.append(f"The {win['short']} closed at {pr:+d} to win.")
+        if m.get('total'):
+            tl = m['total']['line']; pts = fa + fh_
+            if pts == tl: bits.append(f"The total landed exactly on {tl:g}, a push.")
+            else:
+                ou = 'over' if pts > tl else 'under'; tk = pbt.get(f'{ou}_tickets')
+                bits.append(f"{pts} points were scored, so the game went {ou} the closing total of {tl:g}" + (f" ({tk}% of total bets were on the {ou})." if tk is not None else "."))
+                head += f" and the game went {ou} {tl:g}"
+        bits.append("The numbers on this game's card are the closing lines, not live prices.")
+        add(g['id'], 'Other', head, ' '.join(bits), 'ESPN', g['espn_url'])
     if g['status'] != 'scheduled': continue   # no auto line-move/weather items once a game has started or finished
     # line move (spread and/or total, one item per game)
     parts = []; heads = []

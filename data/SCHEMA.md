@@ -9,6 +9,7 @@ Ground rules
   (or leave the list empty). The page shows a grey "Not available".
 - American odds are **integers** (`-110`, `150`), never strings, never floats. Lines are numbers (`-4.5`).
 - Every optional field may be `null` or missing. Required fields are marked **(req)**.
+- Once a game is `in_progress` or `final`, its spread/moneyline/total carry `"book": "DraftKings (closing line)"` (pre-game closing numbers, never live prices). For `in_progress` games `books`, `first_half`, `team_totals` and `props` are null because the feeds show in-game numbers.
 - Run `python3 tools/validate.py` after every change. It must exit 0 before publishing.
 
 ## data/odds.json

@@ -3,69 +3,59 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "Two big home favorites, just to win",
+   "title": "The two remaining favorites, just to win",
    "legs": [
     [
-     "ten-det",
+     "buf-gb",
      "moneyline",
-     "home"
+     "away"
     ],
     [
-     "nyg-sea",
+     "pit-jax",
      "moneyline",
      "home"
     ]
    ],
-   "why": "Both teams only need to win, not cover a spread. ESPN's Matchup Predictor rates each as a strong favorite.",
-   "risk": "Small payout. One upset loses the whole bet. Detroit is missing tackle Penei Sewell (injured reserve), and RB Jahmyr Gibbs was reported Sunday morning as unlikely to play (Sione Vaki would lead the backfield); the spread came down from -10 to -9.5. Sunday morning prices: Lions -491 (was -574), Seahawks -468. Seattle will be without right tackle Abraham Lucas, guard Quenton Nelson is questionable, and there is a 60% chance of rain (gusts 12 mph)."
+   "why": "Only two Week 14 games have not kicked off, so every idea here is built from them. Both favorites only need to win, not cover. ESPN's Matchup Predictor gives the Bills about a 60% chance and the Jaguars about 66%, and Pittsburgh is starting backup QB Mason Rudolph on the road.",
+   "risk": "This is the safest of the three but not safe: the Bills are only 2.5-point favorites on the road in the cold with gusts forecast up to 28 mph, so this pair hits a bit under half the time by the model's numbers. Sunday 3 PM prices: Bills -151, Jaguars -285. This morning's Safer idea (Lions and Seahawks to win) is half home: the Lions won 31-24 and Seattle led at halftime."
   },
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Three spread picks where the model and the money agree",
+   "title": "Bills to cover and a wet, low-scoring Monday night",
    "legs": [
     [
-     "tb-bal",
+     "buf-gb",
      "spread",
      "away"
     ],
     [
-     "den-nyj",
-     "spread",
-     "away"
-    ],
-    [
-     "ind-phi",
-     "spread",
-     "away"
+     "pit-jax",
+     "total",
+     "under"
     ]
    ],
-   "why": "Tampa Bay and Indianapolis get points even though ESPN's model gives them a real chance to win outright. Denver has been one of the best teams against the spread this year. Friday's injury news helped two legs: the Ravens ruled out top pass rusher Trey Hendrickson and the Eagles ruled out TE Dallas Goedert and three cornerbacks.",
-   "risk": "Each leg is close to a coin flip, so all three hitting is roughly a 1-in-7 shot. The Buccaneers will be without safety Antoine Winfield Jr.; WR Chris Godwin Jr. is expected to play. The Colts are +3 at DraftKings (-120), BetMGM, Caesars and Fanatics but only +2.5 at FanDuel, bet365 and BetRivers, so take the +3. Broncos -3 now costs -112, and safety Taylor Rapp was downgraded to out Sunday morning. Sunday morning prices: Buccaneers +2.5 (-111), Broncos -3 (-112), Colts +3 (-120)."
+   "why": "The Bills have been -2.5 at all seven books for days and the Packers' offensive line has two guards listed as questionable. In Jacksonville the forecast is an 85% chance of rain, the Steelers start a backup quarterback, and the Jaguars are missing WR Parker Washington; the total has already fallen from 44.5 to 37.5.",
+   "risk": "Two near coin flips, so roughly a 1-in-4 shot. Most of the drop in the Jacksonville total is already in the number, and 75% of total bets are on the over. FanDuel's 39.5 is a better number for the under than DraftKings' 37.5. This morning's Medium idea lost: the Buccaneers and Colts covered but the Broncos won by 2 as 3-point favorites."
   },
   {
    "id": "longshot",
    "label": "Longshot",
-   "title": "Three underdogs to win outright",
+   "title": "Both underdogs to win outright",
    "legs": [
     [
-     "tb-bal",
+     "buf-gb",
      "moneyline",
-     "away"
+     "home"
     ],
     [
-     "ind-phi",
-     "moneyline",
-     "away"
-    ],
-    [
-     "lac-lv",
+     "pit-jax",
      "moneyline",
      "away"
     ]
    ],
-   "why": "All three are underdogs at the sportsbook, but ESPN's model rates each as a toss-up or better.",
-   "risk": "Small-stake flyer only. The Chargers are 1-11, the model has been wrong about them all season, RB Kimani Vidal and LB Daiyan Henley are out, and Raiders TE Brock Bowers is expected back. Sunday morning prices: Buccaneers +113, Colts +126, Chargers +141 (all a little shorter than Saturday)."
+   "why": "Green Bay is at home in the cold and wind with DE Micah Parsons and its top receivers cleared, and Buffalo is without pass rusher Greg Rousseau. Pittsburgh is 8-4, the same record as Jacksonville, and gets a rainy, low-scoring game where one turnover can decide it.",
+   "risk": "Small-stake flyer only. ESPN's model gives the Packers about 40% and the Steelers about 33%, so both winning is roughly a 1-in-8 shot. Sunday 3 PM prices: Packers +127, Steelers +233. This morning's Longshot is still alive: the Buccaneers and Colts won outright and the Chargers led 21-9 in the third quarter at 3 PM."
   }
  ],
  "teasers": [
@@ -74,30 +64,30 @@
    "label": "Favorites teaser",
    "legs": [
     [
-     "no-car",
+     "pit-jax",
      "home"
     ],
     [
-     "pit-jax",
-     "home"
+     "buf-gb",
+     "away"
     ]
    ],
-   "why": "Moves two home favorites down through the most common winning margins, 3 and 7 points: the Panthers from -5.5 to about a pick'em and the Jaguars (Monday night against a Steelers team starting Mason Rudolph) from -6.5 to -0.5, so both mostly just need to win. The Seahawks were replaced on Friday afternoon: their line jumped to -9.5, which only teases down to -3.5 and no longer gets under a field goal. Jaguars WR Parker Washington is out, WR Jakobi Meyers is cleared and RB J.K. Dobbins will play; the Steelers ruled out three defenders. Panthers LT Ikem Ekwonu was not activated and is out. Rain is likely in Jacksonville on Monday (75%); Charlotte's rain chance is 18%."
+   "why": "With two games left, this pairs the two favorites. The Jaguars go from -6.5 to -0.5, through the common winning margins of 3 and 6, so they just need to win. The Bills go from -2.5 to +3.5, so they can lose by a field goal and still cash. The Bills leg is the weaker one: teasing a small favorite across zero gains less than teasing through 3 and 7."
   },
   {
    "id": "teaser-dogs",
    "label": "Underdogs teaser",
    "legs": [
     [
-     "tb-bal",
-     "away"
+     "buf-gb",
+     "home"
     ],
     [
-     "ind-phi",
+     "pit-jax",
      "away"
     ]
    ],
-   "why": "Moves two small underdogs up through the two most common winning margins in the NFL, 3 and 7 points: the Buccaneers from +2.5 to +8.5 and the Colts from +3 to +9. Both opponents lost key players on Friday (Ravens pass rusher Trey Hendrickson, Eagles TE Dallas Goedert). Sunday morning: both lines are unchanged at DraftKings (Buccaneers +2.5, Colts +3), and Buccaneers WR Chris Godwin Jr. is expected to play."
+   "why": "Moves the Packers from +2.5 to +8.5, through the two most common winning margins (3 and 7), at home in cold, windy weather that tends to keep games close. The Steelers go from +6.5 to +12.5 in a game with a total of only 37.5, where every point is worth more. This morning's underdogs teaser (Buccaneers and Colts) won."
   }
  ]
 }
