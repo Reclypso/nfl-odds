@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-14T07:01:34-08:00",
-  "updated_at_pt": "Monday, December 14, 2026 at 7:01 AM PT",
+  "updated_at": "2026-12-14T14:53:40-08:00",
+  "updated_at_pt": "Monday, December 14, 2026 at 2:53 PM PT",
   "season": 2026,
   "week": 14,
   "week_label": "Week 14",
@@ -50,11 +50,11 @@
    }
   ],
   "pulled_at": {
-   "espn_scoreboard": "2026-12-14T07:01:29-08:00",
-   "espn_odds": "2026-12-14T07:01:33-08:00",
-   "action_network": "2026-12-14T07:01:34-08:00",
-   "open_meteo": "2026-12-14T07:01:45-08:00",
-   "espn_injuries": "2026-12-14T07:01:46-08:00"
+   "espn_scoreboard": "2026-12-14T14:53:34-08:00",
+   "espn_odds": "2026-12-14T14:53:39-08:00",
+   "action_network": "2026-12-14T14:53:40-08:00",
+   "open_meteo": "2026-12-14T14:53:53-08:00",
+   "espn_injuries": "2026-12-14T14:53:54-08:00"
   }
  },
  "games": [
@@ -5548,46 +5548,46 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873123",
    "weather": {
-    "summary": "Outdoors. About 67\u00b0F, wind up to 8 mph (gusts 18), 62% chance of rain or snow.",
+    "summary": "Outdoors. About 67\u00b0F, wind up to 9 mph (gusts 22), 79% chance of rain or snow.",
     "temp_f": 67,
-    "wind_mph": 8,
-    "gust_mph": 18,
-    "precip_pct": 62,
+    "wind_mph": 9,
+    "gust_mph": 22,
+    "precip_pct": 79,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
-      "line": 6.0,
-      "odds": -110
+      "line": 5.5,
+      "odds": -106
      },
      "home": {
-      "line": -6.0,
-      "odds": -110
+      "line": -5.5,
+      "odds": -113
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 234,
-     "home": -286,
+     "away": 211,
+     "home": -256,
      "book": "DraftKings"
     },
     "total": {
      "line": 37.5,
-     "over": -114,
-     "under": -106,
+     "over": -111,
+     "under": -108,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
-      "line": 15.5,
-      "over": -120,
-      "under": -105
+      "line": 16.5,
+      "over": 100,
+      "under": -125
      },
      "home": {
-      "line": 22.5,
-      "over": -110,
-      "under": -115
+      "line": 21.5,
+      "over": -115,
+      "under": -110
      },
      "book": "DraftKings"
     },
@@ -5595,23 +5595,23 @@
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -116
+       "odds": -121
       },
       "home": {
        "line": -3.5,
-       "odds": -103
+       "odds": 100
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 178,
-      "home": -219,
+      "away": 169,
+      "home": -208,
       "book": "DraftKings"
      },
      "total": {
       "line": 18.5,
-      "over": -120,
-      "under": 100,
+      "over": -113,
+      "under": -106,
       "book": "DraftKings"
      }
     },
@@ -5633,7 +5633,7 @@
       "player": "Trevor Lawrence",
       "pos": "QB",
       "team": "JAX",
-      "line": 225.5,
+      "line": 222.5,
       "over": -112,
       "under": -112,
       "book": "DraftKings"
@@ -5644,7 +5644,7 @@
       "player": "Jaylen Warren",
       "pos": "RB",
       "team": "PIT",
-      "line": 54.5,
+      "line": 55.5,
       "over": -112,
       "under": -112,
       "book": "DraftKings"
@@ -5656,8 +5656,8 @@
       "pos": "RB",
       "team": "JAX",
       "line": 49.5,
-      "over": -109,
-      "under": -115,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -5667,8 +5667,8 @@
       "pos": "WR",
       "team": "PIT",
       "line": 40.5,
-      "over": -114,
-      "under": -110,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -5677,7 +5677,7 @@
       "player": "Jakobi Meyers",
       "pos": "WR",
       "team": "JAX",
-      "line": 54.5,
+      "line": 55.5,
       "over": -113,
       "under": -111,
       "book": "DraftKings"
@@ -5689,7 +5689,7 @@
       "pos": "RB",
       "team": "PIT",
       "line": null,
-      "odds": 185,
+      "odds": 170,
       "book": "DraftKings"
      },
      {
@@ -5699,7 +5699,7 @@
       "pos": "WR",
       "team": "PIT",
       "line": null,
-      "odds": 350,
+      "odds": 370,
       "book": "DraftKings"
      },
      {
@@ -5709,7 +5709,7 @@
       "pos": "RB",
       "team": "JAX",
       "line": null,
-      "odds": 140,
+      "odds": 120,
       "book": "DraftKings"
      },
      {
@@ -5719,7 +5719,7 @@
       "pos": "WR",
       "team": "JAX",
       "line": null,
-      "odds": 175,
+      "odds": 195,
       "book": "DraftKings"
      }
     ]
@@ -5729,39 +5729,39 @@
      "book": "DraftKings",
      "spread": {
       "away": {
-       "line": 6.0,
-       "odds": -110
+       "line": 5.5,
+       "odds": -106
       },
       "home": {
-       "line": -6.0,
-       "odds": -110
+       "line": -5.5,
+       "odds": -113
       }
      },
      "moneyline": {
-      "away": 234,
-      "home": -286
+      "away": 211,
+      "home": -256
      },
      "total": {
       "line": 37.5,
-      "over": -114,
-      "under": -106
+      "over": -111,
+      "under": -108
      }
     },
     {
      "book": "FanDuel",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -120
+       "line": 5.5,
+       "odds": -105
       },
       "home": {
-       "line": -6.5,
-       "odds": -100
+       "line": -5.5,
+       "odds": -115
       }
      },
      "moneyline": {
-      "away": 220,
-      "home": -270
+      "away": 225,
+      "home": -275
      },
      "total": {
       "line": 37.5,
@@ -5773,39 +5773,39 @@
      "book": "BetMGM",
      "spread": {
       "away": {
-       "line": 6.0,
-       "odds": -108
+       "line": 5.5,
+       "odds": -105
       },
       "home": {
-       "line": -6.0,
-       "odds": -110
+       "line": -5.5,
+       "odds": -112
       }
      },
      "moneyline": {
-      "away": 220,
-      "home": -275
+      "away": 210,
+      "home": -250
      },
      "total": {
       "line": 37.5,
-      "over": -110,
-      "under": -108
+      "over": -108,
+      "under": -110
      }
     },
     {
      "book": "Caesars",
      "spread": {
       "away": {
-       "line": 6.0,
+       "line": 5.5,
        "odds": -107
       },
       "home": {
-       "line": -6.0,
+       "line": -5.5,
        "odds": -113
       }
      },
      "moneyline": {
-      "away": 230,
-      "home": -290
+      "away": 215,
+      "home": -265
      },
      "total": {
       "line": 37.5,
@@ -5817,22 +5817,22 @@
      "book": "bet365",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -120
+       "line": 5.5,
+       "odds": -110
       },
       "home": {
-       "line": -6.5,
-       "odds": 100
+       "line": -5.5,
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 220,
-      "home": -270
+      "away": 210,
+      "home": -260
      },
      "total": {
       "line": 37.5,
-      "over": -112,
-      "under": -108
+      "over": -110,
+      "under": -110
      }
     },
     {
@@ -5840,11 +5840,11 @@
      "spread": {
       "away": {
        "line": 6.0,
-       "odds": -106
+       "odds": -109
       },
       "home": {
        "line": -6.0,
-       "odds": -115
+       "odds": -110
       }
      },
      "moneyline": {
@@ -5852,31 +5852,31 @@
       "home": -286
      },
      "total": {
-      "line": 37.5,
-      "over": -113,
-      "under": -108
+      "line": 38.0,
+      "over": -108,
+      "under": -110
      }
     },
     {
      "book": "Fanatics",
      "spread": {
       "away": {
-       "line": 6.0,
+       "line": 5.5,
        "odds": -110
       },
       "home": {
-       "line": -6.0,
+       "line": -5.5,
        "odds": -110
       }
      },
      "moneyline": {
-      "away": 225,
-      "home": -280
+      "away": 210,
+      "home": -260
      },
      "total": {
       "line": 37.5,
-      "over": -115,
-      "under": -105
+      "over": -110,
+      "under": -110
      }
     }
    ],
@@ -5904,24 +5904,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 44,
-     "away_money": 37,
-     "home_tickets": 56,
-     "home_money": 63
+     "away_tickets": 42,
+     "away_money": 38,
+     "home_tickets": 58,
+     "home_money": 62
     },
     "moneyline": {
-     "away_tickets": 13,
-     "away_money": 27,
-     "home_tickets": 87,
-     "home_money": 73
+     "away_tickets": 14,
+     "away_money": 48,
+     "home_tickets": 86,
+     "home_money": 52
     },
     "total": {
-     "over_tickets": 76,
-     "over_money": 64,
-     "under_tickets": 24,
-     "under_money": 36
+     "over_tickets": 71,
+     "over_money": 58,
+     "under_tickets": 29,
+     "under_money": 42
     },
-    "sample_bets": 37562,
+    "sample_bets": 81879,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -5936,15 +5936,15 @@
    "id": "safer",
    "label": "Safer",
    "title": "Same-game Monday night: Jaguars to win in a low-scoring game",
-   "why": "Only one Week 14 game is left, so all three ideas are same-game pairs from Steelers at Jaguars. ESPN's Matchup Predictor gives the Jaguars about a 67% chance to win at home against backup QB Mason Rudolph. Rain is still more likely than not (62%) with gusts up to 18 mph, the Jaguars are without WR Parker Washington, and the total has fallen from 44.5 to 37.5.",
-   "risk": "Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower). Some books will not combine these in a regular parlay at all. This is the least risky of the three but still loses more often than it wins: 76% of total bets are on the over and 37.5 is already a low number. Monday 7 AM prices: Jaguars -286, under 37.5 at -106.",
+   "why": "Only one Week 14 game is left, so all three ideas are same-game pairs from Steelers at Jaguars. ESPN's Matchup Predictor gives the Jaguars about a 67% chance to win at home against backup QB Mason Rudolph. Rain is now likely (79%) with gusts up to 22 mph, the Jaguars are without WR Parker Washington, and the total has fallen from 44.5 to 37.5. The Jaguars are also cheaper to back than this morning (-256, was -286).",
+   "risk": "Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower). Some books will not combine these in a regular parlay at all. This is the least risky of the three but still loses more often than it wins. The Jaguars got cheaper because bigger bets came in on Pittsburgh today: the Steelers have 48% of the moneyline dollars on 14% of the bets. 71% of total bets are on the over and 37.5 is already a low number. Monday 2:53 PM prices: Jaguars -256, under 37.5 at -108.",
    "legs": [
     {
      "game_id": "pit-jax",
      "market": "moneyline",
      "side": "home",
      "pick": "Jaguars to win (moneyline)",
-     "odds": -286,
+     "odds": -256,
      "book": "DraftKings",
      "model_win_pct": 67.3
     },
@@ -5954,7 +5954,7 @@
      "side": "under",
      "line": 37.5,
      "pick": "Under 37.5 total points",
-     "odds": -106,
+     "odds": -108,
      "book": "DraftKings"
     }
    ]
@@ -5963,16 +5963,16 @@
    "id": "medium",
    "label": "Medium",
    "title": "Same-game Monday night: Jaguars run away with it",
-   "why": "A different story for the same game: if Jacksonville wins comfortably it probably scores in the high 20s, which also pushes the game over a low total of 37.5. The spread dipped overnight from -6.5 to -6 at five books, so a 6-point Jaguars win is now a refund instead of a loss, and the Steelers are missing two cornerbacks (Echols and Kent).",
-   "risk": "The odds shown multiply the two prices; your sportsbook will set its own same-game price, likely lower because these two legs tend to win together. The overnight move was toward Pittsburgh, and the Steelers have 27% of the moneyline dollars on only 13% of the bets. Rain or wind would hurt the over. Monday 7 AM prices: Jaguars -6 at -110, over 37.5 at -114.",
+   "why": "A different story for the same game: if Jacksonville wins comfortably it probably scores in the high 20s, which also pushes the game over a low total of 37.5. The spread has come down from -6.5 on Sunday to -5.5 at six books, so the Jaguars now cover with a 6-point win (a field goal plus a touchdown would do), and the Steelers are missing two cornerbacks (Echols and Kent).",
+   "risk": "The odds shown multiply the two prices; your sportsbook will set its own same-game price, likely lower because these two legs tend to win together. This idea goes against today's bigger money: the line has moved a full point toward Pittsburgh since Sunday and the Steelers have 48% of the moneyline dollars on only 14% of the bets. The rain chance is up to 79% with gusts to 22 mph, which hurts the over. Monday 2:53 PM prices: Jaguars -5.5 at -113, over 37.5 at -111.",
    "legs": [
     {
      "game_id": "pit-jax",
      "market": "spread",
      "side": "home",
-     "line": -6.0,
-     "pick": "Jaguars -6 (spread)",
-     "odds": -110,
+     "line": -5.5,
+     "pick": "Jaguars -5.5 (spread)",
+     "odds": -113,
      "book": "DraftKings",
      "model_win_pct": 67.3
     },
@@ -5982,7 +5982,7 @@
      "side": "over",
      "line": 37.5,
      "pick": "Over 37.5 total points",
-     "odds": -114,
+     "odds": -111,
      "book": "DraftKings"
     }
    ]
@@ -5991,15 +5991,15 @@
    "id": "longshot",
    "label": "Longshot",
    "title": "Same-game Monday night: Steelers win an ugly one",
-   "why": "Pittsburgh's path to an upset is a wet, slow game decided by defense and field goals, like last week's 13-10 win over Houston. The Steelers are 8-4, the same record as Jacksonville, and bigger bettors have shown some interest in them overnight (27% of the moneyline dollars on 13% of the bets).",
-   "risk": "Small-stake flyer only. ESPN's model gives the Steelers about a 33% chance just to win, before adding the under. The odds shown multiply the two prices; your sportsbook will set its own same-game price. Monday 7 AM prices: Steelers +234, under 37.5 at -106.",
+   "why": "Pittsburgh's path to an upset is a wet, slow game decided by defense and field goals, like last week's 13-10 win over Houston. The Steelers are 8-4, the same record as Jacksonville, the forecast has turned wetter (79% chance of rain, gusts to 22 mph), and bigger bettors have kept coming in on them: 48% of the moneyline dollars on 14% of the bets, up from 27% this morning.",
+   "risk": "Small-stake flyer only. ESPN's model gives the Steelers about a 33% chance just to win, before adding the under. The price is worse than this morning (+211 at DraftKings, was +234), so much of the value the early bettors got is gone; BetRivers still shows +230. The odds shown multiply the two prices; your sportsbook will set its own same-game price. Monday 2:53 PM prices: Steelers +211, under 37.5 at -108.",
    "legs": [
     {
      "game_id": "pit-jax",
      "market": "moneyline",
      "side": "away",
      "pick": "Steelers to win (moneyline)",
-     "odds": 234,
+     "odds": 211,
      "book": "DraftKings",
      "model_win_pct": 32.5
     },
@@ -6009,7 +6009,7 @@
      "side": "under",
      "line": 37.5,
      "pick": "Under 37.5 total points",
-     "odds": -106,
+     "odds": -108,
      "book": "DraftKings"
     }
    ]
