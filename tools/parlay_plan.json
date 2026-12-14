@@ -3,30 +3,49 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "The two remaining favorites, just to win",
+   "title": "Same-game Monday night: Jaguars to win in a low-scoring game",
    "legs": [
-    [
-     "buf-gb",
-     "moneyline",
-     "away"
-    ],
     [
      "pit-jax",
      "moneyline",
      "home"
+    ],
+    [
+     "pit-jax",
+     "total",
+     "under"
     ]
    ],
-   "why": "Only two Week 14 games have not kicked off, so every idea here is built from them. Both favorites only need to win, not cover. ESPN's Matchup Predictor gives the Bills about a 60% chance and the Jaguars about 66%, and Pittsburgh is starting backup QB Mason Rudolph on the road.",
-   "risk": "This is the safest of the three but not safe: the Bills are only 2.5-point favorites on the road in the cold with gusts forecast up to 28 mph, so this pair hits a bit under half the time by the model's numbers. Sunday 3 PM prices: Bills -151, Jaguars -285. This morning's Safer idea (Lions and Seahawks to win) is half home: the Lions won 31-24 and Seattle led at halftime."
+   "why": "Only one Week 14 game is left, so all three ideas are same-game pairs from Steelers at Jaguars. ESPN's Matchup Predictor gives the Jaguars about a 67% chance to win at home against backup QB Mason Rudolph. Rain is still more likely than not (62%) with gusts up to 18 mph, the Jaguars are without WR Parker Washington, and the total has fallen from 44.5 to 37.5.",
+   "risk": "Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower). Some books will not combine these in a regular parlay at all. This is the least risky of the three but still loses more often than it wins: 76% of total bets are on the over and 37.5 is already a low number. Monday 7 AM prices: Jaguars -286, under 37.5 at -106."
   },
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Bills to cover and a wet, low-scoring Monday night",
+   "title": "Same-game Monday night: Jaguars run away with it",
    "legs": [
     [
-     "buf-gb",
+     "pit-jax",
      "spread",
+     "home"
+    ],
+    [
+     "pit-jax",
+     "total",
+     "over"
+    ]
+   ],
+   "why": "A different story for the same game: if Jacksonville wins comfortably it probably scores in the high 20s, which also pushes the game over a low total of 37.5. The spread dipped overnight from -6.5 to -6 at five books, so a 6-point Jaguars win is now a refund instead of a loss, and the Steelers are missing two cornerbacks (Echols and Kent).",
+   "risk": "The odds shown multiply the two prices; your sportsbook will set its own same-game price, likely lower because these two legs tend to win together. The overnight move was toward Pittsburgh, and the Steelers have 27% of the moneyline dollars on only 13% of the bets. Rain or wind would hurt the over. Monday 7 AM prices: Jaguars -6 at -110, over 37.5 at -114."
+  },
+  {
+   "id": "longshot",
+   "label": "Longshot",
+   "title": "Same-game Monday night: Steelers win an ugly one",
+   "legs": [
+    [
+     "pit-jax",
+     "moneyline",
      "away"
     ],
     [
@@ -35,59 +54,9 @@
      "under"
     ]
    ],
-   "why": "The Bills have been -2.5 at all seven books for days and the Packers' offensive line has two guards listed as questionable. In Jacksonville the forecast is an 85% chance of rain, the Steelers start a backup quarterback, and the Jaguars are missing WR Parker Washington; the total has already fallen from 44.5 to 37.5.",
-   "risk": "Two near coin flips, so roughly a 1-in-4 shot. Most of the drop in the Jacksonville total is already in the number, and 75% of total bets are on the over. FanDuel's 39.5 is a better number for the under than DraftKings' 37.5. This morning's Medium idea lost: the Buccaneers and Colts covered but the Broncos won by 2 as 3-point favorites."
-  },
-  {
-   "id": "longshot",
-   "label": "Longshot",
-   "title": "Both underdogs to win outright",
-   "legs": [
-    [
-     "buf-gb",
-     "moneyline",
-     "home"
-    ],
-    [
-     "pit-jax",
-     "moneyline",
-     "away"
-    ]
-   ],
-   "why": "Green Bay is at home in the cold and wind with DE Micah Parsons and its top receivers cleared, and Buffalo is without pass rusher Greg Rousseau. Pittsburgh is 8-4, the same record as Jacksonville, and gets a rainy, low-scoring game where one turnover can decide it.",
-   "risk": "Small-stake flyer only. ESPN's model gives the Packers about 40% and the Steelers about 33%, so both winning is roughly a 1-in-8 shot. Sunday 3 PM prices: Packers +127, Steelers +233. This morning's Longshot is still alive: the Buccaneers and Colts won outright and the Chargers led 21-9 in the third quarter at 3 PM."
+   "why": "Pittsburgh's path to an upset is a wet, slow game decided by defense and field goals, like last week's 13-10 win over Houston. The Steelers are 8-4, the same record as Jacksonville, and bigger bettors have shown some interest in them overnight (27% of the moneyline dollars on 13% of the bets).",
+   "risk": "Small-stake flyer only. ESPN's model gives the Steelers about a 33% chance just to win, before adding the under. The odds shown multiply the two prices; your sportsbook will set its own same-game price. Monday 7 AM prices: Steelers +234, under 37.5 at -106."
   }
  ],
- "teasers": [
-  {
-   "id": "teaser-favs",
-   "label": "Favorites teaser",
-   "legs": [
-    [
-     "pit-jax",
-     "home"
-    ],
-    [
-     "buf-gb",
-     "away"
-    ]
-   ],
-   "why": "With two games left, this pairs the two favorites. The Jaguars go from -6.5 to -0.5, through the common winning margins of 3 and 6, so they just need to win. The Bills go from -2.5 to +3.5, so they can lose by a field goal and still cash. The Bills leg is the weaker one: teasing a small favorite across zero gains less than teasing through 3 and 7."
-  },
-  {
-   "id": "teaser-dogs",
-   "label": "Underdogs teaser",
-   "legs": [
-    [
-     "buf-gb",
-     "home"
-    ],
-    [
-     "pit-jax",
-     "away"
-    ]
-   ],
-   "why": "Moves the Packers from +2.5 to +8.5, through the two most common winning margins (3 and 7), at home in cold, windy weather that tends to keep games close. The Steelers go from +6.5 to +12.5 in a game with a total of only 37.5, where every point is worth more. This morning's underdogs teaser (Buccaneers and Colts) won."
-  }
- ]
+ "teasers": []
 }

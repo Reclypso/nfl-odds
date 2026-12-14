@@ -4,65 +4,47 @@
   {
    "game_id": "league",
    "type": "Other",
-   "published_at": "2026-12-13T15:00-08:00",
-   "headline": "Sunday afternoon: all nine early games are final, three late games are under way, and two games are left to bet (Bills at Packers tonight, Steelers at Jaguars Monday)",
-   "summary": "Early finals: Browns 27, Falcons 13; Bears 29, Dolphins 23 (Miami covered +16.5); Broncos 24, Jets 22 (the Jets covered +3); Commanders 22, Texans 19 in overtime; Colts 27, Eagles 0; Panthers 52, Saints 35; Buccaneers 33, Ravens 32; Lions 31, Titans 24 (Tennessee covered +9.5); Bengals 30, Chiefs 20. Several lines moved between the 7 AM update and kickoff: Panthers -5.5 to -7, Chiefs -2.5 to -1.5, Texans at Commanders total 45.5 to 44.5, Bears to win -2200 to -1560. How this morning's parlay ideas are doing: Safer needs the Seahawks to finish (Lions won; Seattle led 17-10 at halftime). Medium lost: the Buccaneers +2.5 and Colts +3 covered, but the Broncos won by only 2 as 3-point favorites. Longshot is still alive: the Buccaneers and Colts both won outright and the Chargers led the Raiders 21-9 in the third quarter at 3:00 PM PT. The underdogs teaser (Buccaneers +8.5, Colts +9) won; the favorites teaser has the Panthers leg home and needs the Jaguars on Monday. The Parlays section now shows new ideas built only from the two games that have not started.",
+   "published_at": "2026-12-14T07:01-08:00",
+   "headline": "Monday morning: 14 of 15 Week 14 games are final; only Steelers at Jaguars is left (5:15 PM PT). The board moves to Week 15 after tonight",
+   "summary": "Late Sunday finals: Chargers 41, Raiders 18 (the Chargers won outright as 3-point underdogs); 49ers 27, Rams 12 (49ers covered -4.5, under 46.5); Seahawks 38, Giants 10 (Seahawks covered -9.5, over 39.5); Bills 40, Packers 37 (Bills covered -2.5 by half a point; 77 points flew over 51.5 despite the cold). How Sunday's parlay ideas finished. Morning ideas: Safer won (Lions and Seahawks both won). Medium lost (Broncos won by 2 as 3-point favorites). Longshot won: the Buccaneers, Colts and Chargers all won outright as underdogs. The underdogs teaser won; the favorites teaser has the Panthers home and still needs the Jaguars to win tonight. Afternoon ideas: Safer (Bills and Jaguars to win) and Medium (Bills -2.5 and under 37.5 tonight) each have the Bills leg home and need tonight's leg. Longshot lost when the Packers lost. Both afternoon teasers have their Sunday-night leg home (Bills +3.5, Packers +8.5) and need the Jaguars to win or the Steelers to stay within 12.5 tonight. With one game left, the Parlays section now shows three same-game ideas for Monday night, and there are no teasers because a teaser needs two games.",
    "source_name": "ESPN NFL scoreboard",
    "source_url": "https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2"
   },
   {
-   "game_id": "buf-gb",
+   "game_id": "pit-jax",
    "type": "Line move",
-   "published_at": "2026-12-13T15:00-08:00",
-   "headline": "Bills at Packers: total now 51.5 at six books; Bills' price to win up to -151; wind forecast jumped to 28 mph gusts",
-   "summary": "Since the 7 AM update BetMGM, BetRivers and Fanatics joined DraftKings, Caesars and bet365 at 51.5 (over -108, under -111 at DraftKings); FanDuel is still 49.5, the best number for over bettors. The spread is Bills -2.5 at all seven books, and Buffalo's price to win at DraftKings went from -145 to -151 (Packers +122 to +127). About 61% of spread bets and dollars are on the Bills, and 65% of total bets and 72% of the dollars are on the over. The kickoff forecast for Green Bay changed: about 31°F and dry, but gusts up to 28 mph (this morning's forecast said 17). Strong wind hurts deep passing and kicking, which works against the over the public is betting.",
+   "published_at": "2026-12-14T07:01-08:00",
+   "headline": "Steelers at Jaguars: spread dips from Jaguars -6.5 to -6 at five books; FanDuel's total drops to 37.5; rain chance down to 62%",
+   "summary": "Overnight the spread came off -6.5 for the first time in days: DraftKings, BetMGM, Caesars, BetRivers and Fanatics are now Jaguars -6 (-110 both sides at DraftKings). FanDuel and bet365 still show -6.5, where Jaguars backers pay even money or close to it and Steelers +6.5 costs -120. So Steelers bettors get the best number (+6.5) at FanDuel or bet365, and Jaguars bettors should lay -6. The price to win barely moved (Jaguars -285 to -286 at DraftKings; FanDuel and bet365 are cheapest at -270; the Steelers pay the most at DraftKings, +234). The total is now 37.5 at all seven books: FanDuel finally dropped from 39.5, so the better under number is gone. Over money nudged the DraftKings price from -110 to -114, while the first-half total fell from 19.5 to 18.5. Betting splits: the Jaguars have 56% of spread bets and 63% of the dollars. On the moneyline the Steelers have only 13% of bets but 27% of the dollars (18% on Sunday), so some bigger bets are taking the underdog to win outright, which fits the spread dipping. 76% of total bets but only 64% of the dollars are on the over. Weather looks a little less wet but breezier than Sunday's forecast: about 67°F, 62% chance of rain (was 85%), gusts up to 18 mph (was 9). The spread opened at Jaguars -3 and the total at 44.5.",
    "source_name": "Action Network NFL odds",
    "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "game_id": "pit-jax",
+   "type": "QB status",
+   "published_at": "2026-12-14T07:01-08:00",
+   "headline": "Monday night quarterbacks: Mason Rudolph is priced as the Steelers' starter (181.5 passing yards); Trevor Lawrence at 225.5",
+   "summary": "DraftKings has passing props posted for Rudolph (181.5 yards, -112 both ways) and Lawrence (225.5, down from 227.5 on Sunday), which is how this page reads who the books expect to start; it is not an official depth-chart announcement. Rudolph threw for 286 yards with a touchdown and an interception in last week's 13-10 win over Houston. A backup quarterback on the road in possible rain is the main reason the Steelers' team total is only 15.5 points and the game total is 37.5.",
+   "source_name": "Action Network player props",
+   "source_url": "https://www.actionnetwork.com/nfl/props"
   },
   {
    "game_id": "pit-jax",
    "type": "Injury",
    "published_at": "2026-12-13T09:57-08:00",
    "headline": "Monday night: Jaguars RB Bhayshul Tuten (ankle/foot) likely to play; WR Parker Washington out, expected back next week",
-   "summary": "NFL Network's Mike Garafolo said Sunday \"the likelihood\" is that Tuten will be available against the Steelers; he is still officially questionable. Washington (shoulder) misses a third straight game. DraftKings has Tuten's rushing prop at 50.5 yards and +115 to score a touchdown, so the book is treating him as the lead back even with J.K. Dobbins active.",
+   "summary": "NFL Network's Mike Garafolo said Sunday \"the likelihood\" is that Tuten will be available against the Steelers; he is still officially questionable. Washington (shoulder) misses a third straight game. DraftKings has Tuten's rushing prop at 50.5 yards and +115 to score a touchdown, so the book is treating him as the lead back even with J.K. Dobbins active. Monday morning update (7:01 AM PT): Tuten is still officially questionable; his DraftKings rushing prop slipped from 50.5 to 49.5 yards and his touchdown price drifted from +115 to +140, a small sign the book expects him to share work with J.K. Dobbins. Inactives are announced about 90 minutes before the 5:15 PM PT kickoff.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "pit-jax",
-   "type": "Line move",
-   "published_at": "2026-12-13T15:00-08:00",
-   "headline": "Steelers at Jaguars: still Jaguars -6.5 everywhere; Jaguars' price to win eased from -300 to -285; total 37.5 with rain now 85% likely",
-   "summary": "The spread is Jaguars -6.5 at all seven books (-112 at DraftKings, as cheap as -107 at Caesars). Jacksonville's price to win at DraftKings eased from -300 to -285 and the Steelers went from +244 to +233 (FanDuel pays the most on Pittsburgh at +250). The bigger bets are on Jacksonville: 56% of spread bets but 64% of the dollars. The total is 37.5 at six books (over -110, under -109 at DraftKings) and 39.5 at FanDuel, the best number for under bettors. About 75% of total bets are on the over even though Monday's forecast got wetter: 85% chance of rain at kickoff, about 65°F, gusts under 10 mph. The total opened at 44.5.",
-   "source_name": "Action Network NFL odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds"
-  },
-  {
-   "game_id": "lar-sf",
-   "type": "QB status",
-   "published_at": "2026-12-13T04:31-08:00",
-   "headline": "Rams QB Matthew Stafford is playing through a UCL sprain in his throwing elbow",
-   "summary": "NFL Network's Ian Rapoport reported Sunday morning that Stafford has been playing through the sprain. He has no injury designation for the 49ers game and is expected to start. The betting market did not treat it as bad news: his passing prop at DraftKings rose from 199.5 to 206.5 yards overnight, the spread is still 49ers -5.5 at DraftKings (BetMGM and Fanatics dropped to -5), and the 49ers' price to win eased from -242 to -236.",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say"
   },
   {
    "game_id": "pit-jax",
    "type": "Injury",
    "published_at": "2026-12-12T13:37-08:00",
    "headline": "Monday night: Jaguars rule out WR Parker Washington; WR Jakobi Meyers cleared and new RB J.K. Dobbins will play; Steelers rule out three defenders",
-   "summary": "Official Saturday statuses. Jaguars: Washington (shoulder) is out; Meyers (ankle), TE Quintin Morris, LB Dennis Gardeck and S Antonio Johnson have no designation; RB Bhayshul Tuten (ankle/foot) is questionable; coach Liam Coen said newly acquired RB J.K. Dobbins will be active. Steelers: LB Jack Sawyer (knee) and CBs Brandin Echols (quadriceps) and Donte Kent (knee) are out; RB Rico Dowdle (concussion/illness) is questionable; TE Robert Tonyan (illness) is cleared. DraftKings now has a Tuten rushing prop (50.5 yards). A Parker Washington receiving prop (61.5) is still in the feed and is left off this page because he is out; Meyers' receiving prop (52.5 yards) is shown instead. The spread held at Jaguars -6.5 at all seven books; the Jaguars' price to win eased from -313 to -302. The Jaguars are a leg in the favorites teaser. Sunday morning update (6:59 AM PT): no new designations. Still Jaguars -6.5 at all seven books and -300 to win at DraftKings. Sunday afternoon update (3:00 PM PT): see the newer item on Tuten; no other designations changed.",
+   "summary": "Official Saturday statuses, unchanged as of Monday 7:01 AM PT. Jaguars: Washington (shoulder) is out; Meyers (ankle), TE Quintin Morris, LB Dennis Gardeck and S Antonio Johnson have no designation; RB Bhayshul Tuten (ankle/foot) is questionable; coach Liam Coen said newly acquired RB J.K. Dobbins will be active. Steelers: LB Jack Sawyer (knee) and CBs Brandin Echols (quadriceps) and Donte Kent (knee) are out, which thins Pittsburgh's pass defense; RB Rico Dowdle (concussion/illness) is questionable; TE Robert Tonyan (illness) is cleared. Washington's receiving prop is left off this page because he is out; Meyers' receiving prop (now 54.5 yards, up from 52.5) is shown instead. Game-day inactives come out about 3:45 PM PT, after this update.",
    "source_name": "ESPN",
    "source_url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play"
-  },
-  {
-   "game_id": "lac-lv",
-   "type": "Injury",
-   "published_at": "2026-12-11T15:46-08:00",
-   "headline": "Raiders TE Brock Bowers (ankle) expected to play; Chargers rule out RB Kimani Vidal and LB Daiyan Henley, WR Tre' Harris expected to play",
-   "summary": "Raiders coach Klint Kubiak said Friday he expects Bowers to play; his receiving prop is 66.5 yards. DE Maxx Crosby (back) has no injury designation and is set to play. Raiders DT JJ Pegues and CB Darrell Luter Jr. are out. For the Chargers, Vidal (knee) and Henley are out, WR Tre' Harris (back) did not practice Friday and is questionable, and TE David Njoku (shoulder) is cleared. The spread is Raiders -3 at DraftKings; the Chargers (+146) are a leg in the Longshot parlay. Saturday afternoon update (2:54 PM PT): Raiders -3 at DraftKings (-112), BetMGM, Caesars and Fanatics, -3.5 at bet365 and BetRivers (BetRivers was -2.5 in the morning) and -2.5 at FanDuel. Chargers to win is +148 at DraftKings. About 77% of spread bets are on the Raiders but only 61% of the dollars, and the money on who wins is split 50/50 even though 93% of those bets are on the Raiders, so the bigger bets are on the Chargers. Bowers' receiving prop is 64.5. Sunday morning update (6:59 AM PT): Tom Pelissero reported Bowers is expected to return and play, and ESPN's Jeremy Fowler reported Chargers WR Tre' Harris is expected to play; both are still officially questionable. Raiders -3 (-111) at DraftKings; the Chargers' price to win shortened from +148 to +141. About 76% of spread bets but only 63% of the dollars are on the Raiders. Bowers' receiving prop is 65.5.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "game_id": "min-ne",
@@ -72,42 +54,6 @@
    "summary": "Minnesota won as a -232 favorite but did not cover, so the 59% of spread bets on the Vikings lost, and so did the 69% of total bets on the over (19 points were scored). Kirk Cousins threw for 266 yards (over his 237.5 prop) with two interceptions and a lost fumble; Tommy DeVito threw for 163 (under 169.5) with two interceptions. Jordan Mason ran for 38 yards and the game's only touchdown, Rhamondre Stevenson ran for 34, and Justin Jefferson had 83 receiving yards (under 87.5). The numbers on this game's card are the closing lines, not live prices.",
    "source_name": "ESPN",
    "source_url": "https://www.espn.com/nfl/game/_/gameId/401873109"
-  },
-  {
-   "game_id": "nyg-sea",
-   "type": "Injury",
-   "published_at": "2026-12-11T20:35-08:00",
-   "headline": "Giants RB Cam Skattebo and WR Malik Nabers cleared to play; Seahawks rule out RT Abraham Lucas",
-   "summary": "Official Friday statuses: Skattebo (calf), Nabers (heel/finger), LB Abdul Carter, OT Jermaine Eluemunor and S Tyler Nubin have no injury designation, and CB Colton Hood (concussion) was cleared late Friday. RB Tyrone Tracy Jr. (hamstring) is questionable and coach John Harbaugh expects him to play, but he is on injured reserve and must be activated first. WR Charlie Jones is out. For Seattle, Lucas and CB Nehemiah Pritchett are out, DT Jarran Reed (toe) is doubtful, and G Quenton Nelson (knee) and P Michael Dickson are questionable; RB Emanuel Wilson and LB Ernest Jones IV are cleared. The news was mostly good for the Giants, yet the spread still moved against them, to Seahawks -9.5 (see the line-move item). Saturday afternoon update (2:54 PM PT): the Giants activated Tracy from injured reserve on Saturday; he is still listed as questionable. Sunday morning update (6:59 AM PT): no status changes overnight. McCarthy's passing prop is 189.5 and Skattebo's rushing prop 34.5.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "lar-sf",
-   "type": "Injury",
-   "published_at": "2026-12-11T18:37-08:00",
-   "headline": "Rams DE Myles Garrett expected to play; RB Kyren Williams cleared; 49ers WRs Mike Evans and Deebo Samuel Sr. expected to play after pregame tests",
-   "summary": "Coach Sean McVay said Friday that Garrett (hamstring) did not practice this week but has a good chance to play at San Francisco. Williams (toe) practiced fully and has no designation; Rams LB Omar Speights is out and CB Josh Wallace (hamstring) is doubtful. For the 49ers, Evans (Achilles) and Samuel (shoulder) are both questionable, as are G Dominick Puni (knee) and CB Upton Stout (shoulder); backup QB Mac Jones (ankle) has no designation. ESPN's feed has no entry for Rams QB Matthew Stafford since he practiced fully Wednesday, and it does not list him with a designation; his passing prop is 201.5 yards. On Saturday morning the line is 49ers -5.5 at DraftKings, Caesars, bet365 and Fanatics, -6 at BetMGM and BetRivers and -6.5 at FanDuel; the total is 46.5 everywhere. Brock Purdy's passing prop is 255.5 yards. Saturday afternoon update (2:54 PM PT): CBS Sports' Matt Zenitz reports Evans and Samuel are both likely to play. The spread is now 49ers -5.5 at six books (BetMGM and BetRivers came down from -6) and -6.5 at FanDuel, and the 49ers' price to win at DraftKings eased from -267 to -242 (Rams +200), a small lean toward the Rams. Stafford's passing prop is 199.5 and Purdy's is 256.5. Sunday morning update (6:59 AM PT): Tom Pelissero reported Garrett is expected to play. ESPN's Adam Schefter reported the 49ers expect both Evans and Samuel to play, though each will be tested before the game. All three are still officially questionable until inactives come out (about 11:55 AM PT). Rams QB Matthew Stafford is playing through an elbow sprain (see the newer item). Spread: 49ers -5.5 at DraftKings (-102), Caesars, bet365 and BetRivers, -5 at BetMGM and Fanatics, -6.5 at FanDuel.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "buf-gb",
-   "type": "Injury",
-   "published_at": "2026-12-11T13:18-08:00",
-   "headline": "Packers DE Micah Parsons and both top receivers cleared; RB Josh Jacobs reported good to go; Bills LB Greg Rousseau out",
-   "summary": "On Green Bay's Friday report Parsons (knee), DE Lukas Van Ness and WRs Christian Watson (ribs) and Matthew Golden (ankle) carry no injury designation. Jacobs (finger/ankle) and G Sean Rhyan are questionable, and WR Skyy Moore is out. Bills coach Joe Brady said pass rusher Greg Rousseau (knee) will not play. A healthy Packers offense and a missing Bills pass rusher fit the total rising to 50.5 to 51 and the Packers' team total going from 23.5 to 24.5. Bills -2.5 is unchanged. Sunday morning update (6:59 AM PT): Tom Pelissero reported Jacobs is good to go. The Packers activated C Jacob Monk and DT Jonathan Ford from injured reserve (both questionable). The total is up to 51.5 at three books. Sunday afternoon update (3:00 PM PT): no status changes in ESPN's feed since the morning. Official inactives come out about 3:50 PM PT, after this update, so Jacobs and guards Sean Rhyan and Aaron Banks are still officially questionable. DraftKings has Jacobs' rushing prop at 54.5 yards and prices him at -145 to score, which fits a player expected to suit up.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "nyg-sea",
-   "type": "QB status",
-   "published_at": "2026-12-04T16:19-08:00",
-   "headline": "Giants QB Jaxson Dart remains on injured reserve; J.J. McCarthy is priced as the starter",
-   "summary": "Dart is still recovering from knee surgery; coach John Harbaugh said Friday it would \"be a stretch\" for him to return even for the playoffs. DraftKings has a passing-yards prop posted for J.J. McCarthy (187.5 yards on Friday afternoon, down from 208.5 on Thursday), so the Seahawks -9.5 line assumes he starts on the cross-country trip.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
   }
  ]
 }
