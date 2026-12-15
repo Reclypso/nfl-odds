@@ -78,7 +78,8 @@ PROP_DEFS = [('core_bet_type_9_passing_yards', 'pass_yds', 'Passing yards', 'QB'
              ('core_bet_type_62_anytime_touchdown_scorer', 'anytime_td', 'Anytime touchdown', None)]
 # Week-specific: players officially out (or not activated from injured reserve) whose props still sit in the feed.
 # Their props are skipped so the card shows the next player instead of a bet that would be voided.
-RULED_OUT = {'Malik Willis', 'Quinshon Judkins', 'Parker Washington'}
+RULED_OUT = set()
+ROOFED = {'SoFi Stadium'}
 def build_props(event_id, T, a, h):
     out = []
     for key, typ, label, pos in PROP_DEFS:
@@ -140,7 +141,10 @@ for e in sorted(sb['events'], key=lambda e: (e['date'], e['id'])):
         g['final'] = {'away': int(side['away'].get('score') or 0), 'home': int(side['home'].get('score') or 0)}
     # weather
     w = wx.get(e['id'])
-    if g['indoor']:
+    if g['venue'] in ROOFED:   # ESPN lists SoFi as outdoor, but its fixed roof covers the whole field
+        g['indoor'] = True
+        g['weather'] = {'summary': 'Under a fixed roof, so rain and wind are not a factor.', 'source': 'ESPN venue info'}
+    elif g['indoor']:
         g['weather'] = {'summary': 'Indoors, so weather is not a factor.', 'source': 'ESPN venue info'}
     elif w and 'error' not in w:
         bits = [f"About {w['temp_f']}°F", f"wind up to {w['wind_mph']} mph (gusts {w['gust_mph']})", f"{w['precip_pct']}% chance of rain or snow"]
@@ -262,12 +266,12 @@ except Exception: pass
 meta = {
     'updated_at': now.isoformat(timespec='seconds'),
     'updated_at_pt': now.strftime('%A, %B %-d, %Y at %-I:%M %p PT'),
-    'season': 2026, 'week': 14, 'week_label': 'Week 14',
-    'week_start': '2026-12-10', 'week_end': '2026-12-14',
-    'primary_book': 'DraftKings', 'byes': ['Dallas Cowboys', 'Arizona Cardinals'],
+    'season': 2026, 'week': 15, 'week_label': 'Week 15',
+    'week_start': '2026-12-17', 'week_end': '2026-12-21',
+    'primary_book': 'DraftKings', 'byes': [],
     'sources': [
-        {'name': 'ESPN NFL scoreboard', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2', 'what': 'Schedule, kickoff times, TV, stadiums, team records.'},
-        {'name': 'ESPN game pages', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2', 'what': 'Matchup Predictor win chances and DraftKings lines used as a cross-check.'},
+        {'name': 'ESPN NFL scoreboard', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/15/year/2026/seasontype/2', 'what': 'Schedule, kickoff times, TV, stadiums, team records.'},
+        {'name': 'ESPN game pages', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/15/year/2026/seasontype/2', 'what': 'Matchup Predictor win chances and DraftKings lines used as a cross-check.'},
         {'name': 'Action Network NFL odds', 'url': 'https://www.actionnetwork.com/nfl/odds', 'what': 'Spread, moneyline, total, first-half lines and team totals from DraftKings, FanDuel, BetMGM, Caesars, bet365, BetRivers and Fanatics (New Jersey prices), plus opening lines.'},
         {'name': 'Action Network public betting', 'url': 'https://www.actionnetwork.com/nfl/public-betting', 'what': 'Share of bets (tickets) and share of dollars (money) on each side, from bets tracked in their app.'},
         {'name': 'Action Network player props', 'url': 'https://www.actionnetwork.com/nfl/props', 'what': 'Passing, rushing and receiving yards and anytime touchdown prices (DraftKings first, then FanDuel, then consensus).'},

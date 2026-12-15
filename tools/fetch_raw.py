@@ -4,7 +4,7 @@ import json, urllib.request, gzip, os, time, datetime, zoneinfo, concurrent.futu
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'raw')
 os.makedirs(RAW, exist_ok=True)
 PT = zoneinfo.ZoneInfo('America/Los_Angeles')
-DATES = ['20261210', '20261213', '20261214']
+DATES = ['20261217', '20261219', '20261220', '20261221']
 AN_BOOKS = '15,30,68,69,71,75,79,123,247,347,1005,2988'
 
 def get(u, tries=3):
@@ -50,7 +50,7 @@ save('espn_summary.json', {i: s for i, _, s in res})
 stamp['espn_odds'] = now()
 
 # Action Network scoreboard (multi-book, full game + first half)
-an = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds={AN_BOOKS}&week=14&seasonType=reg&periods=event,firsthalf')
+an = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds={AN_BOOKS}&week=15&seasonType=reg&periods=event,firsthalf')
 save('an_scoreboard.json', an)
 stamp['action_network'] = now()
 books = get('https://api.actionnetwork.com/web/v1/books')
@@ -64,7 +64,7 @@ PROP_TYPES = ['core_bet_type_9_passing_yards', 'core_bet_type_12_rushing_yards',
               'core_bet_type_16_receiving_yards', 'core_bet_type_62_anytime_touchdown_scorer']
 props = {}
 for t in PROP_TYPES:
-    d = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl/markets?week=14&seasonType=reg&bookIds=15,68,69,75&customPickTypes={t}')
+    d = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl/markets?week=15&seasonType=reg&bookIds=15,68,69,75&customPickTypes={t}')
     keep = ('book_id', 'type', 'side', 'player_id', 'odds', 'value', 'event_id', 'is_alt_market', 'line_status')
     mk = {}
     for book, per in (d.get('markets') or {}).items():
@@ -74,10 +74,9 @@ for t in PROP_TYPES:
 save('an_props.json', props)
 
 # Open-Meteo weather at outdoor stadiums (kickoff hour, local time)
-WX = {'NE': (42.09, -71.26), 'CIN': (39.095, -84.516), 'CLE': (41.506, -81.699), 'MIA': (25.958, -80.239),
-      'NYJ': (40.813, -74.074), 'PHI': (39.901, -75.167), 'WSH': (38.908, -76.864), 'CAR': (35.226, -80.853),
-      'BAL': (39.278, -76.623), 'SF': (37.403, -121.970), 'SEA': (47.595, -122.332), 'GB': (44.501, -88.062),
-      'JAX': (30.324, -81.637)}
+WX = {'PHI': (39.901, -75.167), 'BUF': (42.774, -78.787), 'GB': (44.501, -88.062), 'TEN': (36.166, -86.771),
+      'NYG': (40.813, -74.074), 'PIT': (40.447, -80.016), 'TB': (27.976, -82.503), 'WSH': (38.908, -76.864),
+      'CAR': (35.226, -80.853), 'KC': (39.049, -94.484)}   # SoFi (LAC, LAR) has a fixed roof: no forecast pulled
 wx = {}
 for e in events:
     c = e['competitions'][0]

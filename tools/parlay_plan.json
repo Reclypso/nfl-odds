@@ -3,60 +3,101 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "Same-game Monday night: Jaguars to win in a low-scoring game",
+   "title": "Two big favorites to win: 49ers and Broncos",
    "legs": [
     [
-     "pit-jax",
-     "moneyline",
-     "home"
-    ],
-    [
-     "pit-jax",
-     "total",
-     "under"
-    ]
-   ],
-   "why": "Only one Week 14 game is left, so all three ideas are same-game pairs from Steelers at Jaguars. ESPN's Matchup Predictor gives the Jaguars about a 67% chance to win at home against backup QB Mason Rudolph. Rain is now likely (79%) with gusts up to 22 mph, the Jaguars are without WR Parker Washington, and the total has fallen from 44.5 to 37.5. The Jaguars are also cheaper to back than this morning (-256, was -286).",
-   "risk": "Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower). Some books will not combine these in a regular parlay at all. This is the least risky of the three but still loses more often than it wins. The Jaguars got cheaper because bigger bets came in on Pittsburgh today: the Steelers have 48% of the moneyline dollars on 14% of the bets. 71% of total bets are on the over and 37.5 is already a low number. Monday 2:53 PM prices: Jaguars -256, under 37.5 at -108."
-  },
-  {
-   "id": "medium",
-   "label": "Medium",
-   "title": "Same-game Monday night: Jaguars run away with it",
-   "legs": [
-    [
-     "pit-jax",
-     "spread",
-     "home"
-    ],
-    [
-     "pit-jax",
-     "total",
-     "over"
-    ]
-   ],
-   "why": "A different story for the same game: if Jacksonville wins comfortably it probably scores in the high 20s, which also pushes the game over a low total of 37.5. The spread has come down from -6.5 on Sunday to -5.5 at six books, so the Jaguars now cover with a 6-point win (a field goal plus a touchdown would do), and the Steelers are missing two cornerbacks (Echols and Kent).",
-   "risk": "The odds shown multiply the two prices; your sportsbook will set its own same-game price, likely lower because these two legs tend to win together. This idea goes against today's bigger money: the line has moved a full point toward Pittsburgh since Sunday and the Steelers have 48% of the moneyline dollars on only 14% of the bets. The rain chance is up to 79% with gusts to 22 mph, which hurts the over. Monday 2:53 PM prices: Jaguars -5.5 at -113, over 37.5 at -111."
-  },
-  {
-   "id": "longshot",
-   "label": "Longshot",
-   "title": "Same-game Monday night: Steelers win an ugly one",
-   "legs": [
-    [
-     "pit-jax",
+     "sf-lac",
      "moneyline",
      "away"
     ],
     [
-     "pit-jax",
-     "total",
-     "under"
+     "den-lv",
+     "moneyline",
+     "away"
     ]
    ],
-   "why": "Pittsburgh's path to an upset is a wet, slow game decided by defense and field goals, like last week's 13-10 win over Houston. The Steelers are 8-4, the same record as Jacksonville, the forecast has turned wetter (79% chance of rain, gusts to 22 mph), and bigger bettors have kept coming in on them: 48% of the moneyline dollars on 14% of the bets, up from 27% this morning.",
-   "risk": "Small-stake flyer only. ESPN's model gives the Steelers about a 33% chance just to win, before adding the under. The price is worse than this morning (+211 at DraftKings, was +234), so much of the value the early bettors got is gone; BetRivers still shows +230. The odds shown multiply the two prices; your sportsbook will set its own same-game price. Monday 2:53 PM prices: Steelers +211, under 37.5 at -108."
+   "why": "Both teams only have to win, not cover a spread. ESPN's Matchup Predictor gives the 12-1 49ers about an 86% chance against the 2-11 Chargers on Thursday night, and the 10-3 Broncos about an 83% chance at the 5-8 Raiders. Both games are under a roof, so weather is not a factor. Bettors agree: 96% of win bets are on the 49ers and 97% on the Broncos.",
+   "risk": "Favorites this heavy pay little, and one upset sinks the whole ticket. The 49ers play on a short week and WR Mike Evans (Achilles) did not practice Monday; the Chargers just scored 41 on the Raiders. The Broncos beat the Jets by only 2 last week. These are early-week prices and will move; official injury reports start Wednesday (Tuesday for the Thursday game)."
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "title": "Three home/road favorites to cover: Commanders, Buccaneers, Bengals",
+   "legs": [
+    [
+     "atl-wsh",
+     "spread",
+     "home"
+    ],
+    [
+     "no-tb",
+     "spread",
+     "home"
+    ],
+    [
+     "cin-car",
+     "spread",
+     "away"
+    ]
+   ],
+   "why": "Each favorite faces a team with a clear problem. The Falcons (3-10) are on backup QB Andy Dalton with Michael Penix Jr. on injured reserve; 80% of the spread dollars are on Washington. The Saints (3-10) start Spencer Rattler again with Tyler Shough (shoulder) not expected to play, and just gave up 52 points; 73% of the spread dollars are on Tampa Bay. The Bengals (9-4) just beat the Chiefs by 10 and ESPN's model gives them about a 62% chance to win at Carolina.",
+   "risk": "All three must cover, not just win, and each spread has already moved toward the favorite (Commanders opened -3.5, Buccaneers -3.5, Bengals -2.5), so you are paying more than early bettors did. The Buccaneers and Commanders both won by only 1 and 3 points last week, and the Panthers just scored 52. The Bengals are laying the hook at -3.5: a 3-point win loses. Three-leg parlays lose far more often than they win."
+  },
+  {
+   "id": "longshot",
+   "label": "Longshot",
+   "title": "Three underdogs the bigger bettors like: Bears, Browns, Lions",
+   "legs": [
+    [
+     "chi-buf",
+     "moneyline",
+     "away"
+    ],
+    [
+     "cle-nyg",
+     "moneyline",
+     "away"
+    ],
+    [
+     "det-min",
+     "moneyline",
+     "away"
+    ]
+   ],
+   "why": "In all three games the underdog has far more of the money than of the bets, which usually means larger, sharper bettors are on them. Bears to win: 33% of bets but 52% of dollars (and the spread has come down from Bills -3.5 to -2.5). Browns: 40% of bets, 76% of dollars (spread down from Giants -4.5 to -3). Lions: 39% of bets, 68% of dollars, and ESPN's model calls Lions at Vikings a coin flip. All three underdogs have winning records (Bears 11-2, Browns 8-5, Lions 10-3).",
+   "risk": "Small-stake flyer only. All three underdogs are on the road and all three must win outright; ESPN's model gives the Bears about 40% and the Browns about 38%. The Lions line has swung hard toward Minnesota (the Lions opened as small favorites and are now +3.5), and RB Jahmyr Gibbs (ankle) is questionable, though the coach's early plan is for him to play. Early-week betting splits come from a small sample and can flip."
   }
  ],
- "teasers": []
+ "teasers": [
+  {
+   "id": "teaser-favs",
+   "label": "Favorites teaser",
+   "legs": [
+    [
+     "no-tb",
+     "home"
+    ],
+    [
+     "den-lv",
+     "away"
+    ]
+   ],
+   "why": "Moves both favorites from -6.5 down to -0.5, so the Buccaneers (home against the Saints' backup QB) and the Broncos (10-3, at the 5-8 Raiders) only need to win. Both moves cross the two most common winning margins, 3 and 6-7 points."
+  },
+  {
+   "id": "teaser-dogs",
+   "label": "Underdogs teaser",
+   "legs": [
+    [
+     "chi-buf",
+     "away"
+    ],
+    [
+     "bal-pit",
+     "away"
+    ]
+   ],
+   "why": "Moves both underdogs from +2.5 up to +8.5, through the key numbers 3 and 7. The 11-2 Bears would have to lose by 9 or more at Buffalo, and the Ravens, in a game with the week's lowest total (38.5, so points are scarce and a big margin is less likely), would have to lose by 9 or more at Pittsburgh. Risk: the Ravens are 4-9 and playing backup QB Jacoby Brissett."
+  }
+ ]
 }
