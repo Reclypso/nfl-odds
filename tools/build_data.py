@@ -99,6 +99,7 @@ def build_props(event_id, T, a, h):
                 p = players[pid]
                 if T.get(p.get('team_id')) != team: continue
                 if p.get('full_name') in RULED_OUT: continue
+                if (p.get('full_name') or '').strip().lower() in ('defense', 'd/st', ''): continue   # team-defense TD rows are not players
                 if typ == 'anytime_td':
                     o = sides.get('noside') or next(iter(sides.values()))
                     cand.append((iv(o['odds']), {'type': typ, 'label': label, 'player': p['full_name'], 'pos': p.get('position'), 'team': team, 'line': None, 'odds': iv(o['odds']), 'book': BOOKNAME[b]}))
