@@ -1,33 +1,22 @@
 {
- "updated_at": "2026-12-17T14:53:18-08:00",
+ "updated_at": "2026-12-18T06:51:48-08:00",
  "items": [
   {
-   "id": "n041",
+   "id": "n044",
    "game_id": "sf-lac",
-   "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "49ers at Chargers: spread opened Chargers -2.5, now 49ers -10; total opened 47.5, now 50.5",
-   "summary": "The favorite has flipped. The spread has moved 12.5 points toward the 49ers since it first opened. The over/under is up 3 points, so bettors now expect more scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
-   "source_name": "Action Network odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "type": "Other",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Final: 49ers 31, Chargers 21. 49ers covered -9.5 and the game went over 50.5",
+   "summary": "The 49ers covered the closing spread of -9.5 (77% of spread bets were on them). The 49ers closed at -538 to win. 52 points were scored, so the game went over the closing total of 50.5 (74% of total bets were on the over). The numbers on this game's card are the closing lines, not live prices.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/game/_/gameId/401873124",
    "auto": true
   },
   {
-   "id": "n040",
-   "game_id": "sf-lac",
-   "type": "Public vs sharp money",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "49ers at Chargers: 82% of spread bets are on the 49ers",
-   "summary": "This is one of the most one-sided games for the public this week (82% of bets, 72% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
-   "source_name": "Action Network public betting",
-   "source_url": "https://www.actionnetwork.com/nfl/public-betting",
-   "auto": true
-  },
-  {
-   "id": "n039",
+   "id": "n043",
    "game_id": "sea-phi",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Seahawks at Eagles: spread opened Eagles -1.5, now Seahawks -11.5; total opened 43.5, now 38.5",
    "summary": "The favorite has flipped. The spread has moved 13 points toward the Seahawks since it first opened. The over/under is down 5 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -35,21 +24,21 @@
    "auto": true
   },
   {
-   "id": "n038",
+   "id": "n042",
    "game_id": "sea-phi",
    "type": "Public vs sharp money",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "Seahawks at Eagles: 87% of spread bets are on the Seahawks",
-   "summary": "This is one of the most one-sided games for the public this week (87% of bets, 95% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Seahawks at Eagles: 88% of spread bets are on the Seahawks",
+   "summary": "This is one of the most one-sided games for the public this week (88% of bets, 95% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
    "source_name": "Action Network public betting",
    "source_url": "https://www.actionnetwork.com/nfl/public-betting",
    "auto": true
   },
   {
-   "id": "n037",
+   "id": "n041",
    "game_id": "chi-buf",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Bears at Bills: total opened 51.5, now 56.5",
    "summary": "The over/under is up 5 points, so bettors now expect more scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -57,21 +46,21 @@
    "auto": true
   },
   {
-   "id": "n036",
+   "id": "n040",
    "game_id": "chi-buf",
    "type": "Weather",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Bears at Bills: gusty wind and freezing cold in the forecast",
-   "summary": "Forecast at kickoff: about 31°F, gusts to 28 mph, 9% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
+   "summary": "Forecast at kickoff: about 29°F, gusts to 31 mph, 13% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
    "source_name": "Open-Meteo forecast",
    "source_url": "https://open-meteo.com/",
    "auto": true
   },
   {
-   "id": "n035",
+   "id": "n039",
    "game_id": "atl-wsh",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Falcons at Commanders: spread opened Commanders -3.5, now Commanders -5.5; total opened 46.5, now 41.5",
    "summary": "The spread has moved 2 points toward the Commanders since it first opened. The over/under is down 5 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -79,10 +68,10 @@
    "auto": true
   },
   {
-   "id": "n034",
+   "id": "n038",
    "game_id": "bal-pit",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Ravens at Steelers: spread opened Ravens -2.5, now Steelers -2.5; total opened 46.5, now 39.5",
    "summary": "The favorite has flipped. The spread has moved 5 points toward the Steelers since it first opened. The over/under is down 7 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -90,21 +79,21 @@
    "auto": true
   },
   {
-   "id": "n033",
+   "id": "n037",
    "game_id": "bal-pit",
    "type": "Weather",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Ravens at Steelers: gusty wind in the forecast",
-   "summary": "Forecast at kickoff: about 43°F, gusts to 22 mph, 3% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
+   "summary": "Forecast at kickoff: about 43°F, gusts to 24 mph, 1% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
    "source_name": "Open-Meteo forecast",
    "source_url": "https://open-meteo.com/",
    "auto": true
   },
   {
-   "id": "n032",
+   "id": "n036",
    "game_id": "cin-car",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Bengals at Panthers: total opened 47.5, now 55.5",
    "summary": "The over/under is up 8 points, so bettors now expect more scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -112,21 +101,32 @@
    "auto": true
   },
   {
-   "id": "n031",
-   "game_id": "jax-hou",
+   "id": "n035",
+   "game_id": "cle-nyg",
    "type": "Public vs sharp money",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "Jaguars at Texans: 78% of spread bets are on the Jaguars",
-   "summary": "This is one of the most one-sided games for the public this week (78% of bets, 86% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Browns at Giants: 75% of spread bets are on the Browns",
+   "summary": "This is one of the most one-sided games for the public this week (75% of bets, 73% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
    "source_name": "Action Network public betting",
    "source_url": "https://www.actionnetwork.com/nfl/public-betting",
    "auto": true
   },
   {
-   "id": "n030",
+   "id": "n034",
+   "game_id": "jax-hou",
+   "type": "Public vs sharp money",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Jaguars at Texans: 79% of spread bets are on the Jaguars",
+   "summary": "This is one of the most one-sided games for the public this week (79% of bets, 86% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
+   "source_name": "Action Network public betting",
+   "source_url": "https://www.actionnetwork.com/nfl/public-betting",
+   "auto": true
+  },
+  {
+   "id": "n033",
    "game_id": "mia-gb",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Dolphins at Packers: spread opened Packers -10.5, now Packers -13.5; total opened 45.5, now 42.5",
    "summary": "The spread has moved 3 points toward the Packers since it first opened. The over/under is down 3 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -134,32 +134,32 @@
    "auto": true
   },
   {
-   "id": "n029",
+   "id": "n032",
    "game_id": "mia-gb",
    "type": "Public vs sharp money",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "Dolphins at Packers: 87% of spread bets are on the Packers",
-   "summary": "This is one of the most one-sided games for the public this week (87% of bets, 87% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Dolphins at Packers: 88% of spread bets are on the Packers",
+   "summary": "This is one of the most one-sided games for the public this week (88% of bets, 90% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
    "source_name": "Action Network public betting",
    "source_url": "https://www.actionnetwork.com/nfl/public-betting",
    "auto": true
   },
   {
-   "id": "n028",
+   "id": "n031",
    "game_id": "mia-gb",
    "type": "Weather",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Dolphins at Packers: gusty wind in the forecast",
-   "summary": "Forecast at kickoff: about 40°F, gusts to 22 mph, 5% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
+   "summary": "Forecast at kickoff: about 39°F, gusts to 24 mph, 14% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
    "source_name": "Open-Meteo forecast",
    "source_url": "https://open-meteo.com/",
    "auto": true
   },
   {
-   "id": "n027",
+   "id": "n030",
    "game_id": "no-tb",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Saints at Buccaneers: spread opened Buccaneers -3.5, now Buccaneers -6.5; total opened 45.5, now 42.5",
    "summary": "The spread has moved 3 points toward the Buccaneers since it first opened. The over/under is down 3 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -167,10 +167,10 @@
    "auto": true
   },
   {
-   "id": "n026",
+   "id": "n029",
    "game_id": "nyj-ari",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Jets at Cardinals: spread opened Cardinals -1.5, now Jets -5.5",
    "summary": "The favorite has flipped. The spread has moved 7 points toward the Jets since it first opened. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -178,10 +178,10 @@
    "auto": true
   },
   {
-   "id": "n025",
+   "id": "n028",
    "game_id": "dal-lar",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Cowboys at Rams: spread opened Rams -6, now Rams -3.5",
    "summary": "The spread has moved 2.5 points toward the Cowboys since it first opened. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -189,10 +189,10 @@
    "auto": true
   },
   {
-   "id": "n024",
+   "id": "n027",
    "game_id": "den-lv",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Broncos at Raiders: spread opened Broncos -4.5, now Broncos -7; total opened 41.5, now 45.5",
    "summary": "The spread has moved 2.5 points toward the Broncos since it first opened. The over/under is up 4 points, so bettors now expect more scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -200,10 +200,10 @@
    "auto": true
   },
   {
-   "id": "n023",
+   "id": "n026",
    "game_id": "det-min",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Lions at Vikings: spread opened Lions -1.5, now Vikings -4.5",
    "summary": "The favorite has flipped. The spread has moved 6 points toward the Vikings since it first opened. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -211,21 +211,21 @@
    "auto": true
   },
   {
-   "id": "n022",
+   "id": "n025",
    "game_id": "det-min",
    "type": "Public vs sharp money",
-   "published_at": "2026-12-17T14:53:18-08:00",
-   "headline": "Lions at Vikings: 77% of spread bets are on the Lions",
-   "summary": "This is one of the most one-sided games for the public this week (77% of bets, 77% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
+   "published_at": "2026-12-18T06:51:48-08:00",
+   "headline": "Lions at Vikings: 79% of spread bets are on the Lions",
+   "summary": "This is one of the most one-sided games for the public this week (79% of bets, 79% of dollars). Heavy public sides often get a slightly worse number, so shop for the best line.",
    "source_name": "Action Network public betting",
    "source_url": "https://www.actionnetwork.com/nfl/public-betting",
    "auto": true
   },
   {
-   "id": "n021",
+   "id": "n024",
    "game_id": "ne-kc",
    "type": "Line move",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Patriots at Chiefs: spread opened Chiefs -2.5, now Chiefs -10.5; total opened 45.5, now 37.5",
    "summary": "The spread has moved 8 points toward the Chiefs since it first opened. The over/under is down 8 points, so bettors now expect less scoring. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
@@ -233,29 +233,128 @@
    "auto": true
   },
   {
-   "id": "n020",
+   "id": "n023",
    "game_id": "ne-kc",
    "type": "Weather",
-   "published_at": "2026-12-17T14:53:18-08:00",
+   "published_at": "2026-12-18T06:51:48-08:00",
    "headline": "Patriots at Chiefs: gusty wind in the forecast",
-   "summary": "Forecast at kickoff: about 59°F, gusts to 43 mph, 0% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
+   "summary": "Forecast at kickoff: about 57°F, gusts to 46 mph, 0% chance of rain or snow. Wind and rain make passing and kicking harder, which can favor the under. Forecasts this far out will change.",
    "source_name": "Open-Meteo forecast",
    "source_url": "https://open-meteo.com/",
    "auto": true
   },
   {
-   "id": "n019",
+   "id": "n022",
    "auto": false,
    "game_id": "sf-lac",
    "type": "Injury",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Tonight, 49ers at Chargers (5:15 PM PT): spread slips from 49ers -10.5 to -10 (-9.5 at two books); Chargers activate S Derwin James",
-   "summary": "The number came down through the day at every book: DraftKings, BetMGM, Caesars, BetRivers and Fanatics now have 49ers -10, FanDuel and bet365 -9.5, and the 49ers' price to win eased from -620 to -571 (it was -650 on Wednesday). The Chargers activated star safety Derwin James Jr. (hamstring) from injured reserve Thursday afternoon; he is still listed as questionable. Chargers WR Tre' Harris (back, questionable) \"hopes and expects to play\" per ESPN; RB Kimani Vidal (knee) and LB Daiyan Henley (knee) are out. For the 49ers, CB Deommodore Lenoir (knee) is out, and WRs Mike Evans (Achilles) and Deebo Samuel (shoulder), G Dominick Puni (knee) and LB Dre Greenlaw (neck) were all still questionable as of this 2:53 PM update: the inactives come out about 3:45 PM PT and were not available yet, so check them before betting. Brock Purdy's passing prop dropped from 263.5 to 259.5 yards and Justin Herbert's rose from 222.5 to 225.5. The public is still on San Francisco (82% of spread bets) but only 72% of the dollars, so the bigger bets lean to the Chargers plus the points. Total 50.5 (51 at four books).",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "49ers WR Mike Evans (Achilles) left Thursday's 31-21 win over the Chargers and did not return; Deebo Samuel aggravated his shoulder",
+   "summary": "Evans was ruled out during the game with the Achilles problem that had him questionable all week, and Samuel aggravated his right shoulder, though coach Kyle Shanahan said afterward he was not concerned. Both matter for next week's 49ers line. Thursday's pre-game inactives went the favorite's way: Evans, Samuel, G Dominick Puni and LB Dre Greenlaw were all active, while Chargers WR Tre' Harris (back) sat out and S Derwin James played. Brock Purdy threw for 327 yards and three touchdowns (his prop closed at 260.5) and Justin Herbert threw for 291 (prop 222.5), so both passing overs won. The 49ers leg of this board's Safer parlay won, so that parlay now uses a different game.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "id": "n021",
+   "auto": false,
+   "game_id": "jax-hou",
+   "type": "QB status",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Jaguars QB Trevor Lawrence (concussion) had not practiced through Thursday and there is still no Jaguars passing prop; Texans hold at -3.5",
+   "summary": "The Associated Press preview on ESPN says Lawrence, still in the concussion protocol, did not practice through Thursday and Quinn Ewers would start at Houston if he is out. The market reacted during the day: the Texans went from -3 to -3.5 at DraftKings, FanDuel and bet365 (-3 at BetMGM, Caesars and Fanatics, -2.5 at BetRivers), their price to win went from -152 to -171 (Jaguars +129 to +144), and the over/under fell from 42.5 to 41.5 at six of seven books. As of Friday morning there is no new word on Lawrence in ESPN's feed and DraftKings still has no Jaguars passing prop, a sign the book does not know who starts; it did post a receiving prop overnight (Parker Washington 55.5 yards). The Texans are -3.5 at five books now (-3 at BetMGM, -2.5 at BetRivers) and -174 to win (Jaguars +146). RB Bhayshul Tuten (ankle/foot) was limited again; his rushing prop dipped from 66.5 to 64.5 and his touchdown price went from +100 to +120. WR Parker Washington (shoulder) practiced in full. For Houston, WRs Tank Dell (shoulder) and Xavier Hutchinson (hip) stayed limited and C.J. Stroud's passing prop fell from 248.5 to 242.5. The public has not budged: 79% of spread bets and 86% of the dollars are still on Jacksonville, so the line is moving against the crowd. Friday's final injury report should settle Lawrence's status; the Jaguars clinch the AFC South with a win.",
+   "source_name": "ESPN (Associated Press game preview)",
+   "source_url": "https://www.espn.com/nfl/preview?gameId=401873132"
+  },
+  {
+   "id": "n020",
+   "auto": false,
+   "game_id": "mia-gb",
+   "type": "QB status",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Dolphins QB Malik Willis (groin) limited Thursday and still on injured reserve; no starter named between Willis and Kyle McCord",
+   "summary": "Coach Jeff Hafley said the two are splitting first-team snaps. Willis must be activated from injured reserve to play. DraftKings keeps a Willis passing prop posted (173.5 yards), which suggests the book leans toward him starting, but it is not an announcement; McCord threw for 315 yards last Sunday. RB Ollie Gordon II (ankle) moved up to a limited practice Thursday and DraftKings posted a rushing prop for him overnight (61.5 yards); there are still no Dolphins receiving props. WR Caleb Douglas (quadriceps) and LBs Josh Uche and Chop Robinson are off the questionable list. The 1-12 Dolphins are 13.5-point underdogs at six of seven books, total 42.5, with 88% of spread bets on Green Bay as of Friday morning (BetRivers is at 12.5).",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "id": "n019",
+   "auto": false,
+   "game_id": "mia-gb",
+   "type": "Injury",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Packers RB Josh Jacobs missed Thursday's practice with an illness (also finger/quadriceps); DE Micah Parsons (knee) was limited Wednesday",
+   "summary": "Jacobs was limited Wednesday and did not practice Thursday because of an illness; he is listed as questionable, but DraftKings still prices him to play (65.5 rushing yards, -195 to score). TE Tucker Kraft (knee) is on injured reserve for the rest of the season; Matthew Golden's receiving prop is 81.5 yards and Jordan Love's passing prop is 280.5. WR Christian Watson is not on the injury report. CB Brandon Cisse (ankle) is out. Green Bay is unchanged as a 13.5-point favorite (-880 to win). Friday morning's Lambeau forecast: gusts about 24 mph at 39 degrees, 14% chance of rain or snow.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "id": "n018",
+   "auto": false,
+   "game_id": "cle-nyg",
+   "type": "Injury",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Browns RB Quinshon Judkins and WR Denzel Boston (concussions) missed practice again Thursday; Giants C Bryan Hudson is out for the season",
+   "summary": "Judkins and Boston have now missed both practices and ESPN's fantasy report says Judkins could sit out again; Raheim Sanders and Dylan Sampson carried the load last week. As of Friday morning DraftKings has posted a Browns receiving prop (TE Harold Fannin Jr., 52.5 yards) and prices Raheim Sanders at +150 to score, but there is still no Browns rushing-yards prop, so the book is not sure who carries the ball. TE Harold Fannin Jr. (groin) was limited. For the Giants, ESPN reports Hudson (ankle) needs season-ending surgery, with John Michael Schmitz back at center; WR Darnell Mooney (knee) has still not practiced, OT Jermaine Eluemunor was added as questionable, and Malik Nabers' receiving prop is 61.5 yards. The line barely moved: Giants -3 at five books (bet365 and BetRivers -2.5), total 41.5. The bigger bets are still on Cleveland to win outright (+128): 51% of the bets but 64% of the dollars.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season"
+  },
+  {
+   "id": "n017",
+   "auto": false,
+   "game_id": "sea-phi",
+   "type": "QB status",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Saturday, Seahawks at Eagles: Eagles TE Dallas Goedert and CBs Riq Woolen and Kelee Ringo out; Seahawks add DT Jarran Reed as questionable; Seahawks' price to win rises to -720",
+   "summary": "Joe Milton starts at quarterback for the 4-9 Eagles (passing prop cut from 170.5 to 166.5 yards overnight) and loses his tight end: Goedert (shoulder) was ruled out Thursday, along with WR Darius Cooper (knee) and two cornerbacks, Woolen (quadriceps) and Ringo. DT Jalen Carter (neck) and LBs Jihaad Campbell and Jeremiah Trotter Jr. were cleared with no designation. DeVonta Smith's receiving prop is 58.5 yards. For Seattle, coach Mike Macdonald said Charbonnet (knee, \"not major\") is listed as questionable but expected to play; his rushing prop is unchanged at 75.5 yards and he is -140 to score. LB DeMarcus Lawrence (shoulder), CB Nehemiah Pritchett and S Ty Okada are out, and DT Jarran Reed (toe) was added as questionable on the final report; G Quenton Nelson (knee) has no designation. As of Friday morning the spread is Seahawks -11.5 at all seven books and has not moved, but the price to win got more expensive at DraftKings (-650 to -720; -625 at Caesars is the cheapest). Total 38.5 at DraftKings (39 to 39.5 elsewhere). 88% of spread bets and 95% of the dollars are on Seattle. The Philadelphia forecast is calm and cold (about 36°F, gusts 14 mph).",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "id": "n016",
+   "auto": false,
+   "game_id": "dal-lar",
+   "type": "Line move",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Cowboys at Rams: money came in on the Rams overnight (to win -188 to -212); RB Kyren Williams back to a full practice",
+   "summary": "The spread is still Rams -3.5 at all seven books, but the price on it flipped at DraftKings: Rams -3.5 went from -102 to -113 and Cowboys +3.5 from -117 to -106. The Rams' price to win went from -188 to -212 (Cowboys +158 to +177). The Rams' Thursday practice report reached ESPN's feed after the last update: RB Kyren Williams (toe) and WR Konata Mumpfield (chest) practiced in full and are off the questionable list, while CB Trent McDuffie (ankle) was limited. DE Myles Garrett (knee) did not practice Wednesday and the feed has no Thursday note for him. Davante Adams (hamstring, injured reserve) is not practicing this week and Puka Nacua is also on injured reserve. Blake Corum is still priced as the lead runner (100.5 rushing yards) with Kyren Williams +100 to score; Matthew Stafford's passing prop is 234.5 and Dak Prescott's eased from 257.5 to 255.5. Spread bets are split (52% Cowboys) with 54% of the dollars on the Rams. Total 51.5.",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "id": "n015",
+   "auto": false,
+   "game_id": "cin-car",
+   "type": "Line move",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Bengals at Panthers: spread stays Bengals -3.5 but the price shifted toward Carolina overnight with Joe Burrow (ribs) still questionable",
+   "summary": "At DraftKings the Bengals -3.5 went from -109 to -103 and the Panthers +3.5 from -110 to -117, and the Bengals' price to win eased from -194 to -189. That is the book making the Carolina side more expensive without changing the number, which often comes before a half-point move. All seven books are still at 3.5. Burrow was limited Thursday with a ribs injury; his passing prop is still posted (309.5 yards), so the books expect him to play. Friday afternoon's final injury report is the one to watch. 61% of spread bets and 65% of the dollars are on Cincinnati; total 55.5 (56 at three books).",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "id": "n014",
+   "auto": false,
+   "game_id": "no-tb",
+   "type": "Line move",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Saints at Buccaneers: Buccaneers' price to win drops from -329 to -302 with RB Bucky Irving still away from the team",
+   "summary": "The spread is unchanged at Buccaneers -6.5 at all seven books (price -113 to -110), but the moneyline moved toward New Orleans overnight: Buccaneers -329 to -302, Saints +265 to +246. Irving (ankle/personal) did not practice Wednesday or Thursday and there is nothing new on him in ESPN's feed this morning; Sean Tucker's rushing prop is 64.5 yards. Saints RB Alvin Kamara missed Thursday with an illness, LB Kaden Elliss (hamstring) did not practice and K Charlie Smyth (hip) was limited. Spread bets are 63% on Tampa Bay with the same share of dollars. Friday's final injury reports come out this afternoon.",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "id": "n013",
+   "auto": false,
+   "game_id": "det-min",
+   "type": "Line move",
+   "published_at": "2026-12-18T06:51-08:00",
+   "headline": "Lions at Vikings: Lions' price to win shortens again (+179 to +171) and the books are split from Vikings -3.5 to -4.5",
+   "summary": "DraftKings, FanDuel, bet365 and BetRivers have Vikings -4.5, BetMGM and Fanatics -4 and Caesars -3.5, so Vikings backers can lay a full point less by shopping; at DraftKings the Lions +4.5 now costs -120. The Vikings' price to win went from -215 to -205. The public is heavily on Detroit (79% of spread bets and dollars), and on the moneyline the Lions have 40% of the bets but 60% of the dollars. Kirk Cousins' passing prop fell from 246.5 to 243.5 yards and Justin Jefferson's receiving prop from 91.5 to 88.5. Lions RB Jahmyr Gibbs (ankle) was limited Thursday and is still questionable.",
+   "source_name": "Action Network odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "id": "n012",
    "auto": false,
    "game_id": "nyj-ari",
    "type": "Line move",
@@ -266,18 +365,7 @@
    "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
-   "id": "n017",
-   "auto": false,
-   "game_id": "jax-hou",
-   "type": "QB status",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Jaguars QB Trevor Lawrence (concussion) has not practiced through Thursday; Texans move from -3 to -3.5 and the total drops a point to 41.5",
-   "summary": "The Associated Press preview on ESPN says Lawrence, still in the concussion protocol, did not practice through Thursday and Quinn Ewers would start at Houston if he is out. The market reacted during the day: the Texans went from -3 to -3.5 at DraftKings, FanDuel and bet365 (-3 at BetMGM, Caesars and Fanatics, -2.5 at BetRivers), their price to win went from -152 to -171 (Jaguars +129 to +144), and the over/under fell from 42.5 to 41.5 at six of seven books. DraftKings still has no Jaguars passing or receiving prop. RB Bhayshul Tuten (ankle/foot) was limited again; his rushing prop dipped from 66.5 to 64.5 and his touchdown price went from +100 to +120. WR Parker Washington (shoulder) practiced in full. For Houston, WRs Tank Dell (shoulder) and Xavier Hutchinson (hip) stayed limited and C.J. Stroud's passing prop fell from 248.5 to 242.5. The public has not budged: 78% of spread bets and 86% of the dollars are still on Jacksonville, so the line is moving against the crowd. Friday's final injury report should settle Lawrence's status; the Jaguars clinch the AFC South with a win.",
-   "source_name": "ESPN (Associated Press game preview)",
-   "source_url": "https://www.espn.com/nfl/preview?gameId=401873132"
-  },
-  {
-   "id": "n016",
+   "id": "n011",
    "auto": false,
    "game_id": "no-tb",
    "type": "Injury",
@@ -288,7 +376,7 @@
    "source_url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving"
   },
   {
-   "id": "n015",
+   "id": "n010",
    "auto": false,
    "game_id": "no-tb",
    "type": "QB status",
@@ -299,7 +387,7 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "id": "n014",
+   "id": "n009",
    "auto": false,
    "game_id": "ind-ten",
    "type": "Line move",
@@ -310,29 +398,7 @@
    "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
-   "id": "n013",
-   "auto": false,
-   "game_id": "mia-gb",
-   "type": "QB status",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Dolphins QB Malik Willis (groin) limited Thursday and still on injured reserve; no starter named between Willis and Kyle McCord",
-   "summary": "Coach Jeff Hafley said the two are splitting first-team snaps. Willis must be activated from injured reserve to play. DraftKings keeps a Willis passing prop posted (173.5 yards), which suggests the book leans toward him starting, but it is not an announcement; McCord threw for 315 yards last Sunday. RB Ollie Gordon II (ankle) moved up to a limited practice Thursday but still has no rushing-yards prop, and there are no Dolphins receiving props. WR Caleb Douglas (quadriceps) and LBs Josh Uche and Chop Robinson are off the questionable list. The 1-12 Dolphins are 13.5-point underdogs at all seven books, total 42.5, with 87% of spread bets on Green Bay.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "id": "n012",
-   "auto": false,
-   "game_id": "mia-gb",
-   "type": "Injury",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Packers RB Josh Jacobs missed Thursday's practice with an illness (also finger/quadriceps); DE Micah Parsons (knee) was limited Wednesday",
-   "summary": "Jacobs was limited Wednesday and did not practice Thursday because of an illness; he is listed as questionable, but DraftKings still prices him to play (65.5 rushing yards, -195 to score). TE Tucker Kraft (knee) is on injured reserve for the rest of the season; Matthew Golden's receiving prop is 81.5 yards and Jordan Love's passing prop eased from 282.5 to 279.5. WR Christian Watson is not on the injury report. CB Brandon Cisse (ankle) is out. Green Bay is unchanged as a 13.5-point favorite (-870 to win). The Lambeau wind forecast eased since the morning: gusts about 22 mph (28 this morning) at 40 degrees.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "id": "n011",
+   "id": "n008",
    "auto": false,
    "game_id": "det-min",
    "type": "Injury",
@@ -343,7 +409,7 @@
    "source_url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings"
   },
   {
-   "id": "n010",
+   "id": "n007",
    "auto": false,
    "game_id": "ne-kc",
    "type": "QB status",
@@ -354,7 +420,7 @@
    "source_url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
   },
   {
-   "id": "n009",
+   "id": "n006",
    "auto": false,
    "game_id": "bal-pit",
    "type": "Injury",
@@ -365,18 +431,7 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "id": "n008",
-   "auto": false,
-   "game_id": "cle-nyg",
-   "type": "Injury",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Browns RB Quinshon Judkins and WR Denzel Boston (concussions) missed practice again Thursday; Giants C Bryan Hudson is out for the season",
-   "summary": "Judkins and Boston have now missed both practices and ESPN's fantasy report says Judkins could sit out again; Raheim Sanders and Dylan Sampson carried the load last week. DraftKings still has no Browns rushing or receiving props (Judkins' +145 touchdown price is posted but would normally be refunded if he is inactive). TE Harold Fannin Jr. (groin) was limited. For the Giants, ESPN reports Hudson (ankle) needs season-ending surgery, with John Michael Schmitz back at center; WR Darnell Mooney (knee) has still not practiced, OT Jermaine Eluemunor was added as questionable, and Malik Nabers' receiving prop rose from 58.5 to 63.5 yards. The line barely moved: Giants -3 at five books (bet365 -2.5, BetRivers -3.5), total 41.5. The bigger bets are still on Cleveland to win outright (+127): 49% of the bets but 64% of the dollars, though that gap narrowed from 44%/68% this morning.",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season"
-  },
-  {
-   "id": "n007",
+   "id": "n005",
    "auto": false,
    "game_id": "den-lv",
    "type": "Line move",
@@ -387,18 +442,7 @@
    "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
-   "id": "n006",
-   "auto": false,
-   "game_id": "dal-lar",
-   "type": "Injury",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Cowboys at Rams: no line movement; Rams still thin at receiver with Davante Adams not practicing this week",
-   "summary": "The Rams' Thursday practice report had not reached ESPN's feed by this update, so the latest is from Wednesday: RB Kyren Williams (toe) and WR Konata Mumpfield (chest) were limited and DE Myles Garrett (knee) sat out. Coach Sean McVay said Adams (hamstring, injured reserve) will not practice this week; Puka Nacua is also on injured reserve. The books price Blake Corum as the lead runner (99.5 rushing yards) with Kyren Williams at +100 to score. Matthew Stafford is playing through an elbow ligament sprain (passing prop 235.5 yards). For Dallas, TE Jake Ferguson (knee/ankle) was limited again Thursday. The Rams are -3.5 at all seven books (opened -6), -188 to win, total 51.5. Spread bets are split 50/50 with 60% of the dollars on the Rams; 75% of total bets are on the over (68% this morning).",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "id": "n005",
+   "id": "n004",
    "auto": false,
    "game_id": "atl-wsh",
    "type": "Injury",
@@ -409,24 +453,13 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "id": "n004",
+   "id": "n003",
    "auto": false,
    "game_id": "cin-car",
    "type": "QB status",
    "published_at": "2026-12-17T14:53-08:00",
    "headline": "New: Bengals QB Joe Burrow limited Thursday with a ribs injury; Panthers TE Darren Waller says he is unlikely to play",
    "summary": "Burrow appeared on Thursday's injury report as a limited participant (ribs) and ESPN's feed now lists him as questionable. The market did not react much: the Bengals are still -3.5 at six of seven books (BetRivers -4.5), -194 to win, and his passing prop only eased from 310.5 to 308.5 yards, which suggests the books expect him to play. Friday's report is the one to watch; if he were downgraded this line would move a lot. Bengals RB Samaje Perine (hip) was limited. For Carolina, Waller (knee) is now doubtful, G Damien Lewis (ankle) missed a second practice, DT Derrick Brown (calf) stayed limited and WR Xavier Legette (knee) will not return this season. Ja'Marr Chase's receiving prop rose from 92.5 to 95.5. The 55.5 total is the second highest on the board and the over is drawing more bets (72%, up from 64%).",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "id": "n003",
-   "auto": false,
-   "game_id": "sea-phi",
-   "type": "QB status",
-   "published_at": "2026-12-17T14:53-08:00",
-   "headline": "Saturday, Seahawks at Eagles: final injury report has Eagles TE Dallas Goedert and CBs Riq Woolen and Kelee Ringo out; Seahawks RB Zach Charbonnet questionable but expected to play",
-   "summary": "Joe Milton starts at quarterback for the 4-9 Eagles (passing prop 170.5 yards) and loses his tight end: Goedert (shoulder) was ruled out Thursday, along with WR Darius Cooper (knee) and two cornerbacks, Woolen (quadriceps) and Ringo. DT Jalen Carter (neck) and LBs Jihaad Campbell and Jeremiah Trotter Jr. were cleared with no designation. DeVonta Smith's receiving prop rose from 56.5 to 59.5 yards with Goedert out. For Seattle, coach Mike Macdonald said Charbonnet (knee, \"not major\") is listed as questionable but expected to play; his rushing prop is unchanged at 75.5 yards and -160 to score. LB DeMarcus Lawrence and CB Nehemiah Pritchett are out. No line movement: Seahawks -11.5 at six books (BetRivers -12.5), -650 to win, total 38.5 at DraftKings (39 to 39.5 elsewhere). 87% of spread bets and 95% of the dollars are on Seattle. The Philadelphia forecast is calm (about 39°F, gusts 14 mph).",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
