@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-21T06:56:13-08:00",
-  "updated_at_pt": "Monday, December 21, 2026 at 6:56 AM PT",
+  "updated_at": "2026-12-21T14:53:53-08:00",
+  "updated_at_pt": "Monday, December 21, 2026 at 2:53 PM PT",
   "season": 2026,
   "week": 15,
   "week_label": "Week 15",
@@ -47,11 +47,11 @@
    }
   ],
   "pulled_at": {
-   "espn_scoreboard": "2026-12-21T06:56:06-08:00",
-   "espn_odds": "2026-12-21T06:56:12-08:00",
-   "action_network": "2026-12-21T06:56:13-08:00",
-   "open_meteo": "2026-12-21T06:56:21-08:00",
-   "espn_injuries": "2026-12-21T06:56:22-08:00"
+   "espn_scoreboard": "2026-12-21T14:53:46-08:00",
+   "espn_odds": "2026-12-21T14:53:51-08:00",
+   "action_network": "2026-12-21T14:53:53-08:00",
+   "open_meteo": "2026-12-21T14:54:00-08:00",
+   "espn_injuries": "2026-12-21T14:54:01-08:00"
   }
  },
  "games": [
@@ -6226,10 +6226,10 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873139",
    "weather": {
-    "summary": "Outdoors. About 56\u00b0F, wind up to 22 mph (gusts 46), 0% chance of rain or snow.",
-    "temp_f": 56,
-    "wind_mph": 22,
-    "gust_mph": 46,
+    "summary": "Outdoors. About 55\u00b0F, wind up to 21 mph (gusts 36), 0% chance of rain or snow.",
+    "temp_f": 55,
+    "wind_mph": 21,
+    "gust_mph": 36,
     "precip_pct": 0,
     "source": "Open-Meteo forecast"
    },
@@ -6246,26 +6246,26 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 448,
-     "home": -610,
+     "away": 458,
+     "home": -620,
      "book": "DraftKings"
     },
     "total": {
-     "line": 37.5,
-     "over": -101,
-     "under": -119,
+     "line": 36.5,
+     "over": -113,
+     "under": -106,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
       "line": 12.5,
-      "over": -130,
-      "under": 100
+      "over": -120,
+      "under": -105
      },
      "home": {
       "line": 23.5,
-      "over": -120,
-      "under": -105
+      "over": -115,
+      "under": -110
      },
      "book": "DraftKings"
     },
@@ -6273,23 +6273,23 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -106
+       "odds": -105
       },
       "home": {
        "line": -6.5,
-       "odds": -113
+       "odds": -114
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 335,
-      "home": -445,
+      "away": 344,
+      "home": -459,
       "book": "DraftKings"
      },
      "total": {
       "line": 18.5,
-      "over": -120,
-      "under": 100,
+      "over": -110,
+      "under": -109,
       "book": "DraftKings"
      }
     },
@@ -6300,7 +6300,7 @@
       "player": "Tommy DeVito",
       "pos": "QB",
       "team": "NE",
-      "line": 160.5,
+      "line": 158.5,
       "over": -112,
       "under": -112,
       "book": "DraftKings"
@@ -6311,9 +6311,9 @@
       "player": "Patrick Mahomes",
       "pos": "QB",
       "team": "KC",
-      "line": 224.5,
-      "over": -112,
-      "under": -112,
+      "line": 228.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -6322,9 +6322,9 @@
       "player": "Rhamondre Stevenson",
       "pos": "RB",
       "team": "NE",
-      "line": 50.5,
-      "over": -108,
-      "under": -116,
+      "line": 52.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -6333,9 +6333,9 @@
       "player": "Kenneth Walker",
       "pos": "RB",
       "team": "KC",
-      "line": 85.5,
-      "over": -110,
-      "under": -114,
+      "line": 87.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -6344,9 +6344,9 @@
       "player": "Mack Hollins",
       "pos": "WR",
       "team": "NE",
-      "line": 28.5,
-      "over": -114,
-      "under": -110,
+      "line": 27.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -6355,7 +6355,7 @@
       "player": "Travis Kelce",
       "pos": "TE",
       "team": "KC",
-      "line": 41.5,
+      "line": 43.5,
       "over": -109,
       "under": -115,
       "book": "DraftKings"
@@ -6367,7 +6367,7 @@
       "pos": "RB",
       "team": "NE",
       "line": null,
-      "odds": 155,
+      "odds": 175,
       "book": "DraftKings"
      },
      {
@@ -6387,17 +6387,17 @@
       "pos": "RB",
       "team": "KC",
       "line": null,
-      "odds": -170,
+      "odds": -165,
       "book": "DraftKings"
      },
      {
       "type": "anytime_td",
       "label": "Anytime touchdown",
-      "player": "Josh Downs",
-      "pos": "WR",
+      "player": "Travis Kelce",
+      "pos": "TE",
       "team": "KC",
       "line": null,
-      "odds": 210,
+      "odds": 215,
       "book": "DraftKings"
      }
     ]
@@ -6416,13 +6416,13 @@
       }
      },
      "moneyline": {
-      "away": 448,
-      "home": -610
+      "away": 458,
+      "home": -620
      },
      "total": {
-      "line": 37.5,
-      "over": -101,
-      "under": -119
+      "line": 36.5,
+      "over": -113,
+      "under": -106
      }
     },
     {
@@ -6438,13 +6438,13 @@
       }
      },
      "moneyline": {
-      "away": 480,
-      "home": -650
+      "away": 540,
+      "home": -770
      },
      "total": {
       "line": 36.5,
-      "over": -115,
-      "under": -105
+      "over": -110,
+      "under": -110
      }
     },
     {
@@ -6456,15 +6456,15 @@
       },
       "home": {
        "line": -10.5,
-       "odds": -108
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 475,
-      "home": -625
+      "away": 525,
+      "home": -700
      },
      "total": {
-      "line": 37.0,
+      "line": 36.5,
       "over": -110,
       "under": -108
      }
@@ -6482,13 +6482,13 @@
       }
      },
      "moneyline": {
-      "away": 450,
+      "away": 475,
       "home": -675
      },
      "total": {
-      "line": 37.0,
-      "over": -113,
-      "under": -107
+      "line": 36.5,
+      "over": -114,
+      "under": -106
      }
     },
     {
@@ -6509,8 +6509,8 @@
      },
      "total": {
       "line": 36.5,
-      "over": -120,
-      "under": 100
+      "over": -111,
+      "under": -109
      }
     },
     {
@@ -6518,11 +6518,11 @@
      "spread": {
       "away": {
        "line": 10.5,
-       "odds": -112
+       "odds": -113
       },
       "home": {
        "line": -10.5,
-       "odds": -109
+       "odds": -107
       }
      },
      "moneyline": {
@@ -6530,9 +6530,9 @@
       "home": -625
      },
      "total": {
-      "line": 37.5,
-      "over": -106,
-      "under": -115
+      "line": 37.0,
+      "over": -109,
+      "under": -112
      }
     },
     {
@@ -6552,9 +6552,9 @@
       "home": -650
      },
      "total": {
-      "line": 37.5,
-      "over": -105,
-      "under": -115
+      "line": 36.5,
+      "over": -115,
+      "under": -105
      }
     }
    ],
@@ -6582,24 +6582,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 44,
-     "away_money": 32,
-     "home_tickets": 56,
-     "home_money": 68
+     "away_tickets": 38,
+     "away_money": 26,
+     "home_tickets": 62,
+     "home_money": 74
     },
     "moneyline": {
      "away_tickets": 6,
-     "away_money": 12,
+     "away_money": 15,
      "home_tickets": 94,
-     "home_money": 88
+     "home_money": 85
     },
     "total": {
-     "over_tickets": 82,
-     "over_money": 63,
-     "under_tickets": 18,
-     "under_money": 37
+     "over_tickets": 81,
+     "over_money": 67,
+     "under_tickets": 19,
+     "under_money": 33
     },
-    "sample_bets": 33745,
+    "sample_bets": 84959,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -6614,15 +6614,15 @@
    "id": "safer",
    "label": "Safer",
    "title": "Same-game Monday night: Chiefs to win a low-scoring, windy game",
-   "why": "Only one Week 15 game is left, so all three ideas are same-game pairs from Patriots at Chiefs (5:15 PM PT). ESPN's Matchup Predictor gives the Chiefs (9-4) about an 86% chance at home against a 7-6 Patriots team playing backup QB Tommy DeVito (chest/ribs, expected to play) without RB TreVeyon Henderson and WR A.J. Brown. The Arrowhead forecast is steady wind near 22 mph with gusts to 46, which hurts passing and kicking; the total opened at 45.5 and is 37.5, and the under is drawing bigger bets than its bet count (18% of bets, 37% of the dollars). DraftKings' Patriots team total is just 12.5.",
-   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Chiefs leg costs -610 and adds little, so this is mostly a bet on the under at a worse price than the under alone (-119 at DraftKings, -115 at BetRivers and Fanatics). 37.5 is already a very low number: 24-14 beats it, and one defensive or special-teams touchdown in the wind can do it. 82% of total bets are on the over. Sunday showed favorites this size are not automatic: the Commanders (-291) and Buccaneers (-298) both lost at home.",
+   "why": "Only one Week 15 game is left, so all three ideas are same-game pairs from Patriots at Chiefs (5:15 PM PT). ESPN's Matchup Predictor gives the Chiefs (9-4) about an 86% chance at home against a 7-6 Patriots team playing backup QB Tommy DeVito (chest/ribs, expected to play) without RB TreVeyon Henderson and WR A.J. Brown. The Arrowhead forecast is steady wind near 21 mph with gusts to 36 (eased from 46 in the morning forecast), which hurts passing and kicking; the total opened at 45.5 and is 36.5, and the under is drawing bigger bets than its bet count (19% of bets, 33% of the dollars). DraftKings' Patriots team total is just 12.5.",
+   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Chiefs leg costs -620 and adds little, so this is mostly a bet on the under. The number fell from 37.5 to 36.5 on Monday, so the under is a point worse than it was this morning; BetRivers still has 37 (-112), where a 37-point game is a tie instead of a loss. 36.5 is already a very low number: 23-14 beats it, and one defensive or special-teams touchdown in the wind can do it. 81% of total bets are on the over. Sunday showed favorites this size are not automatic: the Commanders (-291) and Buccaneers (-298) both lost at home.",
    "legs": [
     {
      "game_id": "ne-kc",
      "market": "moneyline",
      "side": "home",
      "pick": "Chiefs to win (moneyline)",
-     "odds": -610,
+     "odds": -620,
      "book": "DraftKings",
      "model_win_pct": 85.5
     },
@@ -6630,9 +6630,9 @@
      "game_id": "ne-kc",
      "market": "total",
      "side": "under",
-     "line": 37.5,
-     "pick": "Under 37.5 total points",
-     "odds": -119,
+     "line": 36.5,
+     "pick": "Under 36.5 total points",
+     "odds": -106,
      "book": "DraftKings"
     }
    ]
@@ -6640,9 +6640,9 @@
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Same-game Monday night: Patriots keep it within 10.5 and the game stays under 37.5",
-   "why": "The two legs tell one story: when few points are scored, it is hard for the favorite to win by 11 or more. With a total of 37.5, a Chiefs cover needs something like 24-13. Gusts to 46 mph push both teams toward the run; Rhamondre Stevenson's rushing prop has climbed from 45.5 to 50.5 since Sunday morning, and Patrick Mahomes' passing prop is a modest 224.5. The Patriots' last game was a 10-9 loss, and their defense has kept them in games without Drake Maye.",
-   "risk": "This goes against today's bigger money on the spread: the Chiefs -10.5 has 56% of the bets and 68% of the dollars, up from 58% of the dollars on Sunday. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. Caesars offers Patriots +11 (-112), half a point better than DraftKings' +10.5 (-109). The Patriots' offense could give the Chiefs short fields with DeVito playing hurt; a turnover or two turns 17-10 into 27-10.",
+   "title": "Same-game Monday night: Patriots keep it within 10.5 and the game stays under 36.5",
+   "why": "The two legs tell one story: when few points are scored, it is hard for the favorite to win by 11 or more. With a total of 36.5, a Chiefs cover needs something like 24-12. Gusts to 36 mph push both teams toward the run; Rhamondre Stevenson's rushing prop has climbed from 45.5 to 52.5 since Sunday morning, and Patrick Mahomes' passing prop is a modest 228.5. The Patriots' last game was a 10-9 loss, and their defense has kept them in games without Drake Maye.",
+   "risk": "This goes against today's bigger money on the spread: the Chiefs -10.5 has 62% of the bets and 74% of the dollars, up from 68% of the dollars this morning and 58% on Sunday. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. Caesars offers Patriots +11 (-112), half a point better than DraftKings' +10.5 (-109). The Patriots' offense could give the Chiefs short fields with DeVito playing hurt; a turnover or two turns 17-10 into 27-10.",
    "legs": [
     {
      "game_id": "ne-kc",
@@ -6658,9 +6658,9 @@
      "game_id": "ne-kc",
      "market": "total",
      "side": "under",
-     "line": 37.5,
-     "pick": "Under 37.5 total points",
-     "odds": -119,
+     "line": 36.5,
+     "pick": "Under 36.5 total points",
+     "odds": -106,
      "book": "DraftKings"
     }
    ]
@@ -6669,15 +6669,15 @@
    "id": "longshot",
    "label": "Longshot",
    "title": "Same-game Monday night: Patriots win an ugly one in the wind",
-   "why": "Small-stake flyer. New England's path to an upset is a slow, wind-wrecked game decided by defense, the run game and field position, the same kind of game as its 10-9 loss to the Vikings last time out. Gusts to 46 mph are the sort of thing that drags a big favorite into a one-score game, and underdogs won outright all over the Week 15 board (Falcons +237, Saints +249, Panthers +158, Jaguars +158, Lions +146). The Patriots' share of the win-bet dollars (12%) is double their share of the bets (6%).",
-   "risk": "ESPN's model gives the Patriots about a 14% chance just to win, before adding the under. 94% of win bets are on the Chiefs and the Chiefs' price got more expensive overnight (-590 to -610). Shop the price: FanDuel pays +480 on the Patriots against DraftKings' +448. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Expect to lose this ticket most of the time.",
+   "why": "Small-stake flyer. New England's path to an upset is a slow, wind-wrecked game decided by defense, the run game and field position, the same kind of game as its 10-9 loss to the Vikings last time out. Gusts to 36 mph are the sort of thing that drags a big favorite into a one-score game, and underdogs won outright all over the Week 15 board (Falcons +237, Saints +249, Panthers +158, Jaguars +158, Lions +146). The Patriots' share of the win-bet dollars (15%) is more than double their share of the bets (6%).",
+   "risk": "ESPN's model gives the Patriots about a 14% chance just to win, before adding the under. 94% of win bets are on the Chiefs and the Chiefs' price keeps getting more expensive (-590 Sunday, -610 this morning, -620 now). Shop the price: FanDuel pays +540 on the Patriots against DraftKings' +458. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Expect to lose this ticket most of the time.",
    "legs": [
     {
      "game_id": "ne-kc",
      "market": "moneyline",
      "side": "away",
      "pick": "Patriots to win (moneyline)",
-     "odds": 448,
+     "odds": 458,
      "book": "DraftKings",
      "model_win_pct": 14.4
     },
@@ -6685,9 +6685,9 @@
      "game_id": "ne-kc",
      "market": "total",
      "side": "under",
-     "line": 37.5,
-     "pick": "Under 37.5 total points",
-     "odds": -119,
+     "line": 36.5,
+     "pick": "Under 36.5 total points",
+     "odds": -106,
      "book": "DraftKings"
     }
    ]

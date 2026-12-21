@@ -51,27 +51,9 @@
    "type": "QB status",
    "published_at": "2026-12-21T06:58-08:00",
    "headline": "Patriots QB Tommy DeVito (chest/ribs) is expected to play Monday night at Kansas City, NFL Network's Ian Rapoport reports; he is still officially questionable",
-   "summary": "ESPN's injury feed, updated just after 6:00 AM PT Monday, says DeVito is expected to start even though the Patriots list him as questionable. He has started since Drake Maye (fibula) went down; rookie Behren Morton is the backup. The books were already pricing DeVito as the starter, so the news did not move the spread: Chiefs -10.5 at six of seven books (Caesars -11). His passing prop is 160.5 yards at DraftKings (-112 both ways), unchanged from Sunday. The rest of the report is the same: RB TreVeyon Henderson (illness) and OT Caleb Lomu (knee) are out, WR DeMario Douglas (ankle/hip) is questionable, and WR A.J. Brown is on injured reserve. For the Chiefs, Patrick Mahomes (knee/hamstring) has no limits according to coach Andy Reid (passing prop 224.5), and OT Jaylon Moore (ankle), DT Bryson Eason and LB Jeffrey Bassa are questionable. Official inactive lists come out about 3:45 PM PT; kickoff is 5:15 PM PT.",
+   "summary": "ESPN's injury feed, updated just after 6:00 AM PT Monday, says DeVito is expected to start even though the Patriots list him as questionable. He has started since Drake Maye (fibula) went down; rookie Behren Morton is the backup. The books were already pricing DeVito as the starter, so the news did not move the spread: Chiefs -10.5 at six of seven books (Caesars -11). His passing prop was 160.5 yards at DraftKings on Monday morning and is 158.5 (-112 both ways) as of 2:55 PM PT. The rest of the report is the same: RB TreVeyon Henderson (illness) and OT Caleb Lomu (knee, placed on injured reserve Monday afternoon) are out, WR DeMario Douglas (ankle/hip) is questionable, and WR A.J. Brown is on injured reserve. For the Chiefs, Patrick Mahomes (knee/hamstring) has no limits according to coach Andy Reid (passing prop 228.5 as of 2:55 PM PT), and OT Jaylon Moore (ankle), DT Bryson Eason, LB Jeffrey Bassa and CB L'Jarius Sneed (knee, added Monday) are questionable. Official inactive lists come out about 3:45 PM PT; kickoff is 5:15 PM PT.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "ne-kc",
-   "type": "Line move",
-   "published_at": "2026-12-21T06:58-08:00",
-   "headline": "Patriots at Chiefs: DraftKings total goes back up to 37.5 (was 36.5 Sunday afternoon), but the under now costs -119; Chiefs to win -590 to -610",
-   "summary": "The books disagree on the total: DraftKings, BetRivers and Fanatics have 37.5, BetMGM and Caesars 37, FanDuel and bet365 36.5. At DraftKings the under 37.5 is the expensive side (-119, over -101), so the half-point came back without the price favoring the over. If you like the over, FanDuel's 36.5 (-115) is a point better; if you like the under, 37.5 at BetRivers or Fanatics (-115) is cheaper than DraftKings. The spread is steady at Chiefs -10.5 (-110); BetRivers moved from -10 to -10.5, so the only different number is Caesars at -11. Chiefs to win went from -590 to -610 at DraftKings (Patriots +448; FanDuel pays +480). The first-half total fell from 19.5 to 18.5. Rhamondre Stevenson's rushing prop rose again, 48.5 to 50.5 yards, and his touchdown price shortened from +175 to +155 with TreVeyon Henderson out. The wind forecast got slightly worse overnight: about 56 degrees, steady wind near 22 mph and gusts to 46 mph (42 on Sunday afternoon), no rain.",
-   "source_name": "Action Network NFL odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds"
-  },
-  {
-   "game_id": "ne-kc",
-   "type": "Public vs sharp money",
-   "published_at": "2026-12-21T06:58-08:00",
-   "headline": "Patriots at Chiefs: the dollars have moved toward the Chiefs -10.5 (56% of bets, 68% of the money); 82% of total bets are on the over but only 63% of the dollars",
-   "summary": "On Sunday afternoon the Chiefs had 52% of spread bets and 58% of the dollars; Monday morning it is 56% and 68%, so the larger bets are laying the points with Kansas City. On the win bet, 94% of bets and 88% of the dollars are on the Chiefs. On the total, the over has 82% of the bets but 63% of the money (57% on Sunday afternoon, 77% Sunday morning), so the under is still getting bigger bets than its bet count suggests, which fits a forecast with gusts to 46 mph. Numbers are from Action Network's sample of about 33,700 tracked bets, not the whole market.",
-   "source_name": "Action Network public betting",
-   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
   },
   {
    "game_id": "league",
@@ -81,6 +63,33 @@
    "summary": "All four went over their totals. The Lions won outright as +146 underdogs and tied the Bears for first in the NFC North; the Broncos won but did not cover -6.5; the Rams covered -3.5 and knocked the Cowboys out of the playoff race; the Jets covered -4.5. The ideas on this page: Sunday morning's Safer parlay (Packers and Broncos to win) won. From Sunday afternoon's set, the Lions +3.5 leg, the Lions-Vikings over 46.5 leg and the Lions-to-win leg all won, so the Safer, Medium and Longshot tickets each need only their Chiefs or Patriots leg tonight (Chiefs to win, Chiefs -10.5, Patriots to win). The favorites teaser lost by half a point (Vikings +2.5 lost by 3); the underdogs teaser has Lions +9.5 home and still needs Patriots +16.5. Injuries to watch for Week 16 lines, per ESPN: Lions WR Amon-Ra St. Brown left with a rib injury and will be re-evaluated Monday, and Eagles QB Joe Milton III has a high ankle sprain that puts the rest of his season in doubt. With one game left, the three ideas below are same-game pairs from Patriots at Chiefs. The board moves to Week 16 after tonight's game.",
    "source_name": "ESPN",
    "source_url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
+  },
+  {
+   "game_id": "ne-kc",
+   "type": "Line move",
+   "published_at": "2026-12-21T14:58-08:00",
+   "headline": "Patriots at Chiefs: total drops back to 36.5 at six of seven books (DraftKings was 37.5 this morning); Chiefs to win now -620, and as high as -770 at FanDuel",
+   "summary": "Compared with the 6:56 AM update: the DraftKings total went from 37.5 to 36.5, and the over is now the pricier side (-113, under -106; this morning the under 37.5 cost -119). BetMGM, Caesars and Fanatics also came down to 36.5, joining FanDuel and bet365; BetRivers is the only book higher, at 37 (under -112). The spread has not moved: Chiefs -10.5 (-110) at DraftKings, Caesars still the only -11. The win price kept climbing: Chiefs -610 to -620 at DraftKings, -650 to -770 at FanDuel and -625 to -700 at BetMGM. If you want the Patriots to win, FanDuel pays the most (+540, was +480) against +458 at DraftKings; if you want the Chiefs to win, DraftKings' -620 is the cheapest. First half: Chiefs -6.5, total 18.5 (over -110, was -120). Props moved toward the run and toward the Chiefs: Rhamondre Stevenson rushing 50.5 to 52.5 yards (his touchdown price drifted from +155 to +175), Kenneth Walker rushing 85.5 to 87.5, Patrick Mahomes passing 224.5 to 228.5, Tommy DeVito passing 160.5 to 158.5, Travis Kelce receiving 41.5 to 43.5. The wind forecast eased a little: about 55 degrees, steady wind near 21 mph with gusts to 36 mph (the morning forecast said 46), no rain. That is still strong enough to affect deep passes and long kicks.",
+   "source_name": "Action Network NFL odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "game_id": "ne-kc",
+   "type": "Public vs sharp money",
+   "published_at": "2026-12-21T14:58-08:00",
+   "headline": "Patriots at Chiefs: Chiefs -10.5 now has 62% of spread bets and 74% of the dollars (56% / 68% this morning); the under's share of the money slipped to 33%",
+   "summary": "The lean toward Kansas City on the spread keeps growing: 52% of bets and 58% of the dollars on Sunday afternoon, 56% and 68% Monday morning, 62% and 74% at 2:55 PM PT. Even so, the spread has stayed at -10.5, which means the books have not needed to move to -11 to balance it (only Caesars is there). On the win bet, 94% of bets and 85% of the dollars are on the Chiefs; the Patriots' 15% share of the dollars is more than double their 6% share of bets, so a few larger bets are taking the big underdog price. On the total, the over has 81% of the bets and 67% of the dollars (63% this morning). The under still draws bigger bets than its bet count (19% of bets, 33% of dollars), but less so than earlier, even though the number dropped from 37.5 to 36.5. Numbers are from Action Network's sample of about 85,000 tracked bets (33,700 this morning), not the whole market.",
+   "source_name": "Action Network public betting",
+   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
+  },
+  {
+   "game_id": "ne-kc",
+   "type": "Injury",
+   "published_at": "2026-12-21T14:58-08:00",
+   "headline": "Patriots put first-round OT Caleb Lomu (knee) on injured reserve; Chiefs add CB L'Jarius Sneed (knee) as questionable. Inactive lists are due about 3:45 PM PT",
+   "summary": "ESPN reports the Patriots placed rookie tackle Caleb Lomu on injured reserve Monday with a right knee injury, ending his regular season. He was already ruled out for tonight, so this does not change the line, but it leaves a thinner offensive line in front of a quarterback (Tommy DeVito) playing through a chest/rib injury against a Chiefs pass rush at home. On the Kansas City side, ESPN's injury feed added CB L'Jarius Sneed (knee) as questionable on Monday afternoon; OT Jaylon Moore (ankle), DT Bryson Eason (illness), DT Omarr Norman-Lott (knee) and LB Jeffrey Bassa (ankle) were already questionable. Nothing new on DeVito beyond the morning report that he is expected to play; his passing prop is still posted (158.5), which fits that. This update was made before the official inactive lists, which come out about 90 minutes before the 5:15 PM PT kickoff, so check those before betting.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
   }
  ]
 }
