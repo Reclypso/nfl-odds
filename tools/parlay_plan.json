@@ -3,7 +3,7 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "Chiefs to win Monday, plus the Lions getting 3.5 points tonight",
+   "title": "Same-game Monday night: Chiefs to win a low-scoring, windy game",
    "legs": [
     [
      "ne-kc",
@@ -11,83 +11,52 @@
      "home"
     ],
     [
-     "det-min",
-     "spread",
-     "away"
+     "ne-kc",
+     "total",
+     "under"
     ]
    ],
-   "why": "Only two games are left in Week 15, so every idea here uses Lions at Vikings (tonight, 5:20 PM PT) and Patriots at Chiefs (Monday, 5:15 PM PT). The Chiefs (9-4) only have to win at home: ESPN's Matchup Predictor gives them about an 86% chance against a 7-6 Patriots team whose quarterback, Tommy DeVito (chest/ribs), is questionable and whose RB TreVeyon Henderson was ruled out Sunday. The Lions (10-3) do not have to win, only stay within a field goal: ESPN's model calls the game a coin flip (49% Lions), the spread dropped a full point toward Detroit today (Vikings -4.5 to -3.5 at all seven books), and the Lions have 37% of the win bets but 86% of the win-bet dollars, a sign the bigger bets are on them.",
-   "risk": "Two legs, both must hit. You are getting a worse Lions number than this morning's +4.5, and Lions +3.5 is cheaper at FanDuel and BetMGM (-105) than at DraftKings (-112). The Lions will start 35-year-old Chris Hubbard at left tackle, signed Dec. 9 with no snaps this season, against a Vikings defense that blitzes heavily; 78% of spread bets are on Detroit, so this is also the public side. The Chiefs leg costs -590 and pays little; Arrowhead's forecast has gusts to 42 mph, and heavy wind tends to keep games close and strange. Sunday was a reminder of how often favorites lose: the Commanders (-291), Buccaneers (-298), Texans (-188) and Bengals (-189) all lost outright. This morning's version of this parlay had the Packers (won 28-7) and the Broncos, who trailed the Raiders 20-17 at halftime when this was written."
+   "why": "Only one Week 15 game is left, so all three ideas are same-game pairs from Patriots at Chiefs (5:15 PM PT). ESPN's Matchup Predictor gives the Chiefs (9-4) about an 86% chance at home against a 7-6 Patriots team playing backup QB Tommy DeVito (chest/ribs, expected to play) without RB TreVeyon Henderson and WR A.J. Brown. The Arrowhead forecast is steady wind near 22 mph with gusts to 46, which hurts passing and kicking; the total opened at 45.5 and is 37.5, and the under is drawing bigger bets than its bet count (18% of bets, 37% of the dollars). DraftKings' Patriots team total is just 12.5.",
+   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Chiefs leg costs -610 and adds little, so this is mostly a bet on the under at a worse price than the under alone (-119 at DraftKings, -115 at BetRivers and Fanatics). 37.5 is already a very low number: 24-14 beats it, and one defensive or special-teams touchdown in the wind can do it. 82% of total bets are on the over. Sunday showed favorites this size are not automatic: the Commanders (-291) and Buccaneers (-298) both lost at home."
   },
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Chiefs to cover 10.5, and Lions-Vikings to go over 46.5",
+   "title": "Same-game Monday night: Patriots keep it within 10.5 and the game stays under 37.5",
    "legs": [
     [
      "ne-kc",
      "spread",
-     "home"
+     "away"
     ],
     [
-     "det-min",
+     "ne-kc",
      "total",
-     "over"
+     "under"
     ]
    ],
-   "why": "The Chiefs laying 10.5 has drawn the bigger bets: 52% of spread bets but 58% of the dollars, and the Patriots' offense is thin (DeVito questionable, Henderson out, WR A.J. Brown on injured reserve, WR DeMario Douglas questionable); DraftKings' Patriots team total is only 12.5. Lions at Vikings is indoors with two 10-3 teams, the total rose from 45.5 to 46.5 today, and 73% of total bets and 73% of the dollars are on the over. Both quarterbacks' passing props went up today (Jared Goff 240.5 to 245.5, Kirk Cousins 246.5 to 248.5).",
-   "risk": "The Chiefs must win by 11 or more in a game with a total of just 36.5 and gusts to 42 mph in the forecast; when scoring is that low, a double-digit margin is hard to reach, and BetRivers has a better number at Chiefs -10 (-115). The over in Minneapolis is the public side and costs a point more than it did this morning (46 at BetRivers); the Lions' patched-together offensive line could stall drives. Six of Sunday's eight early games stayed under their totals. This morning's medium parlay (Commanders, Buccaneers, Bengals to cover) lost all three legs."
+   "why": "The two legs tell one story: when few points are scored, it is hard for the favorite to win by 11 or more. With a total of 37.5, a Chiefs cover needs something like 24-13. Gusts to 46 mph push both teams toward the run; Rhamondre Stevenson's rushing prop has climbed from 45.5 to 50.5 since Sunday morning, and Patrick Mahomes' passing prop is a modest 224.5. The Patriots' last game was a 10-9 loss, and their defense has kept them in games without Drake Maye.",
+   "risk": "This goes against today's bigger money on the spread: the Chiefs -10.5 has 56% of the bets and 68% of the dollars, up from 58% of the dollars on Sunday. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. Caesars offers Patriots +11 (-112), half a point better than DraftKings' +10.5 (-109). The Patriots' offense could give the Chiefs short fields with DeVito playing hurt; a turnover or two turns 17-10 into 27-10."
   },
   {
    "id": "longshot",
    "label": "Longshot",
-   "title": "Both underdogs to win outright: Lions and Patriots",
+   "title": "Same-game Monday night: Patriots win an ugly one in the wind",
    "legs": [
     [
-     "det-min",
+     "ne-kc",
      "moneyline",
      "away"
     ],
     [
      "ne-kc",
-     "moneyline",
-     "away"
+     "total",
+     "under"
     ]
    ],
-   "why": "Small-stake flyer. The Lions leg is the last one standing from this morning's longshot (the Colts and Browns legs both lost), and its price shortened from +163 to +152 as money came in: 86% of the win-bet dollars are on Detroit and ESPN's model gives the Lions a 49% chance. The Patriots (7-6) are +441 at DraftKings and +475 at BetMGM and bet365. A 42 mph wind is the kind of thing that drags a big favorite into a low-scoring, one-score game, and Sunday showed underdogs can win: the Falcons (+237), Saints (+249), Panthers (+158) and Jaguars (+158) all won outright.",
-   "risk": "Both must win on the road. ESPN's model gives the Patriots about a 14% chance; their quarterback is questionable, rookie Behren Morton would start if DeVito cannot go, and Henderson is out. 95% of win bets and 89% of the dollars are on the Chiefs. The Lions are playing a 35-year-old left tackle who had not played this season against one of the league's most aggressive pass rushes, and Jahmyr Gibbs' two regular backups are out. Shop the Lions price: FanDuel has +168 against DraftKings' +152. Expect to lose this ticket most of the time."
+   "why": "Small-stake flyer. New England's path to an upset is a slow, wind-wrecked game decided by defense, the run game and field position, the same kind of game as its 10-9 loss to the Vikings last time out. Gusts to 46 mph are the sort of thing that drags a big favorite into a one-score game, and underdogs won outright all over the Week 15 board (Falcons +237, Saints +249, Panthers +158, Jaguars +158, Lions +146). The Patriots' share of the win-bet dollars (12%) is double their share of the bets (6%).",
+   "risk": "ESPN's model gives the Patriots about a 14% chance just to win, before adding the under. 94% of win bets are on the Chiefs and the Chiefs' price got more expensive overnight (-590 to -610). Shop the price: FanDuel pays +480 on the Patriots against DraftKings' +448. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Expect to lose this ticket most of the time."
   }
  ],
- "teasers": [
-  {
-   "id": "teaser-favs",
-   "label": "Favorites teaser",
-   "legs": [
-    [
-     "det-min",
-     "home"
-    ],
-    [
-     "ne-kc",
-     "home"
-    ]
-   ],
-   "why": "Moves the Vikings from -3.5 to +2.5 and the Chiefs from -10.5 down to -4.5. The Vikings leg crosses 3, the most common winning margin: at +2.5 they cover with any win or a loss by 1 or 2. The Chiefs leg crosses 10 and 7. Risk: the money has been against Minnesota all day (the spread fell from -4.5 to -3.5 and 86% of win-bet dollars are on the Lions), backup QB Carson Wentz (back) is out, and the Chiefs still have to win by 5 or more in gusts to 42 mph. This morning's favorites teaser lost when the Buccaneers were beaten 32-20 by the Saints."
-  },
-  {
-   "id": "teaser-dogs",
-   "label": "Underdogs teaser",
-   "legs": [
-    [
-     "det-min",
-     "away"
-    ],
-    [
-     "ne-kc",
-     "away"
-    ]
-   ],
-   "why": "Moves the Lions from +3.5 up to +9.5 and the Patriots from +10.5 up to +16.5. The Lions leg crosses 4, 6 and 7; the Patriots leg crosses 14. Monday's total is only 36.5 with gusts to 42 mph in the forecast, and low-scoring games make it hard for a favorite to win by 17 or more. The Lions and Vikings are both 10-3 and ESPN's model has that game as a coin flip. Risk: the Patriots' quarterback is questionable and RB TreVeyon Henderson is out, and the Lions are starting a left tackle signed on Dec. 9. This morning's underdogs teaser won: the Browns (+9) lost by 8 and the Ravens (+8.5) tied 13-13."
-  }
- ]
+ "teasers": []
 }
