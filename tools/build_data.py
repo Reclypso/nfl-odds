@@ -78,7 +78,7 @@ PROP_DEFS = [('core_bet_type_9_passing_yards', 'pass_yds', 'Passing yards', 'QB'
              ('core_bet_type_62_anytime_touchdown_scorer', 'anytime_td', 'Anytime touchdown', None)]
 # Week-specific: players officially out (or not activated from injured reserve) whose props still sit in the feed.
 # Their props are skipped so the card shows the next player instead of a bet that would be voided.
-RULED_OUT = {'Bucky Irving', 'Quinshon Judkins', 'Ollie Gordon', 'TreVeyon Henderson', 'Carson Wentz'}   # Week 15: Irving, Judkins ruled out Fri Dec 18; Gordon reported not expected to play (Sun Dec 20 AM); Henderson, Wentz ruled out Sun Dec 20
+RULED_OUT = set()   # Week 16: nobody added yet (official reports start Tue/Wed)
 ROOFED = {'SoFi Stadium'}
 def build_props(event_id, T, a, h):
     out = []
@@ -267,12 +267,12 @@ except Exception: pass
 meta = {
     'updated_at': now.isoformat(timespec='seconds'),
     'updated_at_pt': now.strftime('%A, %B %-d, %Y at %-I:%M %p PT'),
-    'season': 2026, 'week': 15, 'week_label': 'Week 15',
-    'week_start': '2026-12-17', 'week_end': '2026-12-21',
+    'season': 2026, 'week': 16, 'week_label': 'Week 16',
+    'week_start': '2026-12-24', 'week_end': '2026-12-28',
     'primary_book': 'DraftKings', 'byes': [],
     'sources': [
-        {'name': 'ESPN NFL scoreboard', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/15/year/2026/seasontype/2', 'what': 'Schedule, kickoff times, TV, stadiums, team records.'},
-        {'name': 'ESPN game pages', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/15/year/2026/seasontype/2', 'what': 'Matchup Predictor win chances and DraftKings lines used as a cross-check.'},
+        {'name': 'ESPN NFL scoreboard', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/16/year/2026/seasontype/2', 'what': 'Schedule, kickoff times, TV, stadiums, team records.'},
+        {'name': 'ESPN game pages', 'url': 'https://www.espn.com/nfl/scoreboard/_/week/16/year/2026/seasontype/2', 'what': 'Matchup Predictor win chances and DraftKings lines used as a cross-check.'},
         {'name': 'Action Network NFL odds', 'url': 'https://www.actionnetwork.com/nfl/odds', 'what': 'Spread, moneyline, total, first-half lines and team totals from DraftKings, FanDuel, BetMGM, Caesars, bet365, BetRivers and Fanatics (New Jersey prices), plus opening lines.'},
         {'name': 'Action Network public betting', 'url': 'https://www.actionnetwork.com/nfl/public-betting', 'what': 'Share of bets (tickets) and share of dollars (money) on each side, from bets tracked in their app.'},
         {'name': 'Action Network player props', 'url': 'https://www.actionnetwork.com/nfl/props', 'what': 'Passing, rushing and receiving yards and anytime touchdown prices (DraftKings first, then FanDuel, then consensus).'},

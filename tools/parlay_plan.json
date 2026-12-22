@@ -3,60 +3,101 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "Same-game Monday night: Chiefs to win a low-scoring, windy game",
+   "title": "Two home favorites to win indoors: Vikings and Lions",
    "legs": [
     [
-     "ne-kc",
+     "wsh-min",
      "moneyline",
      "home"
     ],
     [
-     "ne-kc",
-     "total",
-     "under"
+     "nyg-det",
+     "moneyline",
+     "home"
     ]
    ],
-   "why": "Only one Week 15 game is left, so all three ideas are same-game pairs from Patriots at Chiefs (5:15 PM PT). ESPN's Matchup Predictor gives the Chiefs (9-4) about an 86% chance at home against a 7-6 Patriots team playing backup QB Tommy DeVito (chest/ribs, expected to play) without RB TreVeyon Henderson and WR A.J. Brown. The Arrowhead forecast is steady wind near 21 mph with gusts to 36 (eased from 46 in the morning forecast), which hurts passing and kicking; the total opened at 45.5 and is 36.5, and the under is drawing bigger bets than its bet count (19% of bets, 33% of the dollars). DraftKings' Patriots team total is just 12.5.",
-   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Chiefs leg costs -620 and adds little, so this is mostly a bet on the under. The number fell from 37.5 to 36.5 on Monday, so the under is a point worse than it was this morning; BetRivers still has 37 (-112), where a 37-point game is a tie instead of a loss. 36.5 is already a very low number: 23-14 beats it, and one defensive or special-teams touchdown in the wind can do it. 81% of total bets are on the over. Sunday showed favorites this size are not automatic: the Commanders (-291) and Buccaneers (-298) both lost at home."
+   "why": "Both teams only have to win, not cover a spread, and both play at home under a roof, so weather cannot interfere. ESPN's Matchup Predictor gives the 10-4 Vikings about a 72% chance against the 6-7-1 Commanders on Saturday and the 11-3 Lions about a 74% chance against the Giants on Monday night. The Vikings' spread has grown from -2.5 at open to -7, and 85% of the spread dollars are on Minnesota. Washington just lost at home to the Falcons, put its kicker on injured reserve and may be without WR Treylon Burks.",
+   "risk": "Favorites this heavy pay little, and one upset sinks the whole ticket. Last week showed how often that happens: the Chiefs (-620), Commanders (-291) and Buccaneers (-298) all lost at home. The Giants are 8-5-1 and just beat the Browns, and Lions WR Amon-Ra St. Brown (ribs) is questionable, though early reports are encouraging. The Vikings lost to these same Lions on Sunday night. These are Tuesday-morning prices and will move; practice reports for both games come later in the week."
   },
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Same-game Monday night: Patriots keep it within 10.5 and the game stays under 36.5",
+   "title": "Three road favorites of a field goal to cover: Bills, Panthers, 49ers",
    "legs": [
     [
-     "ne-kc",
+     "buf-den",
      "spread",
      "away"
     ],
     [
-     "ne-kc",
-     "total",
-     "under"
+     "car-pit",
+     "spread",
+     "away"
+    ],
+    [
+     "sf-kc",
+     "spread",
+     "away"
     ]
    ],
-   "why": "The two legs tell one story: when few points are scored, it is hard for the favorite to win by 11 or more. With a total of 36.5, a Chiefs cover needs something like 24-12. Gusts to 36 mph push both teams toward the run; Rhamondre Stevenson's rushing prop has climbed from 45.5 to 52.5 since Sunday morning, and Patrick Mahomes' passing prop is a modest 228.5. The Patriots' last game was a 10-9 loss, and their defense has kept them in games without Drake Maye.",
-   "risk": "This goes against today's bigger money on the spread: the Chiefs -10.5 has 62% of the bets and 74% of the dollars, up from 68% of the dollars this morning and 58% on Sunday. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. Caesars offers Patriots +11 (-112), half a point better than DraftKings' +10.5 (-109). The Patriots' offense could give the Chiefs short fields with DeVito playing hurt; a turnover or two turns 17-10 into 27-10."
+   "why": "Each is the better team by record and by ESPN's model, laying only 3. The 12-2 Bills (about 59% to win) visit Denver on Christmas Day in calm, mild weather. The Panthers (about 66%) just scored 45 on the Bengals and face a Steelers team switching to QB Will Howard with Mason Rudolph out; 68% of the spread dollars are on Carolina. The 13-1 49ers (about 60%) get a Chiefs team that has lost three of its last four and is on a short week after Monday night's loss; 75% of the spread dollars are on San Francisco.",
+   "risk": "All three must win by more than 3; a 3-point win is a tie on that leg (the parlay then pays on the other two). All three are on the road, and all three lines have already moved toward the favorite (the Bills opened -1.5, and the Steelers and Chiefs both opened as favorites), so you are paying more than early bettors did. The Broncos are 11-3 and the Chiefs are still 9-5 with Patrick Mahomes at home. Three-leg parlays lose far more often than they win."
   },
   {
    "id": "longshot",
    "label": "Longshot",
-   "title": "Same-game Monday night: Patriots win an ugly one in the wind",
+   "title": "Three small underdogs the bigger bettors like: Patriots, Browns, Rams",
    "legs": [
     [
-     "ne-kc",
+     "ne-nyj",
      "moneyline",
      "away"
     ],
     [
-     "ne-kc",
-     "total",
-     "under"
+     "cle-bal",
+     "moneyline",
+     "away"
+    ],
+    [
+     "lar-sea",
+     "moneyline",
+     "away"
     ]
    ],
-   "why": "Small-stake flyer. New England's path to an upset is a slow, wind-wrecked game decided by defense, the run game and field position, the same kind of game as its 10-9 loss to the Vikings last time out. Gusts to 36 mph are the sort of thing that drags a big favorite into a one-score game, and underdogs won outright all over the Week 15 board (Falcons +237, Saints +249, Panthers +158, Jaguars +158, Lions +146). The Patriots' share of the win-bet dollars (15%) is more than double their share of the bets (6%).",
-   "risk": "ESPN's model gives the Patriots about a 14% chance just to win, before adding the under. 94% of win bets are on the Chiefs and the Chiefs' price keeps getting more expensive (-590 Sunday, -610 this morning, -620 now). Shop the price: FanDuel pays +540 on the Patriots against DraftKings' +458. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Expect to lose this ticket most of the time."
+   "why": "In all three games the underdog has a much bigger share of the dollars than of the bets, which usually means larger bettors are on them. Patriots to win: 42% of bets, 58% of dollars, and ESPN's model actually makes New England a slight favorite (about 54%) after its upset of the Chiefs. Browns to win: 50% of bets, 85% of dollars, with the spread collapsing from Ravens -10 at open to -3 (the Ravens are 4-9-1). Rams +3.5: 49% of spread bets but 65% of the dollars, and WR Davante Adams may return Friday.",
+   "risk": "Small-stake flyer only. All three are road underdogs and all three must win outright. The Patriots are on a short week after Monday night and still have backup QB Tommy DeVito; the Jets just won 35-14. The Browns lost to the Giants and RB Quinshon Judkins (concussion) is still questionable. ESPN gives the Rams about 45% in Seattle on a short week, and Adams is not yet activated. Early-week betting splits come from a small sample and can flip."
   }
  ],
- "teasers": []
+ "teasers": [
+  {
+   "id": "teaser-favs",
+   "label": "Favorites teaser",
+   "legs": [
+    [
+     "hou-phi",
+     "away"
+    ],
+    [
+     "wsh-min",
+     "home"
+    ]
+   ],
+   "why": "Moves both favorites from -7 down to -1, through the two most common winning margins (3 and 7), so the Texans and Vikings basically just need to win. The Texans face an Eagles team starting backup QB Tanner McKee in a rainy, gusty forecast; the Vikings are at home indoors against a 6-7-1 Commanders team. Risk: both teams lost last week, and one loss sinks the teaser."
+  },
+  {
+   "id": "teaser-dogs",
+   "label": "Underdogs teaser",
+   "legs": [
+    [
+     "ne-nyj",
+     "away"
+    ],
+    [
+     "ten-lv",
+     "away"
+    ]
+   ],
+   "why": "Moves the Patriots from +1.5 to +7.5 and the Titans from +2.5 to +8.5, through the key numbers 3 and 7. ESPN's model rates both games as near coin flips (Patriots about 54%, Titans about 53%), so each would have to lose by more than a touchdown. Risk: the Patriots are on a short week with a backup QB, and the Titans are 3-11 with WR Carnell Tate (ankle) week-to-week."
+  }
+ ]
 }
