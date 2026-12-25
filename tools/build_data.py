@@ -78,7 +78,7 @@ PROP_DEFS = [('core_bet_type_9_passing_yards', 'pass_yds', 'Passing yards', 'QB'
              ('core_bet_type_62_anytime_touchdown_scorer', 'anytime_td', 'Anytime touchdown', None)]
 # Week-specific: players officially out (or not activated from injured reserve) whose props still sit in the feed.
 # Their props are skipped so the card shows the next player instead of a bet that would be voided.
-RULED_OUT = {'Zach Charbonnet', 'Treylon Burks', 'Keleki Latu', 'Rashod Bateman', 'Barion Brown', 'Davante Adams', 'Saquon Barkley', 'Will Shipley', 'Darius Cooper'}   # Week 16: Bateman on commissioner exempt list (Dec 22); Barion Brown ruled out (Dec 22); Adams not activated for Christmas (Dec 23); Barkley to IR, Shipley and Cooper out for Thursday (Dec 23)
+RULED_OUT = {'Zach Charbonnet', 'Treylon Burks', 'Keleki Latu', 'Rashod Bateman', 'Barion Brown', 'Davante Adams', 'Saquon Barkley', 'Will Shipley', 'Darius Cooper', 'Bijan Robinson', 'Drake London', 'Mike Evans', 'Deebo Samuel', 'Deebo Samuel Sr.', 'Carnell Tate', 'Bucky Irving', "Tre' Harris", 'Jalen Reagor'}   # Week 16: Bateman on commissioner exempt list (Dec 22); Barion Brown ruled out (Dec 22); Adams not activated for Christmas (Dec 23); Barkley to IR, Shipley and Cooper out for Thursday (Dec 23); Bijan Robinson, London, Evans, Samuel, Tate, Irving, Tre' Harris, Reagor ruled out on Friday's final reports (Dec 25)
 ROOFED = {'SoFi Stadium'}
 def build_props(event_id, T, a, h):
     out = []
