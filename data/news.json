@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-28T07:05:37-08:00",
+ "updated_at": "2026-12-28T14:57:21-08:00",
  "items": [
   {
    "id": "n022",
    "game_id": "nyg-det",
    "type": "Line move",
-   "published_at": "2026-12-28T07:05:37-08:00",
-   "headline": "Giants at Lions: spread opened Lions -4.5, now Lions -6.5",
-   "summary": "The spread has moved 2 points toward the Lions since it first opened. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
+   "published_at": "2026-12-28T14:57:21-08:00",
+   "headline": "Giants at Lions: spread opened Lions -4.5, now Lions -7",
+   "summary": "The spread has moved 2.5 points toward the Lions since it first opened. Many opening numbers were posted well before this week, so part of the move reflects how the season has gone.",
    "source_name": "Action Network odds",
    "source_url": "https://www.actionnetwork.com/nfl/odds",
    "auto": true
@@ -16,34 +16,34 @@
    "id": "n021",
    "auto": false,
    "game_id": "nyg-det",
-   "type": "Injury",
-   "published_at": "2026-12-28T07:05-08:00",
-   "headline": "Giants at Lions (tonight, 5:15 PM PT): Amon-Ra St. Brown (ribs) is still questionable with no new word Monday morning; his receiving prop has dropped from 70.5 to 66.5 yards",
-   "summary": "ESPN's injury feed has nothing newer than Sunday's Adam Schefter report: Lions WR Amon-Ra St. Brown believes he can play, but the team was not yet confident. DraftKings still has his props up, but lower: 66.5 receiving yards (was 70.5 on Sunday afternoon) and -115 to score (was -125), so the book is leaning toward him playing at less than full strength. Rest of the Lions report: RB Isiah Pacheco (ankle), LB Trevor Nowaske (illness), DT Tyler Lacy and OT Devin Cochran are questionable; OT Giovanni Manu and OT Blake Miller are out; LT Penei Sewell and C Cade Mays are on injured reserve. Giants: CBs Deonte Banks (concussion) and Paulson Adebo (shoulder), WR Darnell Mooney (knee) and G Jon Runyan (knee) are out; J.J. McCarthy starts at quarterback for Jaxson Dart (injured reserve); Ben Sauls is being elevated from the practice squad to kick. Official inactive lists come out about 3:45 PM PT, after this update. If St. Brown is ruled out, expect the total (50.5) and the Lions' team total (28.5) to drop.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
+   "type": "Line move",
+   "published_at": "2026-12-28T14:57-08:00",
+   "headline": "Giants at Lions: spread reaches Lions -7 at DraftKings and five other books (was -6.5 this morning, opened -4.5); total holds at 50.5",
+   "summary": "At 7:05 AM PT DraftKings had Lions -6.5 (-118). At 2:57 PM it is Lions -7 (-113), with the Giants +7 at -106. FanDuel (-105), BetMGM (-108), Caesars (-105), BetRivers (-104) and Fanatics (-110) are also at -7; bet365 is the only book still at -6.5, and charges -124 for it. Seven is the most common winning margin after three, so this half point matters: Giants bets now push instead of lose if the Lions win by exactly a touchdown. The spread opened at Lions -4.5. Lions to win barely moved at DraftKings (-322 to -323; Giants still +261), while BetMGM went from -325 to -350 and now pays the most on the Giants (+280). The total is still 50.5 at every book (BetRivers came up from 50), over -111 and under -108 at DraftKings. The Lions' team total rose from 28.5 to 29.5; the Giants' stayed at 21.5. First-half spread is still Lions -4.5, now -101 (was +102). Props: Jared Goff 262.5 passing yards (was 257.5), Jahmyr Gibbs 107.5 rushing yards (was 102.5) and -360 to score, Malik Nabers 75.5 receiving yards (was 72.5), J.J. McCarthy 224.5 passing yards (was 222.5), Cam Skattebo 45.5 rushing yards (was 47.5). The move lines up with the afternoon report that Amon-Ra St. Brown has a good chance to play. The game is indoors at Ford Field.",
+   "source_name": "Action Network NFL odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
    "id": "n020",
    "auto": false,
    "game_id": "nyg-det",
-   "type": "Line move",
-   "published_at": "2026-12-28T07:05-08:00",
-   "headline": "Giants at Lions: Lions go from -6 to -6.5 overnight at DraftKings, and every book that posts a spread now has -6.5; Lions to win -289 to -322",
-   "summary": "On Sunday afternoon DraftKings had Lions -6 (-111) and FanDuel and bet365 still had -5.5. Monday morning it is Lions -6.5 at DraftKings (-118), FanDuel, BetMGM, Caesars and Fanatics (-115 each) and bet365 (-114, the cheapest); BetRivers had no spread posted at this update. Giants backers get +6.5 at -102 at DraftKings. Lions to win went from -289 to -322 (Caesars is cheapest at -310); the Giants pay +261 at DraftKings and +270 at BetMGM. The total is still 50.5, but the over now costs more (-111, was -106) and BetMGM, Caesars and Fanatics have come up from 50 to 50.5; BetRivers is at 50 (was 49.5). The first-half spread moved from Lions -3.5 to -4.5 (+102). Props: Jared Goff 257.5 passing yards (was 255.5), Jahmyr Gibbs 102.5 rushing yards (was 106.5), Malik Nabers 72.5 receiving yards (was 69.5), J.J. McCarthy 222.5 passing yards (was 224.5). The game is indoors at Ford Field.",
-   "source_name": "Action Network NFL odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds"
+   "type": "Public vs sharp money",
+   "published_at": "2026-12-28T14:57-08:00",
+   "headline": "Giants at Lions: 68% of spread bets and 68% of the dollars are on the Lions; the over has 54% of bets but 65% of the money",
+   "summary": "Action Network's tracked bets more than doubled since this morning (about 86,000, up from 36,000) and the picture barely changed. Spread: Lions 68% of bets and 68% of dollars (was 67% / 69%), so there is no gap between small and large bettors, and nothing that points to big money on the Giants even at +7. To win: Lions 96% of bets and 92% of dollars. Total: the over has 54% of the bets (down from 59%) but 65% of the dollars (was 68%), so the larger bets still lean over 50.5, although the line has not moved off 50.5.",
+   "source_name": "Action Network public betting",
+   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
   },
   {
    "id": "n019",
    "auto": false,
    "game_id": "nyg-det",
-   "type": "Public vs sharp money",
-   "published_at": "2026-12-28T07:05-08:00",
-   "headline": "Giants at Lions: bets and dollars both on the Lions -6.5 (67% of bets, 69% of the money); the over has 59% of bets and 68% of the money",
-   "summary": "There is no split between the public and the bigger bets here: the Lions had 62% of spread bets and 67% of the dollars on Sunday afternoon and have 67% and 69% now, which fits the move from -6 to -6.5. On the win bet, 96% of bets and 93% of the dollars are on Detroit. On the total, the over has 59% of the bets (63% on Sunday) and 68% of the dollars (71%), so the larger bets still lean over even with Amon-Ra St. Brown questionable. One-sided games like this often give the popular side a slightly worse price, so shop around. Numbers are from Action Network's sample of about 36,100 tracked bets, not the whole market.",
-   "source_name": "Action Network public betting",
-   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
+   "type": "Injury",
+   "published_at": "2026-12-28T14:32-08:00",
+   "headline": "Giants at Lions (tonight, 5:15 PM PT): Amon-Ra St. Brown (ribs) has a \"good chance\" to play, per Tom Pelissero; still officially questionable until inactives come out",
+   "summary": "ESPN's injury feed updated at 2:32 PM PT: according to Tom Pelissero, Lions WR Amon-Ra St. Brown (ribs) has a \"good chance\" to play tonight. He is still listed as questionable, and the official inactive lists come out about 3:45 PM PT, after this update, so check before betting. The Lions also elevated two receivers from the practice squad on Monday (Cedrick Wilson Jr. and Lucky Jackson), which is cover in case St. Brown is limited or cannot go. Books are pricing him as likely to play but not at full strength: DraftKings has him at 66.5 receiving yards (FanDuel 68.5) and -105 to score a touchdown (was -115 this morning), and Jameson Williams now has the higher receiving line on the Lions at 69.5. Rest of the Lions report is unchanged: RB Isiah Pacheco (ankle), LB Trevor Nowaske, DT Tyler Lacy and OT Devin Cochran are questionable; OT Giovanni Manu and OT Blake Miller are out; LT Penei Sewell and C Cade Mays are on injured reserve. Giants: CBs Deonte Banks (concussion) and Paulson Adebo (shoulder), WR Darnell Mooney (knee) and G Jon Runyan (knee) are out; J.J. McCarthy starts at quarterback for Jaxson Dart (injured reserve); kicker Ben Sauls was officially elevated from the practice squad Monday afternoon.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "id": "n018",

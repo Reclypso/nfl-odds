@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T07:05:37-08:00",
-  "updated_at_pt": "Monday, December 28, 2026 at 7:05 AM PT",
+  "updated_at": "2026-12-28T14:57:21-08:00",
+  "updated_at_pt": "Monday, December 28, 2026 at 2:57 PM PT",
   "season": 2026,
   "week": 16,
   "week_label": "Week 16",
@@ -47,11 +47,11 @@
    }
   ],
   "pulled_at": {
-   "espn_scoreboard": "2026-12-28T07:05:30-08:00",
-   "espn_odds": "2026-12-28T07:05:35-08:00",
-   "action_network": "2026-12-28T07:05:37-08:00",
-   "open_meteo": "2026-12-28T07:05:47-08:00",
-   "espn_injuries": "2026-12-28T07:05:48-08:00"
+   "espn_scoreboard": "2026-12-28T14:57:14-08:00",
+   "espn_odds": "2026-12-28T14:57:20-08:00",
+   "action_network": "2026-12-28T14:57:21-08:00",
+   "open_meteo": "2026-12-28T14:57:31-08:00",
+   "espn_injuries": "2026-12-28T14:57:33-08:00"
   }
  },
  "games": [
@@ -6210,18 +6210,18 @@
    "markets": {
     "spread": {
      "away": {
-      "line": 6.5,
-      "odds": -102
+      "line": 7.0,
+      "odds": -106
      },
      "home": {
-      "line": -6.5,
-      "odds": -118
+      "line": -7.0,
+      "odds": -113
      },
      "book": "DraftKings"
     },
     "moneyline": {
      "away": 261,
-     "home": -322,
+     "home": -323,
      "book": "DraftKings"
     },
     "total": {
@@ -6233,13 +6233,13 @@
     "team_totals": {
      "away": {
       "line": 21.5,
-      "over": -110,
-      "under": -115
+      "over": -105,
+      "under": -120
      },
      "home": {
-      "line": 28.5,
-      "over": -120,
-      "under": -110
+      "line": 29.5,
+      "over": -115,
+      "under": -115
      },
      "book": "DraftKings"
     },
@@ -6247,23 +6247,23 @@
      "spread": {
       "away": {
        "line": 4.5,
-       "odds": -123
+       "odds": -118
       },
       "home": {
        "line": -4.5,
-       "odds": 102
+       "odds": -101
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 215,
-      "home": -270,
+      "away": 198,
+      "home": -247,
       "book": "DraftKings"
      },
      "total": {
       "line": 24.5,
-      "over": -111,
-      "under": -108,
+      "over": -107,
+      "under": -112,
       "book": "DraftKings"
      }
     },
@@ -6274,9 +6274,9 @@
       "player": "J.J. McCarthy",
       "pos": "QB",
       "team": "NYG",
-      "line": 222.5,
-      "over": -112,
-      "under": -112,
+      "line": 224.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -6285,7 +6285,7 @@
       "player": "Jared Goff",
       "pos": "QB",
       "team": "DET",
-      "line": 257.5,
+      "line": 262.5,
       "over": -111,
       "under": -113,
       "book": "DraftKings"
@@ -6296,9 +6296,9 @@
       "player": "Cam Skattebo",
       "pos": "RB",
       "team": "NYG",
-      "line": 47.5,
-      "over": -109,
-      "under": -115,
+      "line": 45.5,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -6307,9 +6307,9 @@
       "player": "Jahmyr Gibbs",
       "pos": "RB",
       "team": "DET",
-      "line": 102.5,
-      "over": -114,
-      "under": -110,
+      "line": 107.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -6318,20 +6318,20 @@
       "player": "Malik Nabers",
       "pos": "WR",
       "team": "NYG",
-      "line": 72.5,
-      "over": -110,
-      "under": -114,
+      "line": 75.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
       "type": "rec_yds",
       "label": "Receiving yards",
-      "player": "Amon-Ra St. Brown",
+      "player": "Jameson Williams",
       "pos": "WR",
       "team": "DET",
-      "line": 66.5,
-      "over": -113,
-      "under": -111,
+      "line": 69.5,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -6341,7 +6341,7 @@
       "pos": "RB",
       "team": "NYG",
       "line": null,
-      "odds": 135,
+      "odds": 140,
       "book": "DraftKings"
      },
      {
@@ -6361,7 +6361,7 @@
       "pos": "RB",
       "team": "DET",
       "line": null,
-      "odds": -350,
+      "odds": -360,
       "book": "DraftKings"
      },
      {
@@ -6371,7 +6371,7 @@
       "pos": "WR",
       "team": "DET",
       "line": null,
-      "odds": -115,
+      "odds": -105,
       "book": "DraftKings"
      }
     ]
@@ -6381,17 +6381,17 @@
      "book": "DraftKings",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -102
+       "line": 7.0,
+       "odds": -106
       },
       "home": {
-       "line": -6.5,
-       "odds": -118
+       "line": -7.0,
+       "odds": -113
       }
      },
      "moneyline": {
       "away": 261,
-      "home": -322
+      "home": -323
      },
      "total": {
       "line": 50.5,
@@ -6403,61 +6403,61 @@
      "book": "FanDuel",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -105
+       "line": 7.0,
+       "odds": -115
       },
       "home": {
-       "line": -6.5,
-       "odds": -115
+       "line": -7.0,
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": 265,
-      "home": -330
+      "away": 270,
+      "home": -335
      },
      "total": {
       "line": 50.5,
-      "over": -105,
-      "under": -115
+      "over": -112,
+      "under": -108
      }
     },
     {
      "book": "BetMGM",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -105
+       "line": 7.0,
+       "odds": -110
       },
       "home": {
-       "line": -6.5,
-       "odds": -115
+       "line": -7.0,
+       "odds": -108
       }
      },
      "moneyline": {
-      "away": 270,
-      "home": -325
+      "away": 280,
+      "home": -350
      },
      "total": {
       "line": 50.5,
-      "over": -108,
-      "under": -110
+      "over": -110,
+      "under": -108
      }
     },
     {
      "book": "Caesars",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -104
+       "line": 7.0,
+       "odds": -115
       },
       "home": {
-       "line": -6.5,
-       "odds": -115
+       "line": -7.0,
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": 245,
-      "home": -310
+      "away": 255,
+      "home": -325
      },
      "total": {
       "line": 50.5,
@@ -6470,11 +6470,11 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -106
+       "odds": 104
       },
       "home": {
        "line": -6.5,
-       "odds": -114
+       "odds": -124
       }
      },
      "moneyline": {
@@ -6483,38 +6483,47 @@
      },
      "total": {
       "line": 50.5,
-      "over": -108,
-      "under": -112
+      "over": -112,
+      "under": -108
      }
     },
     {
      "book": "BetRivers",
-     "spread": null,
+     "spread": {
+      "away": {
+       "line": 7.0,
+       "odds": -118
+      },
+      "home": {
+       "line": -7.0,
+       "odds": -104
+      }
+     },
      "moneyline": {
-      "away": 240,
-      "home": -315
+      "away": 255,
+      "home": -335
      },
      "total": {
-      "line": 50.0,
-      "over": -110,
-      "under": -108
+      "line": 50.5,
+      "over": -108,
+      "under": -113
      }
     },
     {
      "book": "Fanatics",
      "spread": {
       "away": {
-       "line": 6.5,
-       "odds": -105
+       "line": 7.0,
+       "odds": -110
       },
       "home": {
-       "line": -6.5,
-       "odds": -115
+       "line": -7.0,
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 250,
-      "home": -320
+      "away": 260,
+      "home": -330
      },
      "total": {
       "line": 50.5,
@@ -6547,24 +6556,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 33,
-     "away_money": 31,
-     "home_tickets": 67,
-     "home_money": 69
+     "away_tickets": 32,
+     "away_money": 32,
+     "home_tickets": 68,
+     "home_money": 68
     },
     "moneyline": {
      "away_tickets": 4,
-     "away_money": 7,
+     "away_money": 8,
      "home_tickets": 96,
-     "home_money": 93
+     "home_money": 92
     },
     "total": {
-     "over_tickets": 59,
-     "over_money": 68,
-     "under_tickets": 41,
-     "under_money": 32
+     "over_tickets": 54,
+     "over_money": 65,
+     "under_tickets": 46,
+     "under_money": 35
     },
-    "sample_bets": 36093,
+    "sample_bets": 86277,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -6579,15 +6588,15 @@
    "id": "safer",
    "label": "Safer",
    "title": "Same-game Monday night: Lions to win and the game goes over 50.5",
-   "why": "Only one Week 16 game is left, so all three ideas are same-game pairs from Giants at Lions (5:15 PM PT, indoors at Ford Field). ESPN's Matchup Predictor gives the 11-3 Lions about a 75% chance at home, and the line moved their way overnight (-6 to -6.5, and -289 to -322 to win). The Giants are without their three top cornerbacks (Deonte Banks and Paulson Adebo are out) against Jared Goff, whose passing prop rose to 257.5, and Jahmyr Gibbs (102.5 rushing yards, -350 to score). DraftKings' Lions team total is 28.5, and the over has 59% of the bets and 68% of the dollars. The Lions leg carries over from Sunday's Safer parlay, whose Jaguars leg already won. Prices are DraftKings as of 7:05 AM PT Monday.",
-   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Lions leg costs -322 and adds little, so this is mostly a bet on the over at 50.5, and unders have won 12 of the 15 games this week, including all three late games on Sunday. Lions WR Amon-Ra St. Brown (ribs) is questionable and there was no new word on him Monday morning; LT Penei Sewell and C Cade Mays are on injured reserve. The Giants will use a practice-squad kicker, which can cost points. The Giants are 8-5-1 and playing for a division title, and a 7-point favorite lost outright on Saturday night (Vikings, -356). Inactives come out about 3:45 PM PT, after these prices were pulled.",
+   "why": "Only one Week 16 game is left, so all three ideas are same-game pairs from Giants at Lions (5:15 PM PT, indoors at Ford Field). ESPN's Matchup Predictor gives the 11-3 Lions about a 75% chance at home, and the line kept moving their way on Monday: the spread went from -6.5 to -7 (it opened -4.5) and the Lions' team total rose from 28.5 to 29.5. An afternoon report says Amon-Ra St. Brown (ribs) has a \"good chance\" to play. The Giants are without CBs Deonte Banks and Paulson Adebo against Jared Goff, whose passing prop rose to 262.5 yards, and Jahmyr Gibbs (107.5 rushing yards, -360 to score). The over has 54% of the bets and 65% of the dollars. Prices are DraftKings as of 2:57 PM PT Monday.",
+   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Lions leg costs -323 and adds little, so this is mostly a bet on the over at 50.5, and unders have won 12 of the 15 games this week, including all three late games on Sunday. St. Brown is still officially questionable; inactives come out about 3:45 PM PT, after these prices were pulled, so check them first. LT Penei Sewell and C Cade Mays are on injured reserve. The Giants will use a practice-squad kicker (Ben Sauls), which can cost points. The Giants are 8-5-1 and playing for a division title, and a 7-point favorite lost outright on Saturday night (Vikings, -356).",
    "legs": [
     {
      "game_id": "nyg-det",
      "market": "moneyline",
      "side": "home",
      "pick": "Lions to win (moneyline)",
-     "odds": -322,
+     "odds": -323,
      "book": "DraftKings",
      "model_win_pct": 74.8
     },
@@ -6605,17 +6614,17 @@
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Same-game Monday night: Giants keep it within 6.5 and the game stays under 50.5",
-   "why": "The two legs tell one story: if the Lions' offense is not at full strength, the game is lower scoring and closer. Amon-Ra St. Brown (ribs) is questionable and his receiving prop fell from 70.5 to 66.5 yards; LT Penei Sewell and C Cade Mays are on injured reserve, and RB Isiah Pacheco is questionable. The spread has gone from an opening Lions -4.5 to -6.5, so Giants backers are now getting the best number of the week (+6.5 at -102), and a 6-point Lions win cashes it. Unders have won 12 of 15 games this week. The Giants are 8-5-1 and playing for the NFC East. Prices are DraftKings as of 7:05 AM PT Monday.",
-   "risk": "This goes against both the public and the bigger bets: the Lions have 67% of the spread bets and 69% of the dollars, and the over has 68% of the total dollars. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. The Giants are missing CBs Deonte Banks and Paulson Adebo, WR Darnell Mooney and G Jon Runyan, start J.J. McCarthy in place of the injured Jaxson Dart, and are using a practice-squad kicker. If St. Brown is announced as active, both legs get harder.",
+   "title": "Same-game Monday night: Giants keep it within 7 and the game stays under 50.5",
+   "why": "The two legs tell one story: a lower-scoring game is a closer game. The spread has gone from an opening Lions -4.5 to -6.5 this morning and -7 this afternoon, so Giants backers are getting the best number of the week: +7 at -106 at DraftKings (-104 at BetRivers), and a Lions win by exactly a touchdown now returns the stake on this leg instead of losing. The Lions are missing LT Penei Sewell and C Cade Mays (injured reserve), Amon-Ra St. Brown is playing through a rib injury if he plays at all, and RB Isiah Pacheco is questionable. Unders have won 12 of 15 games this week. The Giants are 8-5-1 and playing for the NFC East. Prices are DraftKings as of 2:57 PM PT Monday.",
+   "risk": "This goes against both the public and the bigger bets: the Lions have 68% of the spread bets and 68% of the dollars, the over has 65% of the total dollars, and the line has moved toward Detroit all day. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. If the Lions win by exactly 7, the spread leg is a push and most books pay the ticket as a single bet on the under. The Giants are missing CBs Deonte Banks and Paulson Adebo, WR Darnell Mooney and G Jon Runyan, start J.J. McCarthy in place of the injured Jaxson Dart, and are using a practice-squad kicker. An afternoon report says St. Brown has a \"good chance\" to play, which makes both legs harder; inactives come out about 3:45 PM PT.",
    "legs": [
     {
      "game_id": "nyg-det",
      "market": "spread",
      "side": "away",
-     "line": 6.5,
-     "pick": "Giants +6.5 (spread)",
-     "odds": -102,
+     "line": 7.0,
+     "pick": "Giants +7 (spread)",
+     "odds": -106,
      "book": "DraftKings",
      "model_win_pct": 25.0
     },
@@ -6634,8 +6643,8 @@
    "id": "longshot",
    "label": "Longshot",
    "title": "Same-game Monday night: Giants win outright in a lower-scoring game",
-   "why": "Small-stake flyer. The Giants' path to an upset is the same as the Medium idea taken one step further: a Lions offense missing its left tackle and center, with Amon-Ra St. Brown hurt or out, gets held under its 28.5 team total, and J.J. McCarthy, Malik Nabers (receiving prop up to 72.5) and Cam Skattebo do enough. Underdogs have won outright this week: the Commanders at +285 on Saturday night and the Chiefs on Sunday. The Giants pay +261 at DraftKings; BetMGM pays +270 and FanDuel +265.",
-   "risk": "ESPN's model gives the Giants about a 25% chance just to win, before adding the under. 96% of win bets and 93% of the dollars are on the Lions, and the price on Detroit got more expensive overnight (-289 to -322). Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Giants are without their three top cornerbacks against Jared Goff and Jahmyr Gibbs and are using a practice-squad kicker. Expect to lose this ticket most of the time.",
+   "why": "Small-stake flyer. The Giants' path to an upset is the Medium idea taken one step further: a Lions offense missing its left tackle and center, with Amon-Ra St. Brown limited by a rib injury, gets held under its 29.5 team total, and J.J. McCarthy, Malik Nabers (receiving prop up to 75.5) and Cam Skattebo do enough. Underdogs have won outright this week: the Commanders at +285 on Saturday night and the Chiefs on Sunday. The Giants pay +261 at DraftKings; BetMGM pays +280 and FanDuel +270.",
+   "risk": "ESPN's model gives the Giants about a 25% chance just to win, before adding the under. 96% of win bets and 92% of the dollars are on the Lions, and the spread moved to Lions -7 on Monday afternoon. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Giants are without CBs Deonte Banks and Paulson Adebo against Jared Goff and Jahmyr Gibbs and are using a practice-squad kicker. Expect to lose this ticket most of the time.",
    "legs": [
     {
      "game_id": "nyg-det",
