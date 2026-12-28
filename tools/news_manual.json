@@ -2,49 +2,76 @@
  "_note": "Hand-written news items (injuries, QB status). tools/build_data.py merges these with auto-generated line-move, betting-split and weather items.",
  "items": [
   {
-   "game_id": "league",
-   "type": "Line move",
-   "published_at": "2026-12-27T14:56-08:00",
-   "headline": "Sunday afternoon (2:56 PM PT): six more finals, favorites went 5-1 against the spread in the early games; Jaguars-Cowboys total up to 56.5; Raiders and 49ers both closed at -1.5 after late money on the underdogs",
-   "summary": "Early results against DraftKings' closing lines: Panthers 16, Steelers 6 (Panthers covered -3, under 43.5); Buccaneers 26, Falcons 9 (Buccaneers covered -3, under 41.5); Saints 41, Cardinals 16 (Saints covered -7.5, over 44.5); Ravens 23, Browns 20 in overtime (Ravens covered -2.5, over 42.5); Jets 34, Patriots 0 (Jets covered -2.5, under 41.5); Chargers 22, Dolphins 20 (the Dolphins covered +4.5, under 42.5). Late moves before kickoff, comparing with 6:55 AM PT: Raiders -3 to a closing -1.5 and total 51.5 to 52.5 after Maxx Crosby was ruled inactive; 49ers -2.5 to a closing -1.5 and 49ers to win -153 to -116; Buccaneers -3.5 to -3 with the total up from 40.5 to 41.5; Saints -7 to -7.5; Ravens -3 to -2.5; Panthers-Steelers total 42.5 to 43.5; Patriots-Jets total 40.5 to 41.5. Still to play: Jaguars at Cowboys tonight (5:20 PM PT): still Jaguars -3 (-118), Jaguars to win -175 to -173, total 55.5 to 56.5. Giants at Lions on Monday: no change (Lions -6, -289 to win, total 50.5). Titans at Raiders and 49ers at Chiefs were in the third quarter at this update. This morning's parlay ideas: the Medium parlay (Panthers -3, Buccaneers -3.5, Saints -7) won; the Longshot lost (the Patriots and Browns both lost); the Safer parlay has the Saints leg home and still needs the Lions on Monday; the underdogs teaser lost with the Patriots.",
-   "source_name": "Action Network odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds"
+   "game_id": "nyg-det",
+   "type": "Injury",
+   "published_at": "2026-12-28T07:05-08:00",
+   "headline": "Giants at Lions (tonight, 5:15 PM PT): Amon-Ra St. Brown (ribs) is still questionable with no new word Monday morning; his receiving prop has dropped from 70.5 to 66.5 yards",
+   "summary": "ESPN's injury feed has nothing newer than Sunday's Adam Schefter report: Lions WR Amon-Ra St. Brown believes he can play, but the team was not yet confident. DraftKings still has his props up, but lower: 66.5 receiving yards (was 70.5 on Sunday afternoon) and -115 to score (was -125), so the book is leaning toward him playing at less than full strength. Rest of the Lions report: RB Isiah Pacheco (ankle), LB Trevor Nowaske (illness), DT Tyler Lacy and OT Devin Cochran are questionable; OT Giovanni Manu and OT Blake Miller are out; LT Penei Sewell and C Cade Mays are on injured reserve. Giants: CBs Deonte Banks (concussion) and Paulson Adebo (shoulder), WR Darnell Mooney (knee) and G Jon Runyan (knee) are out; J.J. McCarthy starts at quarterback for Jaxson Dart (injured reserve); Ben Sauls is being elevated from the practice squad to kick. Official inactive lists come out about 3:45 PM PT, after this update. If St. Brown is ruled out, expect the total (50.5) and the Lions' team total (28.5) to drop.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "jax-dal",
+   "game_id": "nyg-det",
    "type": "Line move",
-   "published_at": "2026-12-27T14:56-08:00",
-   "headline": "Jaguars at Cowboys (tonight, 5:20 PM PT): total climbs to 56.5 (opened 51.5); still Jaguars -3 at DraftKings; Travis Hunter still questionable, inactives due about 3:50 PM PT",
-   "summary": "DraftKings has Jaguars -3 (-118), Jaguars -173 to win (was -175 this morning) and a total of 56.5 (was 55.5; BetMGM and Caesars are at 57). The over has 66% of the total bets and 78% of the dollars, so the bigger bets are pushing the number up; it is the highest total of the week. On the spread the Jaguars have 59% of the bets but only 49% of the dollars, which means the larger bets lean to the Cowboys +3. FanDuel, BetMGM and bet365 have Jaguars -3.5, so Cowboys backers can get +3.5 (-119 or -120) there and Jaguars backers should take -3 at DraftKings, Caesars, BetRivers or Fanatics. Jaguars: QB Trevor Lawrence cleared concussion protocol and starts; WR Travis Hunter (thumb) is questionable; RB LeQuint Allen Jr. is out. Cowboys: RB Tyler Goodson (knee) was activated and is questionable; TE Jake Ferguson and CB DaRon Bland are on injured reserve. The game is indoors. Official inactives come out about 3:50 PM PT, after this update.",
-   "source_name": "Action Network odds",
+   "published_at": "2026-12-28T07:05-08:00",
+   "headline": "Giants at Lions: Lions go from -6 to -6.5 overnight at DraftKings, and every book that posts a spread now has -6.5; Lions to win -289 to -322",
+   "summary": "On Sunday afternoon DraftKings had Lions -6 (-111) and FanDuel and bet365 still had -5.5. Monday morning it is Lions -6.5 at DraftKings (-118), FanDuel, BetMGM, Caesars and Fanatics (-115 each) and bet365 (-114, the cheapest); BetRivers had no spread posted at this update. Giants backers get +6.5 at -102 at DraftKings. Lions to win went from -289 to -322 (Caesars is cheapest at -310); the Giants pay +261 at DraftKings and +270 at BetMGM. The total is still 50.5, but the over now costs more (-111, was -106) and BetMGM, Caesars and Fanatics have come up from 50 to 50.5; BetRivers is at 50 (was 49.5). The first-half spread moved from Lions -3.5 to -4.5 (+102). Props: Jared Goff 257.5 passing yards (was 255.5), Jahmyr Gibbs 102.5 rushing yards (was 106.5), Malik Nabers 72.5 receiving yards (was 69.5), J.J. McCarthy 222.5 passing yards (was 224.5). The game is indoors at Ford Field.",
+   "source_name": "Action Network NFL odds",
    "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
    "game_id": "nyg-det",
+   "type": "Public vs sharp money",
+   "published_at": "2026-12-28T07:05-08:00",
+   "headline": "Giants at Lions: bets and dollars both on the Lions -6.5 (67% of bets, 69% of the money); the over has 59% of bets and 68% of the money",
+   "summary": "There is no split between the public and the bigger bets here: the Lions had 62% of spread bets and 67% of the dollars on Sunday afternoon and have 67% and 69% now, which fits the move from -6 to -6.5. On the win bet, 96% of bets and 93% of the dollars are on Detroit. On the total, the over has 59% of the bets (63% on Sunday) and 68% of the dollars (71%), so the larger bets still lean over even with Amon-Ra St. Brown questionable. One-sided games like this often give the popular side a slightly worse price, so shop around. Numbers are from Action Network's sample of about 36,100 tracked bets, not the whole market.",
+   "source_name": "Action Network public betting",
+   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
+  },
+  {
+   "game_id": "league",
+   "type": "Other",
+   "published_at": "2026-12-28T07:05-08:00",
+   "headline": "Monday morning: 15 of 16 Week 16 games are final; Sunday's late results and how the board's ideas stand going into Giants at Lions",
+   "summary": "Late Sunday finals against DraftKings' closing lines: Raiders 16, Titans 10 (Raiders covered -1.5, under 52.5); Chiefs 20, 49ers 9 (the Chiefs won outright at +1.5, under 47.5); Jaguars 30, Cowboys 24 (Jaguars covered -3, under 56.5). For the week so far, favorites are 10-5 against the closing spread and 12 of the 15 games stayed under the total. Sunday afternoon's ideas on this page: the Safer parlay (Jaguars and Lions to win) has the Jaguars leg home and needs the Lions tonight; the Medium parlay (Jaguars -3 and Lions -6) has the Jaguars leg home and needs the Lions to win by 7 or more; the Longshot is dead because the Cowboys lost. The favorites teaser (Jaguars +3, Lions pick'em) needs a Lions win; the underdogs teaser (Cowboys +9 covered, losing by 6) needs the Giants to stay within 12. With one game left, the three ideas below are now same-game pairs from Giants at Lions, and the teasers are off because a teaser needs two games. The board moves to Week 17 after tonight's game.",
+   "source_name": "ESPN NFL scoreboard",
+   "source_url": "https://www.espn.com/nfl/scoreboard/_/week/16/year/2026/seasontype/2"
+  },
+  {
+   "game_id": "league",
    "type": "Injury",
-   "published_at": "2026-12-27T14:56-08:00",
-   "headline": "Giants at Lions (Monday, 5:15 PM PT): Amon-Ra St. Brown believes he can play, Lions are not yet sure (ESPN); Giants will use practice-squad kicker Ben Sauls; line unchanged at Lions -6",
-   "summary": "ESPN's Adam Schefter reports Lions WR Amon-Ra St. Brown (ribs) is still questionable: he believes he can play but the team is not yet confident. His props are still posted (70.5 receiving yards, -125 to score). RB Isiah Pacheco (ankle) is questionable; LT Penei Sewell is on injured reserve and needs knee surgery but hopes to return this season (NFL Network); OT Giovanni Manu is out and C Cade Mays is on injured reserve. Giants: CBs Deonte Banks and Paulson Adebo, WR Darnell Mooney and G Jon Runyan are out, and coach John Harbaugh said Ben Sauls will be elevated from the practice squad to kick. Nothing moved today at DraftKings: Lions -6 (-111), Lions -289 to win, total 50.5. FanDuel and bet365 have Lions -5.5 (-120); BetRivers has the lowest total, 49.5. The Lions have 62% of the spread bets and 67% of the dollars. If St. Brown is ruled out, expect the total and the Lions' team total (28.5) to drop.",
+   "published_at": "2026-12-28T07:05-08:00",
+   "headline": "Injuries from Sunday that will matter for next week's lines: CeeDee Lamb (concussion), Geno Smith (knee), Brian Thomas Jr. (hamstring); Steelers will start rookie QB Drew Allar",
+   "summary": "Cowboys WR CeeDee Lamb is in concussion protocol and CB Shavon Revel Jr. is out for the season with a dislocated ankle; Dallas hosts the Giants next Sunday. Jets QB Geno Smith likely has an MCL injury and is waiting on more imaging; rookie Cade Klubnik threw for 260 yards and two touchdowns in relief in the 34-0 win over the Patriots. Jaguars WR Brian Thomas Jr. hurt a hamstring, S Jessie Bates III is in concussion protocol and LB Dennis Gardeck hurt a biceps; Jacksonville hosts Washington on Saturday. Steelers coach Mike McCarthy said rookie Drew Allar will start at quarterback against the Titans after replacing Will Howard. Raiders C Tyler Linderbaum (elbow), RB Mike Washington Jr. and CB Taron Johnson (both concussions) left the win over the Titans, and Chiefs CB Jadon Canady separated a shoulder. Expect next week's opening lines for these teams to wait on, or move with, these names.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "ten-lv",
-   "type": "Injury",
-   "published_at": "2026-12-27T14:56-08:00",
-   "headline": "Titans at Raiders: Maxx Crosby was inactive, and the Raiders closed at -1.5 (were -3 this morning)",
-   "summary": "Raiders pass rusher Maxx Crosby (shoulder) was ruled inactive about 90 minutes before kickoff, along with S Jeremy Chinn and TE Michael Mayer. DraftKings' closing numbers were Raiders -1.5 (-115), Raiders -131 to win (was -154) and a total of 52.5 (was 51.5). During the game the Raiders ruled out RB Mike Washington Jr. and CB Taron Johnson (both concussions). The lines on this game's card are the closing numbers, not live prices.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
+   "game_id": "jax-dal",
+   "type": "Other",
+   "published_at": "2026-12-27T20:40-08:00",
+   "headline": "Final: Jaguars 30, Cowboys 24. The Jaguars covered -3 and the game went under 56.5 by 2.5 points; the popular over lost",
+   "summary": "Jacksonville closed as a 3-point favorite at DraftKings (-162 to win, down from -173 on Sunday afternoon) and won by 6. Trailing 24-20 after three quarters, Trevor Lawrence threw a go-ahead touchdown to Ameer Abdullah, Cam Little kicked his third field goal of 50 yards or more, and the defense knocked away Dak Prescott's fourth-down pass from the 10 with 55 seconds left. 54 points were scored against a closing total of 56.5, the highest of the week; the over had 65% of the bets and 79% of the dollars and lost. On the spread the Jaguars had 61% of the bets but the Cowboys had 51% of the dollars, so the bigger bets lost there too. Travis Hunter (thumb) was inactive. Against the props posted Sunday afternoon: Lawrence threw for 141 yards (261.5), Prescott 287 (270.5), Bhayshul Tuten ran for 55 (68.5) and scored, and Javonte Williams ran for 42 (54.5). CeeDee Lamb entered concussion protocol late. The numbers on this game's card are the closing lines, not live prices.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/recap?gameId=401873154"
   },
   {
    "game_id": "sf-kc",
-   "type": "Line move",
-   "published_at": "2026-12-27T14:56-08:00",
-   "headline": "49ers at Chiefs: late money on Kansas City, 49ers closed at -1.5 (were -2.5) and only -116 to win (were -153)",
-   "summary": "The Chiefs closed at -102 to win at DraftKings after being +129 this morning; the total closed at 47.5. Chiefs C Creed Humphrey was active. The 49ers' inactives were as expected: WRs Mike Evans and Deebo Samuel Sr., G Dominick Puni and CB Deommodore Lenoir. Chiefs K Harrison Butker was inactive (listed as a coach's decision). The lines on this game's card are the closing numbers, not live prices.",
+   "type": "Other",
+   "published_at": "2026-12-27T16:40-08:00",
+   "headline": "Final: Chiefs 20, 49ers 9. The Chiefs won outright as 1.5-point underdogs and the game went under 47.5; the late money on Kansas City was right",
+   "summary": "The 49ers were -2.5 and -153 to win on Sunday morning and closed at only -1.5 and -116 (Chiefs -102) at DraftKings after late bets on Kansas City. The Chiefs kept the league's highest-scoring offense out of the end zone with two goal-line stands; Brock Purdy threw two interceptions, and Patrick Mahomes threw two touchdown passes, the clincher to Kenneth Walker III with 4:07 left. 81% of the bets on who wins were on the 49ers, but 52% of the dollars were on the Chiefs. Only 29 points were scored against a closing total of 47.5; the over had 72% of the bets. The 49ers played without WRs Mike Evans and Deebo Samuel Sr. The numbers on this game's card are the closing lines, not live prices.",
    "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nfl/game/_/gameId/401873153"
+   "source_url": "https://www.espn.com/nfl/recap?gameId=401873153"
+  },
+  {
+   "game_id": "ten-lv",
+   "type": "Other",
+   "published_at": "2026-12-27T16:20-08:00",
+   "headline": "Final: Raiders 16, Titans 10. The Raiders covered -1.5 and the game went under 52.5 by 26.5 points",
+   "summary": "Las Vegas closed as a 1.5-point favorite (-131 to win at DraftKings; it was -3 on Sunday morning before Maxx Crosby was ruled inactive) and won by 6. Fernando Mendoza completed 29 of 35 passes for 241 yards and Ashton Jeanty ran for 101 yards and a touchdown. Only 26 points were scored against a closing total of 52.5; the over had 62% of the bets and 76% of the dollars, so both the public and the bigger bets lost. Raiders C Tyler Linderbaum (elbow), RB Mike Washington Jr. and CB Taron Johnson (both concussions) left the game. The numbers on this game's card are the closing lines, not live prices.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/recap?gameId=401873152"
   },
   {
    "game_id": "car-pit",
