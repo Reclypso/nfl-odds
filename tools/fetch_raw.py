@@ -4,7 +4,7 @@ import json, urllib.request, gzip, os, time, datetime, zoneinfo, concurrent.futu
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'raw')
 os.makedirs(RAW, exist_ok=True)
 PT = zoneinfo.ZoneInfo('America/Los_Angeles')
-DATES = ['20261224', '20261225', '20261226', '20261227', '20261228']
+DATES = ['20261231', '20270101', '20270102', '20270103', '20270104']
 AN_BOOKS = '15,30,68,69,71,75,79,123,247,347,1005,2988'
 
 def get(u, tries=3):
@@ -50,7 +50,7 @@ save('espn_summary.json', {i: s for i, _, s in res})
 stamp['espn_odds'] = now()
 
 # Action Network scoreboard (multi-book, full game + first half)
-an = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds={AN_BOOKS}&week=16&seasonType=reg&periods=event,firsthalf')
+an = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds={AN_BOOKS}&week=17&seasonType=reg&periods=event,firsthalf')
 save('an_scoreboard.json', an)
 stamp['action_network'] = now()
 books = get('https://api.actionnetwork.com/web/v1/books')
@@ -64,7 +64,7 @@ PROP_TYPES = ['core_bet_type_9_passing_yards', 'core_bet_type_12_rushing_yards',
               'core_bet_type_16_receiving_yards', 'core_bet_type_62_anytime_touchdown_scorer']
 props = {}
 for t in PROP_TYPES:
-    d = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl/markets?week=16&seasonType=reg&bookIds=15,68,69,75&customPickTypes={t}')
+    d = get(f'https://api.actionnetwork.com/web/v2/scoreboard/nfl/markets?week=17&seasonType=reg&bookIds=15,68,69,75&customPickTypes={t}')
     keep = ('book_id', 'type', 'side', 'player_id', 'odds', 'value', 'event_id', 'is_alt_market', 'line_status')
     mk = {}
     for book, per in (d.get('markets') or {}).items():
@@ -74,9 +74,9 @@ for t in PROP_TYPES:
 save('an_props.json', props)
 
 # Open-Meteo weather at outdoor stadiums (kickoff hour, local time)
-WX = {'PHI': (39.901, -75.167), 'CHI': (41.862, -87.617), 'DEN': (39.744, -105.020), 'SEA': (47.595, -122.332),
-      'MIA': (25.958, -80.239), 'NYJ': (40.813, -74.074), 'PIT': (40.447, -80.016), 'BAL': (39.278, -76.623),
-      'KC': (39.049, -94.484)}   # Week 16 outdoor home stadiums; IND, MIN, ATL, NO, LV, DAL, DET play under a roof
+WX = {'CIN': (39.095, -84.516), 'JAX': (30.324, -81.637), 'CLE': (41.506, -81.699), 'TEN': (36.166, -86.771),
+      'MIA': (25.958, -80.239), 'NYJ': (40.813, -74.074), 'TB': (27.976, -82.503), 'CAR': (35.226, -80.853),
+      'CHI': (41.862, -87.617), 'SF': (37.403, -121.970), 'NE': (42.091, -71.264), 'GB': (44.501, -88.062)}   # Week 17 outdoor home stadiums; ATL, DAL, ARI and LAC (SoFi fixed roof) play under a roof
 wx = {}
 for e in events:
     c = e['competitions'][0]

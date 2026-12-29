@@ -3,60 +3,101 @@
   {
    "id": "safer",
    "label": "Safer",
-   "title": "Same-game Monday night: Lions to win and the game goes over 50.5",
+   "title": "Saturday favorites: Jaguars and Chiefs both win",
    "legs": [
     [
-     "nyg-det",
+     "wsh-jax",
      "moneyline",
      "home"
     ],
     [
-     "nyg-det",
-     "total",
-     "over"
+     "kc-lac",
+     "moneyline",
+     "away"
     ]
    ],
-   "why": "Only one Week 16 game is left, so all three ideas are same-game pairs from Giants at Lions (5:15 PM PT, indoors at Ford Field). ESPN's Matchup Predictor gives the 11-3 Lions about a 75% chance at home, and the line kept moving their way on Monday: the spread went from -6.5 to -7 (it opened -4.5) and the Lions' team total rose from 28.5 to 29.5. An afternoon report says Amon-Ra St. Brown (ribs) has a \"good chance\" to play. The Giants are without CBs Deonte Banks and Paulson Adebo against Jared Goff, whose passing prop rose to 262.5 yards, and Jahmyr Gibbs (107.5 rushing yards, -360 to score). The over has 54% of the bets and 65% of the dollars. Prices are DraftKings as of 2:57 PM PT Monday.",
-   "risk": "Both legs must hit. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Lions leg costs -323 and adds little, so this is mostly a bet on the over at 50.5, and unders have won 12 of the 15 games this week, including all three late games on Sunday. St. Brown is still officially questionable; inactives come out about 3:45 PM PT, after these prices were pulled, so check them first. LT Penei Sewell and C Cade Mays are on injured reserve. The Giants will use a practice-squad kicker (Ben Sauls), which can cost points. The Giants are 8-5-1 and playing for a division title, and a 7-point favorite lost outright on Saturday night (Vikings, -356)."
+   "why": "Two Saturday favorites that only need to win, not cover. The 11-4 Jaguars host the 7-7-1 Commanders; ESPN's Matchup Predictor gives Jacksonville about an 82% chance and the spread has grown from an opening -3.5 to -7. The 10-5 Chiefs visit the 3-12 Chargers under the SoFi roof; ESPN gives Kansas City about a 78% chance, the line has swung from Chargers -1.5 at the open to Chiefs -7, and 79% of spread bets and 81% of the dollars are on the Chiefs. DraftKings prices as of 7:00 AM PT Tuesday.",
+   "risk": "Both legs must hit, and you are laying about -300 on each, so one upset wipes out several winning tickets. It is Week 17 of 18: check whether either favorite has locked up its playoff spot and plans to rest starters, because that changes everything. Jaguars WR Brian Thomas Jr. hurt a hamstring on Sunday night and Travis Hunter (thumb) is not expected back until the playoffs. On the Commanders game, the bigger bets lean the other way on the spread (Washington has 48% of the bets but 62% of the dollars). The Commanders beat the Vikings outright as 7-point underdogs last Saturday, and division games like Chiefs-Chargers are often closer than the records suggest."
   },
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Same-game Monday night: Giants keep it within 7 and the game stays under 50.5",
+   "title": "Three road favorites cover: Broncos -3, Vikings -4.5, Seahawks -3",
    "legs": [
     [
-     "nyg-det",
+     "den-ne",
      "spread",
      "away"
     ],
     [
-     "nyg-det",
-     "total",
-     "under"
+     "min-nyj",
+     "spread",
+     "away"
+    ],
+    [
+     "sea-car",
+     "spread",
+     "away"
     ]
    ],
-   "why": "The two legs tell one story: a lower-scoring game is a closer game. The spread has gone from an opening Lions -4.5 to -6.5 this morning and -7 this afternoon, so Giants backers are getting the best number of the week: +7 at -106 at DraftKings (-104 at BetRivers), and a Lions win by exactly a touchdown now returns the stake on this leg instead of losing. The Lions are missing LT Penei Sewell and C Cade Mays (injured reserve), Amon-Ra St. Brown is playing through a rib injury if he plays at all, and RB Isiah Pacheco is questionable. Unders have won 12 of 15 games this week. The Giants are 8-5-1 and playing for the NFC East. Prices are DraftKings as of 2:57 PM PT Monday.",
-   "risk": "This goes against both the public and the bigger bets: the Lions have 68% of the spread bets and 68% of the dollars, the over has 65% of the total dollars, and the line has moved toward Detroit all day. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. Because these two legs tend to win together, expect your book's same-game price to be noticeably lower than the number shown. If the Lions win by exactly 7, the spread leg is a push and most books pay the ticket as a single bet on the under. The Giants are missing CBs Deonte Banks and Paulson Adebo, WR Darnell Mooney and G Jon Runyan, start J.J. McCarthy in place of the injured Jaxson Dart, and are using a practice-squad kicker. An afternoon report says St. Brown has a \"good chance\" to play, which makes both legs harder; inactives come out about 3:45 PM PT."
+   "why": "Three winning teams laying a field goal or so on the road. Broncos (11-4) at Patriots: Drake Maye (fibula) will not practice this week, Tommy DeVito is priced as the starter with a passing line of just 173.5 yards, and New England lost 34-0 to the Jets on Sunday; the line has flipped from Patriots -2.5 at the open to Broncos -3. Vikings (10-5) at Jets: the Vikings have 61% of the spread bets but 82% of the dollars, a sign of bigger bets, and Jets QB Geno Smith has a sprained MCL. Seahawks (10-5) at Panthers: Seattle has 52% of the bets but 69% of the dollars, and ESPN's model gives the Seahawks about a 62% chance to win. DraftKings prices as of 7:00 AM PT Tuesday.",
+   "risk": "All three must cover, and road favorites of about a field goal lose against the spread close to half the time. On Broncos-Patriots the bigger bets are actually on New England (38% of bets, 55% of dollars), and Sunday night in Foxborough is forecast around 28°F with gusts over 20 mph. The Jets just won 34-0 with rookie Cade Klubnik throwing for 260 yards in relief, and the Vikings lost outright as 7-point favorites last Saturday. The Seahawks line has dropped from -5.5 at the open to -3, so the market has moved toward the 9-6 Panthers, who won 16-6 at Pittsburgh on Sunday; Seahawks RB Zach Charbonnet is coming back from a concussion. A win by exactly 3 for Denver or Seattle is a push on that leg. It is early in the week and official injury reports start Wednesday."
   },
   {
    "id": "longshot",
    "label": "Longshot",
-   "title": "Same-game Monday night: Giants win outright in a lower-scoring game",
+   "title": "Three underdogs win outright: Lions, Panthers, Texans",
    "legs": [
     [
-     "nyg-det",
+     "det-chi",
      "moneyline",
      "away"
     ],
     [
-     "nyg-det",
-     "total",
-     "under"
+     "sea-car",
+     "moneyline",
+     "home"
+    ],
+    [
+     "hou-gb",
+     "moneyline",
+     "away"
     ]
    ],
-   "why": "Small-stake flyer. The Giants' path to an upset is the Medium idea taken one step further: a Lions offense missing its left tackle and center, with Amon-Ra St. Brown limited by a rib injury, gets held under its 29.5 team total, and J.J. McCarthy, Malik Nabers (receiving prop up to 75.5) and Cam Skattebo do enough. Underdogs have won outright this week: the Commanders at +285 on Saturday night and the Chiefs on Sunday. The Giants pay +261 at DraftKings; BetMGM pays +280 and FanDuel +270.",
-   "risk": "ESPN's model gives the Giants about a 25% chance just to win, before adding the under. 96% of win bets and 92% of the dollars are on the Lions, and the spread moved to Lions -7 on Monday afternoon. Important: the odds and payouts shown here simply multiply the two prices together. Sportsbooks price same-game parlays themselves because the two legs are linked, so the real price at your book will be different (usually lower), and some books will not combine these in a regular parlay at all. The Giants are without CBs Deonte Banks and Paulson Adebo against Jared Goff and Jahmyr Gibbs and are using a practice-squad kicker. Expect to lose this ticket most of the time."
+   "why": "Small-stake flyer on three underdogs priced between about +145 and +170. Lions at Bears is a meeting of 12-3 teams; the public is heavily on Detroit (78% of spread bets, 85% of the dollars) even as an underdog. The Panthers (9-6) are at home and the spread has moved their way all week, from Seahawks -5.5 at the open to -3. The Texans visit the 8-7 Packers on Monday night in what is forecast to be a cold, windy Lambeau (about 32°F, gusts near 29 mph), the sort of weather that keeps scores low and games close. Underdogs won outright several times last week, including the Commanders at +285. DraftKings prices as of 7:00 AM PT Tuesday.",
+   "risk": "Expect to lose this ticket most of the time: ESPN's model gives the Lions about 42%, the Panthers about 37% and the Texans about 40% to win, which works out to roughly a 6% chance of all three. The Lions are on a short week after Monday night, Jahmyr Gibbs has a hip contusion, safety Brian Branch is in the concussion protocol, and LT Penei Sewell and C Cade Mays are on injured reserve. The bigger bets are on the Seahawks (69% of dollars) and on the Packers (61% of dollars). Also note this ticket takes the Panthers while the Medium idea takes the Seahawks to cover in the same game, so do not play both expecting both to win."
   }
  ],
- "teasers": []
+ "teasers": [
+  {
+   "id": "teaser-favs",
+   "label": "Favorites teaser",
+   "legs": [
+    [
+     "bal-cin",
+     "home"
+    ],
+    [
+     "wsh-jax",
+     "home"
+    ]
+   ],
+   "why": "A 6-point teaser moves the Bengals from -8.5 to -2.5 and the Jaguars from -7 to -1, taking both favorites down through the two most common winning margins, 7 and 3. The Ravens are starting Jacoby Brissett because Lamar Jackson (thumb) is out for the rest of the season, and ESPN's model gives the Bengals about a 77% chance and the Jaguars about an 82% chance to win. Both legs must still win. Check for news about playoff teams resting starters before betting."
+  },
+  {
+   "id": "teaser-dogs",
+   "label": "Underdogs teaser",
+   "legs": [
+    [
+     "pit-ten",
+     "home"
+    ],
+    [
+     "sea-car",
+     "home"
+    ]
+   ],
+   "why": "A 6-point teaser moves the Titans from +1.5 to +7.5 and the Panthers from +3 to +9, so both home underdogs can lose by a touchdown and still cash. The Steelers are starting rookie Drew Allar after Will Howard threw four interceptions on Sunday, and that game has the lowest total on the board (37.5), which makes extra points more valuable. The Panthers line has already moved their way, from +5.5 at the open to +3. Both legs must still win. The Titans are 3-12."
+  }
+ ]
 }
