@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-29T14:57:14-08:00",
-  "updated_at_pt": "Tuesday, December 29, 2026 at 2:57 PM PT",
+  "updated_at": "2026-12-30T07:00:58-08:00",
+  "updated_at_pt": "Wednesday, December 30, 2026 at 7:00 AM PT",
   "season": 2026,
   "week": 17,
   "week_label": "Week 17",
@@ -47,11 +47,11 @@
    }
   ],
   "pulled_at": {
-   "espn_scoreboard": "2026-12-29T14:57:07-08:00",
-   "espn_odds": "2026-12-29T14:57:13-08:00",
-   "action_network": "2026-12-29T14:57:14-08:00",
-   "open_meteo": "2026-12-29T14:57:25-08:00",
-   "espn_injuries": "2026-12-29T14:57:26-08:00"
+   "espn_scoreboard": "2026-12-30T07:00:52-08:00",
+   "espn_odds": "2026-12-30T07:00:57-08:00",
+   "action_network": "2026-12-30T07:00:58-08:00",
+   "open_meteo": "2026-12-30T07:01:10-08:00",
+   "espn_injuries": "2026-12-30T07:01:10-08:00"
   }
  },
  "games": [
@@ -85,11 +85,11 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873156",
    "weather": {
-    "summary": "Outdoors. About 34\u00b0F, wind up to 4 mph (gusts 13), 0% chance of rain or snow.",
-    "temp_f": 34,
+    "summary": "Outdoors. About 32\u00b0F, wind up to 4 mph (gusts 8), 1% chance of rain or snow.",
+    "temp_f": 32,
     "wind_mph": 4,
-    "gust_mph": 13,
-    "precip_pct": 0,
+    "gust_mph": 8,
+    "precip_pct": 1,
     "source": "Open-Meteo forecast"
    },
    "markets": {
@@ -105,8 +105,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 405,
-     "home": -534,
+     "away": 406,
+     "home": -535,
      "book": "DraftKings"
     },
     "total": {
@@ -123,8 +123,8 @@
      },
      "home": {
       "line": 31.5,
-      "over": -105,
-      "under": -120
+      "over": -110,
+      "under": -115
      },
      "book": "DraftKings"
     },
@@ -132,23 +132,23 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -101
+       "odds": -103
       },
       "home": {
        "line": -6.5,
-       "odds": -118
+       "odds": -116
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 276,
-      "home": -355,
+      "away": 259,
+      "home": -332,
       "book": "DraftKings"
      },
      "total": {
       "line": 26.5,
-      "over": -129,
-      "under": 106,
+      "over": -124,
+      "under": 103,
       "book": "DraftKings"
      }
     },
@@ -159,9 +159,9 @@
       "player": "Jacoby Brissett",
       "pos": "QB",
       "team": "BAL",
-      "line": 231.5,
-      "over": -113,
-      "under": -111,
+      "line": 229.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -170,9 +170,9 @@
       "player": "Joe Burrow",
       "pos": "QB",
       "team": "CIN",
-      "line": 288.5,
-      "over": -113,
-      "under": -111,
+      "line": 280.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -181,9 +181,9 @@
       "player": "Derrick Henry",
       "pos": "RB",
       "team": "BAL",
-      "line": 47.5,
-      "over": -111,
-      "under": -113,
+      "line": 45.5,
+      "over": -109,
+      "under": -115,
       "book": "DraftKings"
      },
      {
@@ -192,9 +192,9 @@
       "player": "Chase Brown",
       "pos": "RB",
       "team": "CIN",
-      "line": 44.5,
-      "over": -114,
-      "under": -110,
+      "line": 45.5,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -203,9 +203,9 @@
       "player": "Zay Flowers",
       "pos": "WR",
       "team": "BAL",
-      "line": 72.5,
-      "over": -114,
-      "under": -110,
+      "line": 74.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -214,9 +214,9 @@
       "player": "Ja'Marr Chase",
       "pos": "WR",
       "team": "CIN",
-      "line": 90.5,
-      "over": -113,
-      "under": -111,
+      "line": 89.5,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -226,14 +226,14 @@
       "pos": "RB",
       "team": "BAL",
       "line": null,
-      "odds": 115,
+      "odds": 110,
       "book": "DraftKings"
      },
      {
       "type": "anytime_td",
       "label": "Anytime touchdown",
-      "player": "Zay Flowers",
-      "pos": "WR",
+      "player": "Justice Hill",
+      "pos": "RB",
       "team": "BAL",
       "line": null,
       "odds": 195,
@@ -246,7 +246,7 @@
       "pos": "WR",
       "team": "CIN",
       "line": null,
-      "odds": -150,
+      "odds": -155,
       "book": "DraftKings"
      },
      {
@@ -256,7 +256,7 @@
       "pos": "RB",
       "team": "CIN",
       "line": null,
-      "odds": -125,
+      "odds": -120,
       "book": "DraftKings"
      }
     ]
@@ -275,8 +275,8 @@
       }
      },
      "moneyline": {
-      "away": 405,
-      "home": -534
+      "away": 406,
+      "home": -535
      },
      "total": {
       "line": 51.5,
@@ -289,16 +289,16 @@
      "spread": {
       "away": {
        "line": 10.5,
-       "odds": -115
+       "odds": -108
       },
       "home": {
        "line": -10.5,
-       "odds": -105
+       "odds": -112
       }
      },
      "moneyline": {
-      "away": 420,
-      "home": -560
+      "away": 490,
+      "home": -670
      },
      "total": {
       "line": 51.5,
@@ -319,8 +319,8 @@
       }
      },
      "moneyline": {
-      "away": 400,
-      "home": -525
+      "away": 425,
+      "home": -550
      },
      "total": {
       "line": 52.0,
@@ -333,16 +333,16 @@
      "spread": {
       "away": {
        "line": 10.5,
-       "odds": -114
+       "odds": -108
       },
       "home": {
        "line": -10.5,
-       "odds": -106
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 380,
-      "home": -500
+      "away": 390,
+      "home": -530
      },
      "total": {
       "line": 51.5,
@@ -355,16 +355,16 @@
      "spread": {
       "away": {
        "line": 10.5,
-       "odds": -113
+       "odds": -109
       },
       "home": {
        "line": -10.5,
-       "odds": -107
+       "odds": -111
       }
      },
      "moneyline": {
-      "away": 390,
-      "home": -525
+      "away": 425,
+      "home": -575
      },
      "total": {
       "line": 51.5,
@@ -385,30 +385,30 @@
       }
      },
      "moneyline": {
-      "away": 440,
-      "home": -670
+      "away": 430,
+      "home": -625
      },
      "total": {
       "line": 51.5,
-      "over": -113,
-      "under": -109
+      "over": -108,
+      "under": -113
      }
     },
     {
      "book": "Fanatics",
      "spread": {
       "away": {
-       "line": 10.5,
+       "line": 11.0,
        "odds": -110
       },
       "home": {
-       "line": -10.5,
+       "line": -11.0,
        "odds": -110
       }
      },
      "moneyline": {
-      "away": 390,
-      "home": -525
+      "away": 420,
+      "home": -575
      },
      "total": {
       "line": 52.0,
@@ -441,24 +441,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 35,
+     "away_tickets": 36,
      "away_money": 29,
-     "home_tickets": 65,
+     "home_tickets": 64,
      "home_money": 71
     },
     "moneyline": {
      "away_tickets": 5,
-     "away_money": 5,
+     "away_money": 7,
      "home_tickets": 95,
-     "home_money": 95
+     "home_money": 93
     },
     "total": {
-     "over_tickets": 25,
-     "over_money": 52,
-     "under_tickets": 75,
-     "under_money": 48
+     "over_tickets": 26,
+     "over_money": 57,
+     "under_tickets": 74,
+     "under_money": 43
     },
-    "sample_bets": 8380,
+    "sample_bets": 11551,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -497,10 +497,10 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873160",
    "weather": {
-    "summary": "Outdoors. About 64\u00b0F, wind up to 5 mph (gusts 7), 0% chance of rain or snow.",
+    "summary": "Outdoors. About 64\u00b0F, wind up to 6 mph (gusts 8), 0% chance of rain or snow.",
     "temp_f": 64,
-    "wind_mph": 5,
-    "gust_mph": 7,
+    "wind_mph": 6,
+    "gust_mph": 8,
     "precip_pct": 0,
     "source": "Open-Meteo forecast"
    },
@@ -517,8 +517,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 238,
-     "home": -292,
+     "away": 240,
+     "home": -294,
      "book": "DraftKings"
     },
     "total": {
@@ -534,9 +534,9 @@
       "under": -110
      },
      "home": {
-      "line": 24.5,
-      "over": -115,
-      "under": -110
+      "line": 25.5,
+      "over": -110,
+      "under": -115
      },
      "book": "DraftKings"
     },
@@ -553,13 +553,13 @@
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 190,
-      "home": -235,
+      "away": 188,
+      "home": -233,
       "book": "DraftKings"
      },
      "total": {
       "line": 22.5,
-      "over": -106,
+      "over": -105,
       "under": -114,
       "book": "DraftKings"
      }
@@ -571,9 +571,9 @@
       "player": "Jayden Daniels",
       "pos": "QB",
       "team": "WSH",
-      "line": 204.5,
-      "over": -111,
-      "under": -113,
+      "line": 203.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -583,8 +583,8 @@
       "pos": "QB",
       "team": "JAX",
       "line": 232.5,
-      "over": -112,
-      "under": -112,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -593,9 +593,9 @@
       "player": "Jacory Croskey-Merritt",
       "pos": "RB",
       "team": "WSH",
-      "line": 53.5,
-      "over": -113,
-      "under": -111,
+      "line": 52.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -615,9 +615,9 @@
       "player": "Antonio Williams",
       "pos": "WR",
       "team": "WSH",
-      "line": 49.5,
-      "over": -110,
-      "under": -114,
+      "line": 48.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -626,7 +626,7 @@
       "player": "Parker Washington",
       "pos": "WR",
       "team": "JAX",
-      "line": 69.5,
+      "line": 73.5,
       "over": -114,
       "under": -110,
       "book": "DraftKings"
@@ -687,8 +687,8 @@
       }
      },
      "moneyline": {
-      "away": 238,
-      "home": -292
+      "away": 240,
+      "home": -294
      },
      "total": {
       "line": 43.5,
@@ -723,11 +723,11 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -110
+       "odds": -108
       },
       "home": {
        "line": -6.5,
-       "odds": -108
+       "odds": -110
       }
      },
      "moneyline": {
@@ -736,8 +736,8 @@
      },
      "total": {
       "line": 43.5,
-      "over": -110,
-      "under": -108
+      "over": -108,
+      "under": -110
      }
     },
     {
@@ -789,11 +789,11 @@
      "spread": {
       "away": {
        "line": 6.5,
-       "odds": -109
+       "odds": -108
       },
       "home": {
        "line": -6.5,
-       "odds": -114
+       "odds": -115
       }
      },
      "moneyline": {
@@ -802,8 +802,8 @@
      },
      "total": {
       "line": 43.5,
-      "over": -112,
-      "under": -110
+      "over": -115,
+      "under": -107
      }
     },
     {
@@ -854,23 +854,23 @@
    "public_betting": {
     "spread": {
      "away_tickets": 51,
-     "away_money": 63,
+     "away_money": 57,
      "home_tickets": 49,
-     "home_money": 37
+     "home_money": 43
     },
     "moneyline": {
      "away_tickets": 6,
-     "away_money": 13,
+     "away_money": 12,
      "home_tickets": 94,
-     "home_money": 87
+     "home_money": 88
     },
     "total": {
-     "over_tickets": 31,
-     "over_money": 48,
-     "under_tickets": 69,
-     "under_money": 52
+     "over_tickets": 35,
+     "over_money": 51,
+     "under_tickets": 65,
+     "under_money": 49
     },
-    "sample_bets": 4089,
+    "sample_bets": 5528,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -916,23 +916,23 @@
     "spread": {
      "away": {
       "line": -7.5,
-      "odds": -103
+      "odds": -106
      },
      "home": {
       "line": 7.5,
-      "odds": -117
+      "odds": -113
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -390,
-     "home": 310,
+     "away": -377,
+     "home": 300,
      "book": "DraftKings"
     },
     "total": {
      "line": 43.5,
-     "over": -107,
-     "under": -113,
+     "over": -106,
+     "under": -114,
      "book": "DraftKings"
     },
     "team_totals": {
@@ -952,23 +952,23 @@
      "spread": {
       "away": {
        "line": -4.5,
-       "odds": -109
+       "odds": -111
       },
       "home": {
        "line": 4.5,
-       "odds": -110
+       "odds": -108
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -298,
-      "home": 236,
+      "away": -293,
+      "home": 233,
       "book": "DraftKings"
      },
      "total": {
       "line": 22.5,
-      "over": -113,
-      "under": -106,
+      "over": -115,
+      "under": -104,
       "book": "DraftKings"
      }
     },
@@ -990,9 +990,9 @@
       "player": "Justin Herbert",
       "pos": "QB",
       "team": "LAC",
-      "line": 216.5,
-      "over": -112,
-      "under": -112,
+      "line": 217.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -1002,7 +1002,7 @@
       "pos": "RB",
       "team": "KC",
       "line": 83.5,
-      "over": -112,
+      "over": -113,
       "under": -111,
       "book": "DraftKings"
      },
@@ -1012,9 +1012,9 @@
       "player": "Omarion Hampton",
       "pos": "RB",
       "team": "LAC",
-      "line": 56.5,
-      "over": -110,
-      "under": -114,
+      "line": 58.5,
+      "over": -115,
+      "under": -109,
       "book": "DraftKings"
      },
      {
@@ -1023,9 +1023,9 @@
       "player": "Travis Kelce",
       "pos": "TE",
       "team": "KC",
-      "line": 57.5,
-      "over": -110,
-      "under": -114,
+      "line": 56.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -1035,8 +1035,8 @@
       "pos": "WR",
       "team": "LAC",
       "line": 55.5,
-      "over": -113,
-      "under": -111,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -1076,7 +1076,7 @@
       "pos": "WR",
       "team": "LAC",
       "line": null,
-      "odds": 220,
+      "odds": 215,
       "book": "DraftKings"
      }
     ]
@@ -1087,21 +1087,21 @@
      "spread": {
       "away": {
        "line": -7.5,
-       "odds": -103
+       "odds": -106
       },
       "home": {
        "line": 7.5,
-       "odds": -117
+       "odds": -113
       }
      },
      "moneyline": {
-      "away": -390,
-      "home": 310
+      "away": -377,
+      "home": 300
      },
      "total": {
       "line": 43.5,
-      "over": -107,
-      "under": -113
+      "over": -106,
+      "under": -114
      }
     },
     {
@@ -1117,13 +1117,13 @@
       }
      },
      "moneyline": {
-      "away": -405,
-      "home": 320
+      "away": -420,
+      "home": 330
      },
      "total": {
       "line": 43.5,
-      "over": -110,
-      "under": -110
+      "over": -115,
+      "under": -105
      }
     },
     {
@@ -1131,16 +1131,16 @@
      "spread": {
       "away": {
        "line": -7.5,
-       "odds": -105
+       "odds": -108
       },
       "home": {
        "line": 7.5,
-       "odds": -115
+       "odds": -110
       }
      },
      "moneyline": {
       "away": -375,
-      "home": 300
+      "home": 310
      },
      "total": {
       "line": 43.5,
@@ -1175,11 +1175,11 @@
      "spread": {
       "away": {
        "line": -7.5,
-       "odds": -109
+       "odds": -111
       },
       "home": {
        "line": 7.5,
-       "odds": -111
+       "odds": -109
       }
      },
      "moneyline": {
@@ -1197,21 +1197,21 @@
      "spread": {
       "away": {
        "line": -7.5,
-       "odds": -109
+       "odds": -106
       },
       "home": {
        "line": 7.5,
-       "odds": -113
+       "odds": -117
       }
      },
      "moneyline": {
-      "away": -375,
-      "home": 275
+      "away": -360,
+      "home": 270
      },
      "total": {
       "line": 42.5,
-      "over": -115,
-      "under": -107
+      "over": -117,
+      "under": -105
      }
     },
     {
@@ -1261,9 +1261,9 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 79,
+     "away_tickets": 81,
      "away_money": 83,
-     "home_tickets": 21,
+     "home_tickets": 19,
      "home_money": 17
     },
     "moneyline": {
@@ -1273,12 +1273,12 @@
      "home_money": 2
     },
     "total": {
-     "over_tickets": 32,
-     "over_money": 56,
-     "under_tickets": 68,
-     "under_money": 44
+     "over_tickets": 34,
+     "over_money": 59,
+     "under_tickets": 66,
+     "under_money": 41
     },
-    "sample_bets": 5800,
+    "sample_bets": 7270,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -1317,10 +1317,10 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873159",
    "weather": {
-    "summary": "Outdoors. About 70\u00b0F, wind up to 8 mph (gusts 8), 0% chance of rain or snow.",
+    "summary": "Outdoors. About 70\u00b0F, wind up to 6 mph (gusts 6), 0% chance of rain or snow.",
     "temp_f": 70,
-    "wind_mph": 8,
-    "gust_mph": 8,
+    "wind_mph": 6,
+    "gust_mph": 6,
     "precip_pct": 0,
     "source": "Open-Meteo forecast"
    },
@@ -1350,37 +1350,37 @@
     "team_totals": {
      "away": {
       "line": 22.5,
-      "over": -120,
-      "under": -109
+      "over": -110,
+      "under": -115
      },
      "home": {
-      "line": 18.0,
-      "over": -111,
-      "under": -118
+      "line": 17.5,
+      "over": -110,
+      "under": -120
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -110
+       "odds": -115
       },
       "home": {
        "line": 2.5,
-       "odds": -109
+       "odds": -105
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -160,
-      "home": 132,
+      "away": -173,
+      "home": 142,
       "book": "DraftKings"
      },
      "total": {
       "line": 20.5,
-      "over": 101,
-      "under": -121,
+      "over": 104,
+      "under": -125,
       "book": "DraftKings"
      }
     },
@@ -1391,9 +1391,9 @@
       "player": "Matthew Stafford",
       "pos": "QB",
       "team": "LAR",
-      "line": 222.5,
-      "over": -113,
-      "under": -111,
+      "line": 219.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -1413,9 +1413,9 @@
       "player": "Blake Corum",
       "pos": "RB",
       "team": "LAR",
-      "line": 82.5,
-      "over": -115,
-      "under": -109,
+      "line": 81.5,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -1488,7 +1488,7 @@
       "pos": "WR",
       "team": "TB",
       "line": null,
-      "odds": 290,
+      "odds": 295,
       "book": "DraftKings"
      }
     ]
@@ -1609,20 +1609,20 @@
      "spread": {
       "away": {
        "line": -4.5,
-       "odds": -103
+       "odds": -109
       },
       "home": {
        "line": 4.5,
-       "odds": -121
+       "odds": -113
       }
      },
      "moneyline": {
-      "away": -200,
-      "home": 160
+      "away": -215,
+      "home": 170
      },
      "total": {
       "line": 40.5,
-      "over": -108,
+      "over": -105,
       "under": -115
      }
     },
@@ -1673,10 +1673,10 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 70,
-     "away_money": 74,
-     "home_tickets": 30,
-     "home_money": 26
+     "away_tickets": 72,
+     "away_money": 78,
+     "home_tickets": 28,
+     "home_money": 22
     },
     "moneyline": {
      "away_tickets": 89,
@@ -1685,12 +1685,12 @@
      "home_money": 9
     },
     "total": {
-     "over_tickets": 30,
-     "over_money": 65,
-     "under_tickets": 70,
-     "under_money": 35
+     "over_tickets": 33,
+     "over_money": 62,
+     "under_tickets": 67,
+     "under_money": 38
     },
-    "sample_bets": 1868,
+    "sample_bets": 2448,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -1729,28 +1729,28 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873161",
    "weather": {
-    "summary": "Outdoors. About 73\u00b0F, wind up to 10 mph (gusts 9), 3% chance of rain or snow.",
-    "temp_f": 73,
-    "wind_mph": 10,
+    "summary": "Outdoors. About 74\u00b0F, wind up to 11 mph (gusts 9), 1% chance of rain or snow.",
+    "temp_f": 74,
+    "wind_mph": 11,
     "gust_mph": 9,
-    "precip_pct": 3,
+    "precip_pct": 1,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
       "line": -17.5,
-      "odds": -101
+      "odds": -102
      },
      "home": {
       "line": 17.5,
-      "odds": -119
+      "odds": -118
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -1600,
-     "home": 900,
+     "away": -1300,
+     "home": 790,
      "book": "DraftKings"
     },
     "total": {
@@ -1762,37 +1762,37 @@
     "team_totals": {
      "away": {
       "line": 30.5,
-      "over": -117,
-      "under": -112
+      "over": -110,
+      "under": -120
      },
      "home": {
       "line": 13.5,
-      "over": -106,
-      "under": -123
+      "over": 100,
+      "under": -130
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
-       "line": -8.5,
-       "odds": -107
+       "line": -10.5,
+       "odds": -104
       },
       "home": {
-       "line": 8.5,
-       "odds": -113
+       "line": 10.5,
+       "odds": -115
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -630,
-      "home": 443,
+      "away": -910,
+      "home": 588,
       "book": "DraftKings"
      },
      "total": {
       "line": 23.5,
-      "over": -120,
-      "under": 100,
+      "over": -113,
+      "under": -107,
       "book": "DraftKings"
      }
     },
@@ -1803,10 +1803,10 @@
       "player": "Josh Allen",
       "pos": "QB",
       "team": "BUF",
-      "line": 236.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 235.5,
+      "over": -111,
+      "under": -113,
+      "book": "DraftKings"
      },
      {
       "type": "pass_yds",
@@ -1814,10 +1814,10 @@
       "player": "Kyle McCord",
       "pos": "QB",
       "team": "MIA",
-      "line": 164.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 171.5,
+      "over": -112,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -1825,10 +1825,10 @@
       "player": "James Cook",
       "pos": "RB",
       "team": "BUF",
-      "line": 86.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 90.5,
+      "over": -110,
+      "under": -114,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -1836,10 +1836,10 @@
       "player": "Ollie Gordon",
       "pos": "RB",
       "team": "MIA",
-      "line": 45.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 47.5,
+      "over": -112,
+      "under": -112,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -1847,10 +1847,10 @@
       "player": "D.J. Moore",
       "pos": "WR",
       "team": "BUF",
-      "line": 58.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 56.5,
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -1858,10 +1858,10 @@
       "player": "Caleb Douglas",
       "pos": "WR",
       "team": "MIA",
-      "line": 45.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 49.5,
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -1870,8 +1870,8 @@
       "pos": "RB",
       "team": "BUF",
       "line": null,
-      "odds": -180,
-      "book": "Consensus"
+      "odds": -205,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -1880,8 +1880,8 @@
       "pos": "QB",
       "team": "BUF",
       "line": null,
-      "odds": -150,
-      "book": "Consensus"
+      "odds": -130,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -1890,8 +1890,8 @@
       "pos": "RB",
       "team": "MIA",
       "line": null,
-      "odds": 170,
-      "book": "Consensus"
+      "odds": 175,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -1900,8 +1900,8 @@
       "pos": "WR",
       "team": "MIA",
       "line": null,
-      "odds": 300,
-      "book": "Consensus"
+      "odds": 280,
+      "book": "DraftKings"
      }
     ]
    },
@@ -1911,16 +1911,16 @@
      "spread": {
       "away": {
        "line": -17.5,
-       "odds": -101
+       "odds": -102
       },
       "home": {
        "line": 17.5,
-       "odds": -119
+       "odds": -118
       }
      },
      "moneyline": {
-      "away": -1600,
-      "home": 900
+      "away": -1300,
+      "home": 790
      },
      "total": {
       "line": 43.5,
@@ -1932,22 +1932,22 @@
      "book": "FanDuel",
      "spread": {
       "away": {
-       "line": -17.5,
-       "odds": -100
+       "line": -16.5,
+       "odds": -115
       },
       "home": {
-       "line": 17.5,
-       "odds": -120
+       "line": 16.5,
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": -1800,
-      "home": 980
+      "away": -2000,
+      "home": 1100
      },
      "total": {
       "line": 43.5,
-      "over": -115,
-      "under": -105
+      "over": -120,
+      "under": -100
      }
     },
     {
@@ -1955,7 +1955,7 @@
      "spread": {
       "away": {
        "line": -17.0,
-       "odds": -110
+       "odds": -108
       },
       "home": {
        "line": 17.0,
@@ -1968,8 +1968,8 @@
      },
      "total": {
       "line": 43.5,
-      "over": -110,
-      "under": -108
+      "over": -112,
+      "under": -105
      }
     },
     {
@@ -1999,11 +1999,11 @@
      "spread": {
       "away": {
        "line": -16.5,
-       "odds": -121
+       "odds": -119
       },
       "home": {
        "line": 16.5,
-       "odds": 101
+       "odds": -101
       }
      },
      "moneyline": {
@@ -2020,12 +2020,12 @@
      "book": "BetRivers",
      "spread": {
       "away": {
-       "line": -15.5,
-       "odds": -127
+       "line": -17.5,
+       "odds": -104
       },
       "home": {
-       "line": 15.5,
-       "odds": 104
+       "line": 17.5,
+       "odds": -120
       }
      },
      "moneyline": {
@@ -2034,8 +2034,8 @@
      },
      "total": {
       "line": 44.5,
-      "over": -113,
-      "under": -109
+      "over": -107,
+      "under": -115
      }
     },
     {
@@ -2055,9 +2055,9 @@
       "home": 1000
      },
      "total": {
-      "line": 43.5,
-      "over": -115,
-      "under": -105
+      "line": 44.0,
+      "over": -110,
+      "under": -110
      }
     }
    ],
@@ -2086,23 +2086,23 @@
    "public_betting": {
     "spread": {
      "away_tickets": 69,
-     "away_money": 78,
+     "away_money": 75,
      "home_tickets": 31,
-     "home_money": 22
+     "home_money": 25
     },
     "moneyline": {
      "away_tickets": 97,
-     "away_money": 92,
+     "away_money": 90,
      "home_tickets": 3,
-     "home_money": 8
+     "home_money": 10
     },
     "total": {
-     "over_tickets": 40,
-     "over_money": 31,
-     "under_tickets": 60,
-     "under_money": 69
+     "over_tickets": 46,
+     "over_money": 35,
+     "under_tickets": 54,
+     "under_money": 65
     },
-    "sample_bets": 2862,
+    "sample_bets": 3559,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2141,11 +2141,11 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873162",
    "weather": {
-    "summary": "Outdoors. About 41\u00b0F, wind up to 8 mph (gusts 10), 2% chance of rain or snow.",
-    "temp_f": 41,
-    "wind_mph": 8,
-    "gust_mph": 10,
-    "precip_pct": 2,
+    "summary": "Outdoors. About 40\u00b0F, wind up to 9 mph (gusts 11), 0% chance of rain or snow.",
+    "temp_f": 40,
+    "wind_mph": 9,
+    "gust_mph": 11,
+    "precip_pct": 0,
     "source": "Open-Meteo forecast"
    },
    "markets": {
@@ -2161,7 +2161,7 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 196,
+     "away": 195,
      "home": -236,
      "book": "DraftKings"
     },
@@ -2173,16 +2173,16 @@
     },
     "team_totals": {
      "away": {
-      "line": 17.0,
-      "over": -114,
-      "under": -115
+      "line": 17.5,
+      "over": -110,
+      "under": -120
      },
      "home": {
-      "line": 23.0,
-      "over": -118,
-      "under": -111
+      "line": 23.5,
+      "over": -105,
+      "under": -125
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
@@ -2192,19 +2192,19 @@
       },
       "home": {
        "line": -3.5,
-       "odds": 102
+       "odds": 103
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 167,
-      "home": -205,
+      "away": 168,
+      "home": -207,
       "book": "DraftKings"
      },
      "total": {
-      "line": 19.5,
-      "over": -130,
-      "under": 108,
+      "line": 20.5,
+      "over": 102,
+      "under": -122,
       "book": "DraftKings"
      }
     },
@@ -2215,10 +2215,10 @@
       "player": "Anthony Richardson",
       "pos": "QB",
       "team": "IND",
-      "line": 166.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 176.5,
+      "over": -111,
+      "under": -113,
+      "book": "DraftKings"
      },
      {
       "type": "pass_yds",
@@ -2226,10 +2226,10 @@
       "player": "Shedeur Sanders",
       "pos": "QB",
       "team": "CLE",
-      "line": 219.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 215.5,
+      "over": -112,
+      "under": -112,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -2237,10 +2237,10 @@
       "player": "Jonathan Taylor",
       "pos": "RB",
       "team": "IND",
-      "line": 56.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 52.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -2248,10 +2248,10 @@
       "player": "Quinshon Judkins",
       "pos": "RB",
       "team": "CLE",
-      "line": 43.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 49.5,
+      "over": -110,
+      "under": -114,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -2259,21 +2259,21 @@
       "player": "Tyler Warren",
       "pos": "TE",
       "team": "IND",
-      "line": 45.5,
+      "line": 47.5,
       "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
       "label": "Receiving yards",
-      "player": "KC Concepcion",
-      "pos": "WR",
+      "player": "Harold Fannin",
+      "pos": "TE",
       "team": "CLE",
-      "line": 40.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 49.5,
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -2283,7 +2283,7 @@
       "team": "IND",
       "line": null,
       "odds": -110,
-      "book": "Consensus"
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -2292,8 +2292,8 @@
       "pos": "QB",
       "team": "IND",
       "line": null,
-      "odds": 190,
-      "book": "Consensus"
+      "odds": 200,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -2302,18 +2302,18 @@
       "pos": "RB",
       "team": "CLE",
       "line": null,
-      "odds": -105,
-      "book": "Consensus"
+      "odds": 135,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
       "label": "Anytime touchdown",
-      "player": "Denzel Boston",
-      "pos": "WR",
+      "player": "Dylan Sampson",
+      "pos": "RB",
       "team": "CLE",
       "line": null,
-      "odds": 210,
-      "book": "Consensus"
+      "odds": 170,
+      "book": "DraftKings"
      }
     ]
    },
@@ -2331,7 +2331,7 @@
       }
      },
      "moneyline": {
-      "away": 196,
+      "away": 195,
       "home": -236
      },
      "total": {
@@ -2345,21 +2345,21 @@
      "spread": {
       "away": {
        "line": 4.5,
-       "odds": -104
+       "odds": -105
       },
       "home": {
        "line": -4.5,
-       "odds": -116
+       "odds": -115
       }
      },
      "moneyline": {
-      "away": 215,
-      "home": -260
+      "away": 205,
+      "home": -255
      },
      "total": {
       "line": 40.5,
-      "over": -116,
-      "under": -104
+      "over": -120,
+      "under": -100
      }
     },
     {
@@ -2375,13 +2375,13 @@
       }
      },
      "moneyline": {
-      "away": 195,
+      "away": 190,
       "home": -235
      },
      "total": {
       "line": 41.0,
-      "over": -105,
-      "under": -112
+      "over": -108,
+      "under": -110
      }
     },
     {
@@ -2437,17 +2437,17 @@
       },
       "home": {
        "line": -5.5,
-       "odds": -114
+       "odds": -112
       }
      },
      "moneyline": {
-      "away": 195,
-      "home": -245
+      "away": 185,
+      "home": -235
      },
      "total": {
-      "line": 39.5,
-      "over": -118,
-      "under": -105
+      "line": 40.5,
+      "over": -113,
+      "under": -110
      }
     },
     {
@@ -2497,24 +2497,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 30,
-     "away_money": 25,
-     "home_tickets": 70,
-     "home_money": 75
+     "away_tickets": 27,
+     "away_money": 26,
+     "home_tickets": 73,
+     "home_money": 74
     },
     "moneyline": {
      "away_tickets": 4,
-     "away_money": 4,
+     "away_money": 5,
      "home_tickets": 96,
-     "home_money": 96
+     "home_money": 95
     },
     "total": {
-     "over_tickets": 35,
-     "over_money": 59,
-     "under_tickets": 65,
-     "under_money": 41
+     "over_tickets": 37,
+     "over_money": 55,
+     "under_tickets": 63,
+     "under_money": 45
     },
-    "sample_bets": 4049,
+    "sample_bets": 4882,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2553,70 +2553,70 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873163",
    "weather": {
-    "summary": "Outdoors. About 40\u00b0F, wind up to 14 mph (gusts 28), 3% chance of rain or snow.",
-    "temp_f": 40,
-    "wind_mph": 14,
-    "gust_mph": 28,
-    "precip_pct": 3,
+    "summary": "Outdoors. About 41\u00b0F, wind up to 9 mph (gusts 16), 2% chance of rain or snow.",
+    "temp_f": 41,
+    "wind_mph": 9,
+    "gust_mph": 16,
+    "precip_pct": 2,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
       "line": -4.5,
-      "odds": -111
+      "odds": -109
      },
      "home": {
       "line": 4.5,
-      "odds": -108
+      "odds": -110
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -206,
-     "home": 172,
+     "away": -202,
+     "home": 169,
      "book": "DraftKings"
     },
     "total": {
      "line": 37.5,
-     "over": -112,
-     "under": -107,
+     "over": -109,
+     "under": -110,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
-      "line": 21.0,
-      "over": -116,
-      "under": -113
+      "line": 20.5,
+      "over": -120,
+      "under": -110
      },
      "home": {
       "line": 16.5,
       "over": -110,
-      "under": -118
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -109
+       "odds": -122
       },
       "home": {
        "line": 2.5,
-       "odds": -110
+       "odds": 102
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -164,
-      "home": 135,
+      "away": -183,
+      "home": 150,
       "book": "DraftKings"
      },
      "total": {
       "line": 19.5,
-      "over": -111,
-      "under": -108,
+      "over": -106,
+      "under": -113,
       "book": "DraftKings"
      }
     },
@@ -2627,9 +2627,9 @@
       "player": "Kirk Cousins",
       "pos": "QB",
       "team": "MIN",
-      "line": 233.5,
-      "over": -111,
-      "under": -113,
+      "line": 231.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -2639,8 +2639,8 @@
       "pos": "RB",
       "team": "MIN",
       "line": 43.5,
-      "over": -116,
-      "under": -108,
+      "over": -115,
+      "under": -109,
       "book": "DraftKings"
      },
      {
@@ -2661,8 +2661,8 @@
       "pos": "WR",
       "team": "MIN",
       "line": 83.5,
-      "over": -111,
-      "under": -113,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -2671,9 +2671,9 @@
       "player": "Garrett Wilson",
       "pos": "WR",
       "team": "NYJ",
-      "line": 51.5,
-      "over": -113,
-      "under": -111,
+      "line": 52.5,
+      "over": -109,
+      "under": -115,
       "book": "DraftKings"
      },
      {
@@ -2683,7 +2683,7 @@
       "pos": "WR",
       "team": "MIN",
       "line": null,
-      "odds": 110,
+      "odds": 120,
       "book": "DraftKings"
      },
      {
@@ -2693,7 +2693,7 @@
       "pos": "RB",
       "team": "MIN",
       "line": null,
-      "odds": 175,
+      "odds": 165,
       "book": "DraftKings"
      },
      {
@@ -2703,7 +2703,7 @@
       "pos": "RB",
       "team": "NYJ",
       "line": null,
-      "odds": 190,
+      "odds": 215,
       "book": "DraftKings"
      },
      {
@@ -2713,7 +2713,7 @@
       "pos": "RB",
       "team": "NYJ",
       "line": null,
-      "odds": 200,
+      "odds": 220,
       "book": "DraftKings"
      }
     ]
@@ -2724,21 +2724,21 @@
      "spread": {
       "away": {
        "line": -4.5,
-       "odds": -111
+       "odds": -109
       },
       "home": {
        "line": 4.5,
-       "odds": -108
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": -206,
-      "home": 172
+      "away": -202,
+      "home": 169
      },
      "total": {
       "line": 37.5,
-      "over": -112,
-      "under": -107
+      "over": -109,
+      "under": -110
      }
     },
     {
@@ -2746,16 +2746,16 @@
      "spread": {
       "away": {
        "line": -4.5,
-       "odds": -110
+       "odds": -105
       },
       "home": {
        "line": 4.5,
-       "odds": -110
+       "odds": -115
       }
      },
      "moneyline": {
-      "away": -215,
-      "home": 180
+      "away": -200,
+      "home": 168
      },
      "total": {
       "line": 37.5,
@@ -2767,21 +2767,21 @@
      "book": "BetMGM",
      "spread": {
       "away": {
-       "line": -4.5,
-       "odds": -108
+       "line": -4.0,
+       "odds": -112
       },
       "home": {
-       "line": 4.5,
-       "odds": -110
+       "line": 4.0,
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": -220,
+      "away": -210,
       "home": 175
      },
      "total": {
       "line": 37.5,
-      "over": -108,
+      "over": -110,
       "under": -110
      }
     },
@@ -2812,21 +2812,21 @@
      "spread": {
       "away": {
        "line": -4.5,
-       "odds": -110
+       "odds": -108
       },
       "home": {
        "line": 4.5,
-       "odds": -110
+       "odds": -112
       }
      },
      "moneyline": {
-      "away": -230,
-      "home": 185
+      "away": -220,
+      "home": 180
      },
      "total": {
       "line": 37.5,
-      "over": -112,
-      "under": -108
+      "over": -110,
+      "under": -110
      }
     },
     {
@@ -2899,23 +2899,23 @@
    "public_betting": {
     "spread": {
      "away_tickets": 57,
-     "away_money": 73,
+     "away_money": 70,
      "home_tickets": 43,
-     "home_money": 27
+     "home_money": 30
     },
     "moneyline": {
-     "away_tickets": 90,
-     "away_money": 91,
-     "home_tickets": 10,
-     "home_money": 9
+     "away_tickets": 87,
+     "away_money": 90,
+     "home_tickets": 13,
+     "home_money": 10
     },
     "total": {
-     "over_tickets": 36,
-     "over_money": 58,
-     "under_tickets": 64,
-     "under_money": 42
+     "over_tickets": 39,
+     "over_money": 48,
+     "under_tickets": 61,
+     "under_money": 52
     },
-    "sample_bets": 3478,
+    "sample_bets": 4256,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -2970,8 +2970,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -157,
-     "home": 133,
+     "away": -161,
+     "home": 136,
      "book": "DraftKings"
     },
     "total": {
@@ -2983,31 +2983,31 @@
     "team_totals": {
      "away": {
       "line": 23.5,
-      "over": -125,
-      "under": -104
+      "over": -120,
+      "under": -110
      },
      "home": {
-      "line": 21.0,
-      "over": -108,
-      "under": -121
+      "line": 20.5,
+      "over": -120,
+      "under": -105
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
-       "line": -0.5,
-       "odds": -114
+       "line": -1.5,
+       "odds": -106
       },
       "home": {
-       "line": 0.5,
-       "odds": -106
+       "line": 1.5,
+       "odds": -114
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -136,
-      "home": 113,
+      "away": -145,
+      "home": 119,
       "book": "DraftKings"
      },
      "total": {
@@ -3024,10 +3024,10 @@
       "player": "Spencer Rattler",
       "pos": "QB",
       "team": "NO",
-      "line": 238.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 241.5,
+      "over": -111,
+      "under": -113,
+      "book": "DraftKings"
      },
      {
       "type": "pass_yds",
@@ -3035,10 +3035,10 @@
       "player": "Daniel Jones",
       "pos": "QB",
       "team": "ATL",
-      "line": 224.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 219.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -3047,9 +3047,9 @@
       "pos": "RB",
       "team": "NO",
       "line": 44.5,
-      "over": -115,
+      "over": -109,
       "under": -115,
-      "book": "Consensus"
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -3057,10 +3057,32 @@
       "player": "Bijan Robinson",
       "pos": "RB",
       "team": "ATL",
-      "line": 72.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 71.5,
+      "over": -111,
+      "under": -113,
+      "book": "DraftKings"
+     },
+     {
+      "type": "rec_yds",
+      "label": "Receiving yards",
+      "player": "Chris Olave",
+      "pos": "WR",
+      "team": "NO",
+      "line": 71.5,
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
+     },
+     {
+      "type": "rec_yds",
+      "label": "Receiving yards",
+      "player": "Drake London",
+      "pos": "WR",
+      "team": "ATL",
+      "line": 73.5,
+      "over": -112,
+      "under": -112,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -3069,7 +3091,7 @@
       "pos": "RB",
       "team": "NO",
       "line": null,
-      "odds": 110,
+      "odds": 120,
       "book": "DraftKings"
      },
      {
@@ -3079,7 +3101,27 @@
       "pos": "WR",
       "team": "NO",
       "line": null,
-      "odds": 120,
+      "odds": 135,
+      "book": "DraftKings"
+     },
+     {
+      "type": "anytime_td",
+      "label": "Anytime touchdown",
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "team": "ATL",
+      "line": null,
+      "odds": -160,
+      "book": "DraftKings"
+     },
+     {
+      "type": "anytime_td",
+      "label": "Anytime touchdown",
+      "player": "Drake London",
+      "pos": "WR",
+      "team": "ATL",
+      "line": null,
+      "odds": 125,
       "book": "DraftKings"
      }
     ]
@@ -3098,8 +3140,8 @@
       }
      },
      "moneyline": {
-      "away": -157,
-      "home": 133
+      "away": -161,
+      "home": 136
      },
      "total": {
       "line": 44.5,
@@ -3112,29 +3154,7 @@
      "spread": {
       "away": {
        "line": -3.0,
-       "odds": -106
-      },
-      "home": {
-       "line": 3.0,
-       "odds": -114
-      }
-     },
-     "moneyline": {
-      "away": -164,
-      "home": 138
-     },
-     "total": {
-      "line": 44.5,
-      "over": -115,
-      "under": -105
-     }
-    },
-    {
-     "book": "BetMGM",
-     "spread": {
-      "away": {
-       "line": -3.0,
-       "odds": -108
+       "odds": -110
       },
       "home": {
        "line": 3.0,
@@ -3142,13 +3162,35 @@
       }
      },
      "moneyline": {
+      "away": -168,
+      "home": 142
+     },
+     "total": {
+      "line": 44.5,
+      "over": -105,
+      "under": -115
+     }
+    },
+    {
+     "book": "BetMGM",
+     "spread": {
+      "away": {
+       "line": -3.0,
+       "odds": -110
+      },
+      "home": {
+       "line": 3.0,
+       "odds": -108
+      }
+     },
+     "moneyline": {
       "away": -165,
       "home": 138
      },
      "total": {
-      "line": 45.0,
-      "over": -108,
-      "under": -110
+      "line": 44.5,
+      "over": -110,
+      "under": -108
      }
     },
     {
@@ -3186,13 +3228,13 @@
       }
      },
      "moneyline": {
-      "away": -164,
-      "home": 139
+      "away": -166,
+      "home": 141
      },
      "total": {
       "line": 44.5,
-      "over": -114,
-      "under": -106
+      "over": -109,
+      "under": -111
      }
     },
     {
@@ -3204,7 +3246,7 @@
       },
       "home": {
        "line": 3.5,
-       "odds": -122
+       "odds": -125
       }
      },
      "moneyline": {
@@ -3213,8 +3255,8 @@
      },
      "total": {
       "line": 44.5,
-      "over": -110,
-      "under": -112
+      "over": -117,
+      "under": -106
      }
     },
     {
@@ -3264,24 +3306,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 65,
-     "away_money": 56,
-     "home_tickets": 35,
-     "home_money": 44
+     "away_tickets": 67,
+     "away_money": 62,
+     "home_tickets": 33,
+     "home_money": 38
     },
     "moneyline": {
-     "away_tickets": 77,
-     "away_money": 87,
-     "home_tickets": 23,
-     "home_money": 13
+     "away_tickets": 79,
+     "away_money": 85,
+     "home_tickets": 21,
+     "home_money": 15
     },
     "total": {
-     "over_tickets": 27,
-     "over_money": 45,
-     "under_tickets": 73,
-     "under_money": 55
+     "over_tickets": 30,
+     "over_money": 46,
+     "under_tickets": 70,
+     "under_money": 54
     },
-    "sample_bets": 1514,
+    "sample_bets": 1968,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -3336,50 +3378,50 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 155,
-     "home": -183,
+     "away": 151,
+     "home": -179,
      "book": "DraftKings"
     },
     "total": {
      "line": 53.5,
-     "over": -112,
-     "under": -107,
+     "over": -109,
+     "under": -110,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
       "line": 24.5,
-      "over": -111,
-      "under": -117
-     },
-     "home": {
-      "line": 29.0,
-      "over": -114,
+      "over": -110,
       "under": -115
      },
-     "book": "Consensus"
+     "home": {
+      "line": 28.5,
+      "over": -115,
+      "under": -110
+     },
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": 2.5,
-       "odds": -104
+       "odds": -103
       },
       "home": {
        "line": -2.5,
-       "odds": -116
+       "odds": -117
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 134,
-      "home": -163,
+      "away": 136,
+      "home": -165,
       "book": "DraftKings"
      },
      "total": {
       "line": 26.5,
-      "over": -121,
-      "under": 101,
+      "over": -127,
+      "under": 106,
       "book": "DraftKings"
      }
     },
@@ -3390,9 +3432,9 @@
       "player": "Jameis Winston",
       "pos": "QB",
       "team": "NYG",
-      "line": 219.5,
-      "over": -111,
-      "under": -113,
+      "line": 222.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -3401,9 +3443,9 @@
       "player": "Dak Prescott",
       "pos": "QB",
       "team": "DAL",
-      "line": 255.5,
-      "over": -112,
-      "under": -112,
+      "line": 253.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -3412,9 +3454,9 @@
       "player": "Cam Skattebo",
       "pos": "RB",
       "team": "NYG",
-      "line": 51.5,
-      "over": -109,
-      "under": -115,
+      "line": 52.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -3423,9 +3465,9 @@
       "player": "Javonte Williams",
       "pos": "RB",
       "team": "DAL",
-      "line": 59.5,
-      "over": -109,
-      "under": -115,
+      "line": 57.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -3434,9 +3476,9 @@
       "player": "Malik Nabers",
       "pos": "WR",
       "team": "NYG",
-      "line": 74.5,
-      "over": -111,
-      "under": -113,
+      "line": 75.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -3446,8 +3488,8 @@
       "pos": "RB",
       "team": "DAL",
       "line": 9.5,
-      "over": -109,
-      "under": -116,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -3477,7 +3519,7 @@
       "pos": "RB",
       "team": "DAL",
       "line": null,
-      "odds": -190,
+      "odds": -215,
       "book": "DraftKings"
      },
      {
@@ -3487,7 +3529,7 @@
       "pos": "WR",
       "team": "DAL",
       "line": null,
-      "odds": -140,
+      "odds": -155,
       "book": "DraftKings"
      }
     ]
@@ -3506,13 +3548,13 @@
       }
      },
      "moneyline": {
-      "away": 155,
-      "home": -183
+      "away": 151,
+      "home": -179
      },
      "total": {
       "line": 53.5,
-      "over": -112,
-      "under": -107
+      "over": -109,
+      "under": -110
      }
     },
     {
@@ -3528,8 +3570,8 @@
       }
      },
      "moneyline": {
-      "away": 148,
-      "home": -176
+      "away": 144,
+      "home": -172
      },
      "total": {
       "line": 53.5,
@@ -3542,21 +3584,21 @@
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -110
+       "odds": -112
       },
       "home": {
        "line": -3.5,
-       "odds": -108
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": 155,
-      "home": -190
+      "away": 150,
+      "home": -185
      },
      "total": {
       "line": 53.5,
-      "over": -110,
-      "under": -108
+      "over": -108,
+      "under": -110
      }
     },
     {
@@ -3594,8 +3636,8 @@
       }
      },
      "moneyline": {
-      "away": 153,
-      "home": -183
+      "away": 150,
+      "home": -180
      },
      "total": {
       "line": 53.5,
@@ -3608,21 +3650,21 @@
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -112
+       "odds": -118
       },
       "home": {
        "line": -3.5,
-       "odds": -110
+       "odds": -105
       }
      },
      "moneyline": {
-      "away": 160,
-      "home": -200
+      "away": 150,
+      "home": -186
      },
      "total": {
       "line": 53.5,
-      "over": -107,
-      "under": -115
+      "over": -112,
+      "under": -109
      }
     },
     {
@@ -3678,23 +3720,23 @@
      "home_money": 38
     },
     "moneyline": {
-     "away_tickets": 31,
-     "away_money": 38,
-     "home_tickets": 69,
-     "home_money": 62
+     "away_tickets": 34,
+     "away_money": 37,
+     "home_tickets": 66,
+     "home_money": 63
     },
     "total": {
-     "over_tickets": 20,
-     "over_money": 37,
-     "under_tickets": 80,
-     "under_money": 63
+     "over_tickets": 23,
+     "over_money": 33,
+     "under_tickets": 77,
+     "under_money": 67
     },
-    "sample_bets": 3322,
+    "sample_bets": 4316,
     "source": "Action Network tracked bets"
    },
    "predictor": {
-    "away_pct": 31.2,
-    "home_pct": 68.6,
+    "away_pct": 30.9,
+    "home_pct": 68.9,
     "source": "ESPN Matchup Predictor"
    }
   },
@@ -3728,28 +3770,28 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873166",
    "weather": {
-    "summary": "Outdoors. About 56\u00b0F, wind up to 6 mph (gusts 20), 7% chance of rain or snow.",
-    "temp_f": 56,
-    "wind_mph": 6,
-    "gust_mph": 20,
-    "precip_pct": 7,
+    "summary": "Outdoors. About 60\u00b0F, wind up to 4 mph (gusts 8), 5% chance of rain or snow.",
+    "temp_f": 60,
+    "wind_mph": 4,
+    "gust_mph": 8,
+    "precip_pct": 5,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
-      "line": -1.5,
-      "odds": -111
+      "line": -2.5,
+      "odds": -110
      },
      "home": {
-      "line": 1.5,
-      "odds": -108
+      "line": 2.5,
+      "odds": -109
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -129,
-     "home": 110,
+     "away": -136,
+     "home": 115,
      "book": "DraftKings"
     },
     "total": {
@@ -3761,15 +3803,15 @@
     "team_totals": {
      "away": {
       "line": 19.5,
-      "over": -121,
-      "under": -107
+      "over": -120,
+      "under": -105
      },
      "home": {
-      "line": 18.5,
-      "over": -117,
-      "under": -112
+      "line": 17.5,
+      "over": -115,
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
@@ -3785,13 +3827,13 @@
      },
      "moneyline": {
       "away": -123,
-      "home": 101,
+      "home": 102,
       "book": "DraftKings"
      },
      "total": {
       "line": 19.5,
-      "over": -113,
-      "under": -106,
+      "over": -108,
+      "under": -111,
       "book": "DraftKings"
      }
     },
@@ -3802,10 +3844,10 @@
       "player": "Drew Allar",
       "pos": "QB",
       "team": "PIT",
-      "line": 199.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 193.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "pass_yds",
@@ -3813,10 +3855,10 @@
       "player": "Cam Ward",
       "pos": "QB",
       "team": "TEN",
-      "line": 205.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 208.5,
+      "over": -112,
+      "under": -112,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -3824,10 +3866,10 @@
       "player": "Jaylen Warren",
       "pos": "RB",
       "team": "PIT",
-      "line": 51.5,
+      "line": 56.5,
       "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "under": -109,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -3836,9 +3878,9 @@
       "pos": "RB",
       "team": "TEN",
       "line": 70.5,
-      "over": -115,
+      "over": -109,
       "under": -115,
-      "book": "Consensus"
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -3846,10 +3888,10 @@
       "player": "DK Metcalf",
       "pos": "WR",
       "team": "PIT",
-      "line": 46.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 48.5,
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -3857,10 +3899,10 @@
       "player": "Carnell Tate",
       "pos": "WR",
       "team": "TEN",
-      "line": 60.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 61.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -3869,8 +3911,8 @@
       "pos": "RB",
       "team": "PIT",
       "line": null,
-      "odds": 105,
-      "book": "Consensus"
+      "odds": 120,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -3879,8 +3921,8 @@
       "pos": "RB",
       "team": "PIT",
       "line": null,
-      "odds": 175,
-      "book": "Consensus"
+      "odds": 240,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -3890,7 +3932,7 @@
       "team": "TEN",
       "line": null,
       "odds": -125,
-      "book": "Consensus"
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -3899,8 +3941,8 @@
       "pos": "WR",
       "team": "TEN",
       "line": null,
-      "odds": 180,
-      "book": "Consensus"
+      "odds": 185,
+      "book": "DraftKings"
      }
     ]
    },
@@ -3909,17 +3951,17 @@
      "book": "DraftKings",
      "spread": {
       "away": {
-       "line": -1.5,
-       "odds": -111
+       "line": -2.5,
+       "odds": -110
       },
       "home": {
-       "line": 1.5,
-       "odds": -108
+       "line": 2.5,
+       "odds": -109
       }
      },
      "moneyline": {
-      "away": -129,
-      "home": 110
+      "away": -136,
+      "home": 115
      },
      "total": {
       "line": 37.5,
@@ -3932,16 +3974,16 @@
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -108
+       "odds": -104
       },
       "home": {
        "line": 2.5,
-       "odds": -112
+       "odds": -116
       }
      },
      "moneyline": {
-      "away": -132,
-      "home": 112
+      "away": -124,
+      "home": 106
      },
      "total": {
       "line": 38.5,
@@ -3953,12 +3995,12 @@
      "book": "BetMGM",
      "spread": {
       "away": {
-       "line": -2.0,
-       "odds": -110
+       "line": -2.5,
+       "odds": -108
       },
       "home": {
-       "line": 2.0,
-       "odds": -108
+       "line": 2.5,
+       "odds": -110
       }
      },
      "moneyline": {
@@ -3966,9 +4008,9 @@
       "home": 110
      },
      "total": {
-      "line": 37.5,
-      "over": -110,
-      "under": -108
+      "line": 38.0,
+      "over": -108,
+      "under": -110
      }
     },
     {
@@ -3984,11 +4026,11 @@
       }
      },
      "moneyline": {
-      "away": -129,
-      "home": 109
+      "away": -132,
+      "home": 113
      },
      "total": {
-      "line": 37.5,
+      "line": 38.0,
       "over": -110,
       "under": -110
      }
@@ -3997,12 +4039,12 @@
      "book": "bet365",
      "spread": {
       "away": {
-       "line": -1.5,
-       "odds": -115
+       "line": -2.5,
+       "odds": -108
       },
       "home": {
-       "line": 1.5,
-       "odds": -105
+       "line": 2.5,
+       "odds": -112
       }
      },
      "moneyline": {
@@ -4028,13 +4070,13 @@
       }
      },
      "moneyline": {
-      "away": -129,
+      "away": -127,
       "home": 104
      },
      "total": {
-      "line": 38.5,
-      "over": -106,
-      "under": -117
+      "line": 37.5,
+      "over": -117,
+      "under": -106
      }
     },
     {
@@ -4084,24 +4126,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 59,
-     "away_money": 68,
-     "home_tickets": 41,
-     "home_money": 32
+     "away_tickets": 56,
+     "away_money": 65,
+     "home_tickets": 44,
+     "home_money": 35
     },
     "moneyline": {
-     "away_tickets": 80,
+     "away_tickets": 77,
      "away_money": 89,
-     "home_tickets": 20,
+     "home_tickets": 23,
      "home_money": 11
     },
     "total": {
      "over_tickets": 62,
-     "over_money": 48,
+     "over_money": 49,
      "under_tickets": 38,
-     "under_money": 52
+     "under_money": 51
     },
-    "sample_bets": 2519,
+    "sample_bets": 3382,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -4140,10 +4182,10 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873167",
    "weather": {
-    "summary": "Outdoors. About 50\u00b0F, wind up to 4 mph (gusts 4), 0% chance of rain or snow.",
+    "summary": "Outdoors. About 50\u00b0F, wind up to 5 mph (gusts 5), 0% chance of rain or snow.",
     "temp_f": 50,
-    "wind_mph": 4,
-    "gust_mph": 4,
+    "wind_mph": 5,
+    "gust_mph": 5,
     "precip_pct": 0,
     "source": "Open-Meteo forecast"
    },
@@ -4160,8 +4202,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -181,
-     "home": 152,
+     "away": -184,
+     "home": 154,
      "book": "DraftKings"
     },
     "total": {
@@ -4173,37 +4215,37 @@
     "team_totals": {
      "away": {
       "line": 24.5,
-      "over": -108,
-      "under": -121
+      "over": -105,
+      "under": -120
      },
      "home": {
       "line": 20.5,
-      "over": -116,
-      "under": -112
+      "over": -110,
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -118
+       "odds": -115
       },
       "home": {
        "line": 2.5,
-       "odds": -101
+       "odds": -104
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -176,
-      "home": 144,
+      "away": -166,
+      "home": 136,
       "book": "DraftKings"
      },
      "total": {
       "line": 23.5,
-      "over": 101,
-      "under": -121,
+      "over": -101,
+      "under": -119,
       "book": "DraftKings"
      }
     },
@@ -4214,9 +4256,9 @@
       "player": "Sam Darnold",
       "pos": "QB",
       "team": "SEA",
-      "line": 220.5,
-      "over": -111,
-      "under": -113,
+      "line": 219.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -4225,9 +4267,9 @@
       "player": "Bryce Young",
       "pos": "QB",
       "team": "CAR",
-      "line": 240.5,
-      "over": -111,
-      "under": -113,
+      "line": 236.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -4236,9 +4278,9 @@
       "player": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
-      "line": 67.5,
-      "over": -114,
-      "under": -110,
+      "line": 68.5,
+      "over": -109,
+      "under": -115,
       "book": "DraftKings"
      },
      {
@@ -4247,9 +4289,9 @@
       "player": "Chuba Hubbard",
       "pos": "RB",
       "team": "CAR",
-      "line": 73.5,
-      "over": -113,
-      "under": -111,
+      "line": 72.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -4258,9 +4300,9 @@
       "player": "Jaxon Smith-Njigba",
       "pos": "WR",
       "team": "SEA",
-      "line": 111.5,
-      "over": -111,
-      "under": -113,
+      "line": 109.5,
+      "over": -114,
+      "under": -110,
       "book": "DraftKings"
      },
      {
@@ -4269,9 +4311,9 @@
       "player": "Tetairoa McMillan",
       "pos": "WR",
       "team": "CAR",
-      "line": 70.5,
-      "over": -110,
-      "under": -115,
+      "line": 69.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -4291,7 +4333,7 @@
       "pos": "RB",
       "team": "SEA",
       "line": null,
-      "odds": -125,
+      "odds": -120,
       "book": "DraftKings"
      },
      {
@@ -4301,7 +4343,7 @@
       "pos": "RB",
       "team": "CAR",
       "line": null,
-      "odds": -165,
+      "odds": -150,
       "book": "DraftKings"
      },
      {
@@ -4311,7 +4353,7 @@
       "pos": "WR",
       "team": "CAR",
       "line": null,
-      "odds": 150,
+      "odds": 155,
       "book": "DraftKings"
      }
     ]
@@ -4330,8 +4372,8 @@
       }
      },
      "moneyline": {
-      "away": -181,
-      "home": 152
+      "away": -184,
+      "home": 154
      },
      "total": {
       "line": 45.5,
@@ -4352,13 +4394,13 @@
       }
      },
      "moneyline": {
-      "away": -186,
-      "home": 156
+      "away": -188,
+      "home": 158
      },
      "total": {
       "line": 45.5,
-      "over": -104,
-      "under": -116
+      "over": -108,
+      "under": -112
      }
     },
     {
@@ -4366,21 +4408,21 @@
      "spread": {
       "away": {
        "line": -3.5,
-       "odds": -102
+       "odds": -108
       },
       "home": {
        "line": 3.5,
-       "odds": -115
+       "odds": -110
       }
      },
      "moneyline": {
       "away": -190,
-      "home": 155
+      "home": 160
      },
      "total": {
-      "line": 45.0,
-      "over": -110,
-      "under": -108
+      "line": 45.5,
+      "over": -108,
+      "under": -110
      }
     },
     {
@@ -4388,11 +4430,11 @@
      "spread": {
       "away": {
        "line": -3.5,
-       "odds": -103
+       "odds": -106
       },
       "home": {
        "line": 3.5,
-       "odds": -118
+       "odds": -113
       }
      },
      "moneyline": {
@@ -4440,7 +4482,7 @@
       }
      },
      "moneyline": {
-      "away": -186,
+      "away": -182,
       "home": 148
      },
      "total": {
@@ -4454,11 +4496,11 @@
      "spread": {
       "away": {
        "line": -3.5,
-       "odds": -105
+       "odds": -110
       },
       "home": {
        "line": 3.5,
-       "odds": -115
+       "odds": -110
       }
      },
      "moneyline": {
@@ -4496,24 +4538,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 51,
-     "away_money": 61,
-     "home_tickets": 49,
-     "home_money": 39
+     "away_tickets": 50,
+     "away_money": 59,
+     "home_tickets": 50,
+     "home_money": 41
     },
     "moneyline": {
-     "away_tickets": 86,
+     "away_tickets": 85,
      "away_money": 89,
-     "home_tickets": 14,
+     "home_tickets": 15,
      "home_money": 11
     },
     "total": {
-     "over_tickets": 60,
-     "over_money": 46,
-     "under_tickets": 40,
-     "under_money": 54
+     "over_tickets": 61,
+     "over_money": 50,
+     "under_tickets": 39,
+     "under_money": 50
     },
-    "sample_bets": 3226,
+    "sample_bets": 4367,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -4558,18 +4600,18 @@
    "markets": {
     "spread": {
      "away": {
-      "line": -5.5,
-      "odds": -112
+      "line": -6.0,
+      "odds": -106
      },
      "home": {
-      "line": 5.5,
-      "odds": -107
+      "line": 6.0,
+      "odds": -113
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -282,
-     "home": 231,
+     "away": -267,
+     "home": 219,
      "book": "DraftKings"
     },
     "total": {
@@ -4581,37 +4623,37 @@
     "team_totals": {
      "away": {
       "line": 26.5,
-      "over": -119,
-      "under": -110
+      "over": -115,
+      "under": -115
      },
      "home": {
-      "line": 19.5,
-      "over": -131,
-      "under": -100
+      "line": 20.5,
+      "over": 100,
+      "under": -125
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": -3.5,
-       "odds": -110
+       "odds": -109
       },
       "home": {
        "line": 3.5,
-       "odds": -109
+       "odds": -110
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -227,
-      "home": 184,
+      "away": -219,
+      "home": 177,
       "book": "DraftKings"
      },
      "total": {
       "line": 23.5,
-      "over": 100,
-      "under": -120,
+      "over": -114,
+      "under": -105,
       "book": "DraftKings"
      }
     },
@@ -4622,10 +4664,10 @@
       "player": "Fernando Mendoza",
       "pos": "QB",
       "team": "LV",
-      "line": 234.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 238.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "pass_yds",
@@ -4633,10 +4675,10 @@
       "player": "Carson Beck",
       "pos": "QB",
       "team": "ARI",
-      "line": 201.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 207.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -4645,9 +4687,9 @@
       "pos": "RB",
       "team": "ARI",
       "line": 57.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "over": -110,
+      "under": -114,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -4655,10 +4697,10 @@
       "player": "Brock Bowers",
       "pos": "TE",
       "team": "LV",
-      "line": 72.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 87.5,
+      "over": -110,
+      "under": -114,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -4666,10 +4708,10 @@
       "player": "Trey McBride",
       "pos": "TE",
       "team": "ARI",
-      "line": 62.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 59.5,
+      "over": -112,
+      "under": -112,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -4678,8 +4720,8 @@
       "pos": "RB",
       "team": "LV",
       "line": null,
-      "odds": -170,
-      "book": "Consensus"
+      "odds": -205,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -4689,17 +4731,7 @@
       "team": "LV",
       "line": null,
       "odds": -115,
-      "book": "Consensus"
-     },
-     {
-      "type": "anytime_td",
-      "label": "Anytime touchdown",
-      "player": "Trey McBride",
-      "pos": "TE",
-      "team": "ARI",
-      "line": null,
-      "odds": 140,
-      "book": "Consensus"
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -4708,8 +4740,18 @@
       "pos": "RB",
       "team": "ARI",
       "line": null,
-      "odds": 155,
-      "book": "Consensus"
+      "odds": 145,
+      "book": "DraftKings"
+     },
+     {
+      "type": "anytime_td",
+      "label": "Anytime touchdown",
+      "player": "Trey McBride",
+      "pos": "TE",
+      "team": "ARI",
+      "line": null,
+      "odds": 150,
+      "book": "DraftKings"
      }
     ]
    },
@@ -4718,17 +4760,17 @@
      "book": "DraftKings",
      "spread": {
       "away": {
-       "line": -5.5,
-       "odds": -112
+       "line": -6.0,
+       "odds": -106
       },
       "home": {
-       "line": 5.5,
-       "odds": -107
+       "line": 6.0,
+       "odds": -113
       }
      },
      "moneyline": {
-      "away": -282,
-      "home": 231
+      "away": -267,
+      "home": 219
      },
      "total": {
       "line": 46.5,
@@ -4741,21 +4783,21 @@
      "spread": {
       "away": {
        "line": -5.5,
-       "odds": -120
+       "odds": -112
       },
       "home": {
        "line": 5.5,
-       "odds": -100
+       "odds": -108
       }
      },
      "moneyline": {
-      "away": -310,
-      "home": 250
+      "away": -275,
+      "home": 225
      },
      "total": {
       "line": 46.5,
-      "over": -108,
-      "under": -112
+      "over": -112,
+      "under": -108
      }
     },
     {
@@ -4772,7 +4814,7 @@
      },
      "moneyline": {
       "away": -275,
-      "home": 230
+      "home": 225
      },
      "total": {
       "line": 46.5,
@@ -4785,11 +4827,11 @@
      "spread": {
       "away": {
        "line": -5.5,
-       "odds": -114
+       "odds": -113
       },
       "home": {
        "line": 5.5,
-       "odds": -106
+       "odds": -107
       }
      },
      "moneyline": {
@@ -4807,16 +4849,16 @@
      "spread": {
       "away": {
        "line": -5.5,
-       "odds": -116
+       "odds": -114
       },
       "home": {
        "line": 5.5,
-       "odds": -104
+       "odds": -106
       }
      },
      "moneyline": {
-      "away": -290,
-      "home": 235
+      "away": -275,
+      "home": 225
      },
      "total": {
       "line": 46.5,
@@ -4828,22 +4870,22 @@
      "book": "BetRivers",
      "spread": {
       "away": {
-       "line": -6.5,
-       "odds": -104
+       "line": -5.5,
+       "odds": -118
       },
       "home": {
-       "line": 6.5,
-       "odds": -118
+       "line": 5.5,
+       "odds": -105
       }
      },
      "moneyline": {
       "away": -265,
-      "home": 205
+      "home": 210
      },
      "total": {
       "line": 46.5,
       "over": -108,
-      "under": -114
+      "under": -113
      }
     },
     {
@@ -4893,24 +4935,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 74,
-     "away_money": 79,
-     "home_tickets": 26,
-     "home_money": 21
+     "away_tickets": 77,
+     "away_money": 82,
+     "home_tickets": 23,
+     "home_money": 18
     },
     "moneyline": {
      "away_tickets": 94,
-     "away_money": 95,
+     "away_money": 96,
      "home_tickets": 6,
-     "home_money": 5
+     "home_money": 4
     },
     "total": {
-     "over_tickets": 21,
-     "over_money": 26,
-     "under_tickets": 79,
-     "under_money": 74
+     "over_tickets": 22,
+     "over_money": 29,
+     "under_tickets": 78,
+     "under_money": 71
     },
-    "sample_bets": 1802,
+    "sample_bets": 2458,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -4949,70 +4991,70 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873169",
    "weather": {
-    "summary": "Outdoors. About 43\u00b0F, wind up to 13 mph (gusts 32), 9% chance of rain or snow.",
-    "temp_f": 43,
-    "wind_mph": 13,
-    "gust_mph": 32,
-    "precip_pct": 9,
+    "summary": "Outdoors. About 42\u00b0F, wind up to 14 mph (gusts 34), 7% chance of rain or snow.",
+    "temp_f": 42,
+    "wind_mph": 14,
+    "gust_mph": 34,
+    "precip_pct": 7,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
       "line": 5.5,
-      "odds": -113
+      "odds": -109
      },
      "home": {
       "line": -5.5,
-      "odds": -107
+      "odds": -110
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 187,
-     "home": -225,
+     "away": 190,
+     "home": -229,
      "book": "DraftKings"
     },
     "total": {
      "line": 49.5,
-     "over": -112,
-     "under": -107,
+     "over": -110,
+     "under": -109,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
       "line": 21.5,
-      "over": -116,
-      "under": -111
+      "over": -115,
+      "under": -110
      },
      "home": {
       "line": 27.5,
-      "over": -112,
-      "under": -116
+      "over": -110,
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -117
+       "odds": -121
       },
       "home": {
        "line": -3.5,
-       "odds": -103
+       "odds": 101
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 153,
-      "home": -187,
+      "away": 154,
+      "home": -189,
       "book": "DraftKings"
      },
      "total": {
       "line": 24.5,
-      "over": 100,
-      "under": -120,
+      "over": -107,
+      "under": -112,
       "book": "DraftKings"
      }
     },
@@ -5023,9 +5065,9 @@
       "player": "Jared Goff",
       "pos": "QB",
       "team": "DET",
-      "line": 254.5,
-      "over": -113,
-      "under": -111,
+      "line": 251.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -5034,7 +5076,7 @@
       "player": "Caleb Williams",
       "pos": "QB",
       "team": "CHI",
-      "line": 246.5,
+      "line": 245.5,
       "over": -112,
       "under": -112,
       "book": "DraftKings"
@@ -5045,9 +5087,9 @@
       "player": "Jahmyr Gibbs",
       "pos": "RB",
       "team": "DET",
-      "line": 91.5,
-      "over": -114,
-      "under": -110,
+      "line": 92.5,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -5067,9 +5109,9 @@
       "player": "Amon-Ra St. Brown",
       "pos": "WR",
       "team": "DET",
-      "line": 75.5,
-      "over": -110,
-      "under": -114,
+      "line": 77.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -5090,7 +5132,7 @@
       "pos": "RB",
       "team": "DET",
       "line": null,
-      "odds": -195,
+      "odds": -185,
       "book": "DraftKings"
      },
      {
@@ -5100,7 +5142,7 @@
       "pos": "WR",
       "team": "DET",
       "line": null,
-      "odds": 110,
+      "odds": 115,
       "book": "DraftKings"
      },
      {
@@ -5110,7 +5152,7 @@
       "pos": "RB",
       "team": "CHI",
       "line": null,
-      "odds": -180,
+      "odds": -175,
       "book": "DraftKings"
      },
      {
@@ -5120,7 +5162,7 @@
       "pos": "WR",
       "team": "CHI",
       "line": null,
-      "odds": 130,
+      "odds": 135,
       "book": "DraftKings"
      }
     ]
@@ -5131,21 +5173,21 @@
      "spread": {
       "away": {
        "line": 5.5,
-       "odds": -113
+       "odds": -109
       },
       "home": {
        "line": -5.5,
-       "odds": -107
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 187,
-      "home": -225
+      "away": 190,
+      "home": -229
      },
      "total": {
       "line": 49.5,
-      "over": -112,
-      "under": -107
+      "over": -110,
+      "under": -109
      }
     },
     {
@@ -5175,11 +5217,11 @@
      "spread": {
       "away": {
        "line": 5.5,
-       "odds": -110
+       "odds": -108
       },
       "home": {
        "line": -5.5,
-       "odds": -108
+       "odds": -110
       }
      },
      "moneyline": {
@@ -5219,16 +5261,16 @@
      "spread": {
       "away": {
        "line": 5.5,
-       "odds": -111
+       "odds": -110
       },
       "home": {
        "line": -5.5,
-       "odds": -109
+       "odds": -110
       }
      },
      "moneyline": {
-      "away": 185,
-      "home": -230
+      "away": 190,
+      "home": -235
      },
      "total": {
       "line": 49.5,
@@ -5240,16 +5282,16 @@
      "book": "BetRivers",
      "spread": {
       "away": {
-       "line": 4.5,
-       "odds": -108
+       "line": 5.5,
+       "odds": -117
       },
       "home": {
-       "line": -4.5,
-       "odds": -114
+       "line": -5.5,
+       "odds": -107
       }
      },
      "moneyline": {
-      "away": 190,
+      "away": 195,
       "home": -245
      },
      "total": {
@@ -5271,8 +5313,8 @@
       }
      },
      "moneyline": {
-      "away": 190,
-      "home": -235
+      "away": 200,
+      "home": -245
      },
      "total": {
       "line": 49.5,
@@ -5305,24 +5347,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 77,
-     "away_money": 80,
-     "home_tickets": 23,
-     "home_money": 20
+     "away_tickets": 80,
+     "away_money": 82,
+     "home_tickets": 20,
+     "home_money": 18
     },
     "moneyline": {
-     "away_tickets": 20,
-     "away_money": 29,
-     "home_tickets": 80,
-     "home_money": 71
+     "away_tickets": 23,
+     "away_money": 52,
+     "home_tickets": 77,
+     "home_money": 48
     },
     "total": {
-     "over_tickets": 45,
-     "over_money": 32,
-     "under_tickets": 55,
-     "under_money": 68
+     "over_tickets": 50,
+     "over_money": 42,
+     "under_tickets": 50,
+     "under_money": 58
     },
-    "sample_bets": 3539,
+    "sample_bets": 4917,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -5361,11 +5403,11 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873170",
    "weather": {
-    "summary": "Outdoors. About 49\u00b0F, wind up to 13 mph (gusts 33), 91% chance of rain or snow.",
-    "temp_f": 49,
-    "wind_mph": 13,
-    "gust_mph": 33,
-    "precip_pct": 91,
+    "summary": "Outdoors. About 52\u00b0F, wind up to 10 mph (gusts 17), 92% chance of rain or snow.",
+    "temp_f": 52,
+    "wind_mph": 10,
+    "gust_mph": 17,
+    "precip_pct": 92,
     "source": "Open-Meteo forecast"
    },
    "markets": {
@@ -5381,50 +5423,50 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 930,
-     "home": -1680,
+     "away": 920,
+     "home": -1620,
      "book": "DraftKings"
     },
     "total": {
      "line": 40.5,
-     "over": -115,
-     "under": -105,
+     "over": -110,
+     "under": -109,
      "book": "DraftKings"
     },
     "team_totals": {
      "away": {
       "line": 11.5,
-      "over": -111,
-      "under": -117
+      "over": -115,
+      "under": -115
      },
      "home": {
-      "line": 28.0,
-      "over": -115,
-      "under": -114
+      "line": 28.5,
+      "over": -110,
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": 9.5,
-       "odds": -101
+       "odds": 105
       },
       "home": {
        "line": -9.5,
-       "odds": -119
+       "odds": -126
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 544,
-      "home": -820,
+      "away": 598,
+      "home": -930,
       "book": "DraftKings"
      },
      "total": {
-      "line": 23.5,
-      "over": -104,
-      "under": -115,
+      "line": 20.5,
+      "over": -114,
+      "under": -106,
       "book": "DraftKings"
      }
     },
@@ -5432,13 +5474,24 @@
      {
       "type": "pass_yds",
       "label": "Passing yards",
+      "player": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "line": 152.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
+     },
+     {
+      "type": "pass_yds",
+      "label": "Passing yards",
       "player": "Brock Purdy",
       "pos": "QB",
       "team": "SF",
-      "line": 255.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 241.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rush_yds",
@@ -5446,10 +5499,10 @@
       "player": "Christian McCaffrey",
       "pos": "RB",
       "team": "SF",
-      "line": 66.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "line": 65.5,
+      "over": -113,
+      "under": -111,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -5458,9 +5511,9 @@
       "pos": "WR",
       "team": "PHI",
       "line": 49.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "rec_yds",
@@ -5469,9 +5522,9 @@
       "pos": "TE",
       "team": "SF",
       "line": 54.5,
-      "over": -115,
-      "under": -115,
-      "book": "Consensus"
+      "over": -114,
+      "under": -110,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -5480,8 +5533,8 @@
       "pos": "RB",
       "team": "PHI",
       "line": null,
-      "odds": 200,
-      "book": "Consensus"
+      "odds": 255,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -5490,8 +5543,8 @@
       "pos": "WR",
       "team": "PHI",
       "line": null,
-      "odds": 250,
-      "book": "Consensus"
+      "odds": 270,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
@@ -5500,18 +5553,18 @@
       "pos": "RB",
       "team": "SF",
       "line": null,
-      "odds": -245,
-      "book": "Consensus"
+      "odds": -285,
+      "book": "DraftKings"
      },
      {
       "type": "anytime_td",
       "label": "Anytime touchdown",
-      "player": "George Kittle",
-      "pos": "TE",
+      "player": "Mike Evans",
+      "pos": "WR",
       "team": "SF",
       "line": null,
       "odds": 120,
-      "book": "Consensus"
+      "book": "DraftKings"
      }
     ]
    },
@@ -5529,13 +5582,13 @@
       }
      },
      "moneyline": {
-      "away": 930,
-      "home": -1680
+      "away": 920,
+      "home": -1620
      },
      "total": {
       "line": 40.5,
-      "over": -115,
-      "under": -105
+      "over": -110,
+      "under": -109
      }
     },
     {
@@ -5551,8 +5604,8 @@
       }
      },
      "moneyline": {
-      "away": 1040,
-      "home": -2000
+      "away": 1100,
+      "home": -2200
      },
      "total": {
       "line": 40.5,
@@ -5565,21 +5618,21 @@
      "spread": {
       "away": {
        "line": 17.0,
-       "odds": -112
+       "odds": -110
       },
       "home": {
        "line": -17.0,
-       "odds": -105
+       "odds": -108
       }
      },
      "moneyline": {
-      "away": 1050,
+      "away": 1100,
       "home": -1600
      },
      "total": {
       "line": 40.5,
       "over": -110,
-      "under": -108
+      "under": -110
      }
     },
     {
@@ -5587,11 +5640,11 @@
      "spread": {
       "away": {
        "line": 17.0,
-       "odds": -107
+       "odds": -113
       },
       "home": {
        "line": -17.0,
-       "odds": -112
+       "odds": -107
       }
      },
      "moneyline": {
@@ -5622,8 +5675,8 @@
      },
      "total": {
       "line": 40.5,
-      "over": -112,
-      "under": -108
+      "over": -110,
+      "under": -110
      }
     },
     {
@@ -5631,21 +5684,21 @@
      "spread": {
       "away": {
        "line": 16.5,
-       "odds": -110
+       "odds": -108
       },
       "home": {
        "line": -16.5,
-       "odds": -112
+       "odds": -113
       }
      },
      "moneyline": {
-      "away": 700,
+      "away": 650,
       "home": -1250
      },
      "total": {
       "line": 40.5,
       "over": -103,
-      "under": -121
+      "under": -122
      }
     },
     {
@@ -5695,24 +5748,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 36,
+     "away_tickets": 34,
      "away_money": 43,
-     "home_tickets": 64,
+     "home_tickets": 66,
      "home_money": 57
     },
     "moneyline": {
      "away_tickets": 2,
-     "away_money": 21,
+     "away_money": 18,
      "home_tickets": 98,
-     "home_money": 79
+     "home_money": 82
     },
     "total": {
-     "over_tickets": 36,
-     "over_money": 34,
-     "under_tickets": 64,
-     "under_money": 66
+     "over_tickets": 42,
+     "over_money": 38,
+     "under_tickets": 58,
+     "under_money": 62
     },
-    "sample_bets": 2226,
+    "sample_bets": 2938,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -5751,28 +5804,28 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873157",
    "weather": {
-    "summary": "Outdoors. About 29\u00b0F, wind up to 11 mph (gusts 32), 5% chance of rain or snow.",
-    "temp_f": 29,
-    "wind_mph": 11,
-    "gust_mph": 32,
-    "precip_pct": 5,
+    "summary": "Outdoors. About 26\u00b0F, wind up to 9 mph (gusts 27), 1% chance of rain or snow.",
+    "temp_f": 26,
+    "wind_mph": 9,
+    "gust_mph": 27,
+    "precip_pct": 1,
     "source": "Open-Meteo forecast"
    },
    "markets": {
     "spread": {
      "away": {
-      "line": -3.0,
-      "odds": -103
+      "line": -2.5,
+      "odds": -115
      },
      "home": {
-      "line": 3.0,
-      "odds": -117
+      "line": 2.5,
+      "odds": -104
      },
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": -146,
-     "home": 124,
+     "away": -144,
+     "home": 121,
      "book": "DraftKings"
     },
     "total": {
@@ -5784,37 +5837,37 @@
     "team_totals": {
      "away": {
       "line": 20.5,
-      "over": -112,
-      "under": -115
+      "over": 100,
+      "under": -130
      },
      "home": {
       "line": 17.5,
-      "over": -113,
-      "under": -116
+      "over": -110,
+      "under": -115
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": -1.5,
-       "odds": -108
+       "odds": -110
       },
       "home": {
        "line": 1.5,
-       "odds": -111
+       "odds": -109
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": -146,
-      "home": 121,
+      "away": -150,
+      "home": 124,
       "book": "DraftKings"
      },
      "total": {
       "line": 19.5,
-      "over": -114,
-      "under": -105,
+      "over": -116,
+      "under": -103,
       "book": "DraftKings"
      }
     },
@@ -5825,9 +5878,9 @@
       "player": "Bo Nix",
       "pos": "QB",
       "team": "DEN",
-      "line": 229.5,
-      "over": -112,
-      "under": -112,
+      "line": 228.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -5836,9 +5889,9 @@
       "player": "Tommy DeVito",
       "pos": "QB",
       "team": "NE",
-      "line": 174.5,
-      "over": -112,
-      "under": -112,
+      "line": 173.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -5848,8 +5901,8 @@
       "pos": "RB",
       "team": "DEN",
       "line": 50.5,
-      "over": -111,
-      "under": -114,
+      "over": -109,
+      "under": -115,
       "book": "DraftKings"
      },
      {
@@ -5858,9 +5911,9 @@
       "player": "Rhamondre Stevenson",
       "pos": "RB",
       "team": "NE",
-      "line": 68.5,
-      "over": -111,
-      "under": -113,
+      "line": 65.5,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -5869,9 +5922,9 @@
       "player": "Pat Bryant",
       "pos": "WR",
       "team": "DEN",
-      "line": 61.5,
-      "over": -113,
-      "under": -111,
+      "line": 64.5,
+      "over": -111,
+      "under": -113,
       "book": "DraftKings"
      },
      {
@@ -5881,7 +5934,7 @@
       "pos": "WR",
       "team": "NE",
       "line": 31.5,
-      "over": -110,
+      "over": -109,
       "under": -115,
       "book": "DraftKings"
      },
@@ -5898,8 +5951,8 @@
      {
       "type": "anytime_td",
       "label": "Anytime touchdown",
-      "player": "RJ Harvey",
-      "pos": "RB",
+      "player": "Pat Bryant",
+      "pos": "WR",
       "team": "DEN",
       "line": null,
       "odds": 215,
@@ -5912,7 +5965,7 @@
       "pos": "RB",
       "team": "NE",
       "line": null,
-      "odds": -110,
+      "odds": -105,
       "book": "DraftKings"
      },
      {
@@ -5932,17 +5985,17 @@
      "book": "DraftKings",
      "spread": {
       "away": {
-       "line": -3.0,
-       "odds": -103
+       "line": -2.5,
+       "odds": -115
       },
       "home": {
-       "line": 3.0,
-       "odds": -117
+       "line": 2.5,
+       "odds": -104
       }
      },
      "moneyline": {
-      "away": -146,
-      "home": 124
+      "away": -144,
+      "home": 121
      },
      "total": {
       "line": 38.5,
@@ -5955,16 +6008,16 @@
      "spread": {
       "away": {
        "line": -3.0,
-       "odds": -105
+       "odds": -108
       },
       "home": {
        "line": 3.0,
-       "odds": -115
+       "odds": -112
       }
      },
      "moneyline": {
-      "away": -156,
-      "home": 132
+      "away": -162,
+      "home": 136
      },
      "total": {
       "line": 38.5,
@@ -5976,16 +6029,16 @@
      "book": "BetMGM",
      "spread": {
       "away": {
-       "line": -2.5,
-       "odds": -118
+       "line": -3.0,
+       "odds": -102
       },
       "home": {
-       "line": 2.5,
-       "odds": -102
+       "line": 3.0,
+       "odds": -118
       }
      },
      "moneyline": {
-      "away": -145,
+      "away": -150,
       "home": 125
      },
      "total": {
@@ -5998,12 +6051,12 @@
      "book": "Caesars",
      "spread": {
       "away": {
-       "line": -3.0,
-       "odds": -107
+       "line": -2.5,
+       "odds": -120
       },
       "home": {
-       "line": 3.0,
-       "odds": -113
+       "line": 2.5,
+       "odds": 100
       }
      },
      "moneyline": {
@@ -6021,16 +6074,16 @@
      "spread": {
       "away": {
        "line": -2.5,
-       "odds": -115
+       "odds": -119
       },
       "home": {
        "line": 2.5,
-       "odds": -105
+       "odds": -101
       }
      },
      "moneyline": {
-      "away": -155,
-      "home": 130
+      "away": -153,
+      "home": 128
      },
      "total": {
       "line": 38.5,
@@ -6042,12 +6095,12 @@
      "book": "BetRivers",
      "spread": {
       "away": {
-       "line": -2.5,
-       "odds": -129
+       "line": -3.0,
+       "odds": -109
       },
       "home": {
-       "line": 2.5,
-       "odds": 104
+       "line": 3.0,
+       "odds": -113
       }
      },
      "moneyline": {
@@ -6064,17 +6117,17 @@
      "book": "Fanatics",
      "spread": {
       "away": {
-       "line": -3.0,
-       "odds": -105
+       "line": -2.5,
+       "odds": -120
       },
       "home": {
-       "line": 3.0,
-       "odds": -115
+       "line": 2.5,
+       "odds": 100
       }
      },
      "moneyline": {
-      "away": -155,
-      "home": 130
+      "away": -150,
+      "home": 125
      },
      "total": {
       "line": 38.5,
@@ -6107,24 +6160,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 62,
-     "away_money": 46,
-     "home_tickets": 38,
-     "home_money": 54
+     "away_tickets": 66,
+     "away_money": 48,
+     "home_tickets": 34,
+     "home_money": 52
     },
     "moneyline": {
-     "away_tickets": 87,
-     "away_money": 87,
-     "home_tickets": 13,
-     "home_money": 13
+     "away_tickets": 88,
+     "away_money": 86,
+     "home_tickets": 12,
+     "home_money": 14
     },
     "total": {
-     "over_tickets": 30,
-     "over_money": 24,
-     "under_tickets": 70,
-     "under_money": 76
+     "over_tickets": 34,
+     "over_money": 29,
+     "under_tickets": 66,
+     "under_money": 71
     },
-    "sample_bets": 5972,
+    "sample_bets": 7048,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -6163,11 +6216,11 @@
    "final": null,
    "espn_url": "https://www.espn.com/nfl/game/_/gameId/401873171",
    "weather": {
-    "summary": "Outdoors. About 39\u00b0F, wind up to 16 mph (gusts 31), 33% chance of rain or snow.",
-    "temp_f": 39,
-    "wind_mph": 16,
-    "gust_mph": 31,
-    "precip_pct": 33,
+    "summary": "Outdoors. About 37\u00b0F, wind up to 18 mph (gusts 37), 29% chance of rain or snow.",
+    "temp_f": 37,
+    "wind_mph": 18,
+    "gust_mph": 37,
+    "precip_pct": 29,
     "source": "Open-Meteo forecast"
    },
    "markets": {
@@ -6183,8 +6236,8 @@
      "book": "DraftKings"
     },
     "moneyline": {
-     "away": 140,
-     "home": -166,
+     "away": 148,
+     "home": -176,
      "book": "DraftKings"
     },
     "total": {
@@ -6195,38 +6248,38 @@
     },
     "team_totals": {
      "away": {
-      "line": 19.5,
-      "over": -109,
-      "under": -119
+      "line": 18.5,
+      "over": -125,
+      "under": -105
      },
      "home": {
-      "line": 23.0,
-      "over": -112,
-      "under": -116
+      "line": 22.5,
+      "over": -120,
+      "under": -105
      },
-     "book": "Consensus"
+     "book": "DraftKings"
     },
     "first_half": {
      "spread": {
       "away": {
        "line": 2.5,
-       "odds": -109
+       "odds": -105
       },
       "home": {
        "line": -2.5,
-       "odds": -110
+       "odds": -115
       },
       "book": "DraftKings"
      },
      "moneyline": {
-      "away": 134,
-      "home": -163,
+      "away": 139,
+      "home": -170,
       "book": "DraftKings"
      },
      "total": {
-      "line": 22.5,
-      "over": -124,
-      "under": 103,
+      "line": 20.5,
+      "over": -110,
+      "under": -110,
       "book": "DraftKings"
      }
     },
@@ -6237,7 +6290,7 @@
       "player": "C.J. Stroud",
       "pos": "QB",
       "team": "HOU",
-      "line": 242.5,
+      "line": 240.5,
       "over": -112,
       "under": -112,
       "book": "DraftKings"
@@ -6248,7 +6301,7 @@
       "player": "Jordan Love",
       "pos": "QB",
       "team": "GB",
-      "line": 253.5,
+      "line": 250.5,
       "over": -111,
       "under": -113,
       "book": "DraftKings"
@@ -6259,9 +6312,9 @@
       "player": "Woody Marks",
       "pos": "RB",
       "team": "HOU",
-      "line": 40.5,
-      "over": -115,
-      "under": -109,
+      "line": 41.5,
+      "over": -113,
+      "under": -111,
       "book": "DraftKings"
      },
      {
@@ -6270,9 +6323,9 @@
       "player": "Josh Jacobs",
       "pos": "RB",
       "team": "GB",
-      "line": 61.5,
-      "over": -111,
-      "under": -113,
+      "line": 65.5,
+      "over": -109,
+      "under": -115,
       "book": "DraftKings"
      },
      {
@@ -6281,9 +6334,9 @@
       "player": "Nico Collins",
       "pos": "WR",
       "team": "HOU",
-      "line": 52.5,
-      "over": -113,
-      "under": -111,
+      "line": 50.5,
+      "over": -110,
+      "under": -114,
       "book": "DraftKings"
      },
      {
@@ -6292,9 +6345,9 @@
       "player": "Christian Watson",
       "pos": "WR",
       "team": "GB",
-      "line": 63.5,
-      "over": -114,
-      "under": -110,
+      "line": 67.5,
+      "over": -112,
+      "under": -112,
       "book": "DraftKings"
      },
      {
@@ -6304,7 +6357,7 @@
       "pos": "RB",
       "team": "HOU",
       "line": null,
-      "odds": 165,
+      "odds": 175,
       "book": "DraftKings"
      },
      {
@@ -6314,7 +6367,7 @@
       "pos": "WR",
       "team": "HOU",
       "line": null,
-      "odds": 250,
+      "odds": 275,
       "book": "DraftKings"
      },
      {
@@ -6353,8 +6406,8 @@
       }
      },
      "moneyline": {
-      "away": 140,
-      "home": -166
+      "away": 148,
+      "home": -176
      },
      "total": {
       "line": 41.5,
@@ -6398,7 +6451,7 @@
      },
      "moneyline": {
       "away": 155,
-      "home": -185
+      "home": -190
      },
      "total": {
       "line": 41.5,
@@ -6433,11 +6486,11 @@
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -113
+       "odds": -114
       },
       "home": {
        "line": -3.5,
-       "odds": -107
+       "odds": -106
       }
      },
      "moneyline": {
@@ -6455,7 +6508,7 @@
      "spread": {
       "away": {
        "line": 3.5,
-       "odds": -120
+       "odds": -117
       },
       "home": {
        "line": -3.5,
@@ -6463,7 +6516,7 @@
       }
      },
      "moneyline": {
-      "away": 143,
+      "away": 145,
       "home": -177
      },
      "total": {
@@ -6485,8 +6538,8 @@
       }
      },
      "moneyline": {
-      "away": 160,
-      "home": -195
+      "away": 155,
+      "home": -190
      },
      "total": {
       "line": 41.5,
@@ -6519,24 +6572,24 @@
    },
    "public_betting": {
     "spread": {
-     "away_tickets": 34,
-     "away_money": 59,
-     "home_tickets": 66,
-     "home_money": 41
+     "away_tickets": 33,
+     "away_money": 52,
+     "home_tickets": 67,
+     "home_money": 48
     },
     "moneyline": {
-     "away_tickets": 6,
-     "away_money": 4,
-     "home_tickets": 94,
-     "home_money": 96
+     "away_tickets": 7,
+     "away_money": 5,
+     "home_tickets": 93,
+     "home_money": 95
     },
     "total": {
-     "over_tickets": 34,
-     "over_money": 28,
-     "under_tickets": 66,
-     "under_money": 72
+     "over_tickets": 38,
+     "over_money": 30,
+     "under_tickets": 62,
+     "under_money": 70
     },
-    "sample_bets": 2216,
+    "sample_bets": 2933,
     "source": "Action Network tracked bets"
    },
    "predictor": {
@@ -6551,15 +6604,15 @@
    "id": "safer",
    "label": "Safer",
    "title": "Saturday favorites: Jaguars and Chiefs both win",
-   "why": "Two Saturday favorites that only need to win, not cover. The 11-4 Jaguars host the 7-7-1 Commanders; ESPN's Matchup Predictor gives Jacksonville about an 82% chance and the spread is -6.5 after opening -3.5. The 10-5 Chiefs visit the 3-12 Chargers under the SoFi roof; ESPN gives Kansas City about a 78% chance, the line has swung from Chargers -1.5 at the open to Chiefs -7.5, and 79% of spread bets and 83% of the dollars are on the Chiefs. DraftKings prices as of 2:57 PM PT Tuesday.",
-   "risk": "Both legs must hit, and you are laying about -290 and -390, so one upset wipes out several winning tickets. It is Week 17 of 18: check whether either favorite has locked up its playoff spot and plans to rest starters, because that changes everything. Chiefs WR Xavier Worthy (left shoulder) will not practice Wednesday. Jaguars WR Brian Thomas Jr. hurt a hamstring on Sunday night and Travis Hunter (thumb) is not expected back until the playoffs. On the Commanders game the line ticked down from -7 to -6.5 on Tuesday and the bigger bets lean the other way on the spread (Washington has 51% of the bets but 63% of the dollars). The Commanders beat the Vikings outright as 7-point underdogs last Saturday, and division games like Chiefs-Chargers are often closer than the records suggest.",
+   "why": "Two Saturday favorites that only need to win, not cover. The 11-4 Jaguars host the 7-7-1 Commanders; ESPN's Matchup Predictor gives Jacksonville about an 82% chance and the spread is -6.5 after opening -3.5. The 10-5 Chiefs visit the 3-12 Chargers under the SoFi roof; ESPN gives Kansas City about a 78% chance, the line has swung from Chargers -1.5 at the open to Chiefs -7.5, and 81% of spread bets and 83% of the dollars are on the Chiefs. The Chiefs' price got a little cheaper overnight (-390 to -377). DraftKings prices as of 7:00 AM PT Wednesday.",
+   "risk": "Both legs must hit, and you are laying about -295 and -375, so one upset wipes out several winning tickets. It is Week 17 of 18: check whether either favorite has locked up its playoff spot and plans to rest starters, because that changes everything. Chiefs WR Xavier Worthy (left shoulder) will not practice Wednesday. Jaguars WR Brian Thomas Jr. (hamstring) and S Jessie Bates III (concussion) sat out Tuesday's walkthrough; Travis Hunter (thumb) was listed as limited. On the Commanders game the bigger bets lean the other way on the spread (Washington has 51% of the bets but 57% of the dollars), though Commanders WR Stefon Diggs missed Tuesday with an illness. The Commanders beat the Vikings outright as 7-point underdogs last Saturday, and division games like Chiefs-Chargers are often closer than the records suggest.",
    "legs": [
     {
      "game_id": "wsh-jax",
      "market": "moneyline",
      "side": "home",
      "pick": "Jaguars to win (moneyline)",
-     "odds": -292,
+     "odds": -294,
      "book": "DraftKings",
      "model_win_pct": 82.4
     },
@@ -6568,7 +6621,7 @@
      "market": "moneyline",
      "side": "away",
      "pick": "Chiefs to win (moneyline)",
-     "odds": -390,
+     "odds": -377,
      "book": "DraftKings",
      "model_win_pct": 77.5
     }
@@ -6577,17 +6630,17 @@
   {
    "id": "medium",
    "label": "Medium",
-   "title": "Three road favorites cover: Broncos -3, Vikings -4.5, Seahawks -3.5",
-   "why": "Three winning teams laying a field goal or so on the road. Broncos (11-4) at Patriots: Drake Maye (fibula) will not practice this week, Tommy DeVito is priced as the starter with a passing line of just 174.5 yards, and New England lost 34-0 to the Jets on Sunday; the line has flipped from Patriots -2.5 at the open to Broncos -3. Vikings (10-5) at Jets: the Vikings have 57% of the spread bets but 73% of the dollars, a sign of bigger bets, and Jets QB Geno Smith has a sprained MCL. Seahawks (10-5) at Panthers: Seattle has 51% of the bets but 61% of the dollars, and ESPN's model gives the Seahawks about a 62% chance to win. DraftKings prices as of 2:57 PM PT Tuesday.",
-   "risk": "All three must cover, and road favorites of about a field goal lose against the spread close to half the time. The Seahawks moved from -3 to -3.5 on Tuesday, so a 3-point Seattle win now loses this leg instead of pushing; if you can still find -3 at another book (see the sportsbook comparison on the game card), that is the better number. On Broncos-Patriots the bigger bets are actually on New England (38% of bets, 54% of dollars), the price on Broncos -3 got cheaper on Tuesday (-109 to -103) as Patriots +3 went to -117, and Sunday night in Foxborough is forecast around 29\u00b0F with gusts over 30 mph. The Jets just won 34-0 with rookie Cade Klubnik throwing for 260 yards in relief, and the Vikings lost outright as 7-point favorites last Saturday; East Rutherford is forecast for gusts near 28 mph. Seahawks RB Zach Charbonnet is coming back from a concussion. A Denver win by exactly 3 is a push on that leg. Official injury reports start Wednesday.",
+   "title": "Three road favorites cover: Broncos -2.5, Vikings -4.5, Seahawks -3.5",
+   "why": "Three winning teams laying a field goal or so on the road. Broncos (11-4) at Patriots: Drake Maye (fibula) will not practice this week, Tommy DeVito is priced as the starter with a passing line of just 173.5 yards, and New England lost 34-0 to the Jets on Sunday; the line has flipped from Patriots -2.5 at the open to Broncos -2.5, and it dropped from -3 overnight, so a 3-point Denver win now cashes. Vikings (10-5) at Jets: the Vikings have 57% of the spread bets but 70% of the dollars, a sign of bigger bets, and Jets QB Geno Smith has a sprained MCL with no Jets passing line posted yet. Seahawks (10-5) at Panthers: Seattle has 50% of the bets but 59% of the dollars, and ESPN's model gives the Seahawks about a 62% chance to win. DraftKings prices as of 7:00 AM PT Wednesday.",
+   "risk": "All three must cover, and road favorites of about a field goal lose against the spread close to half the time. The Broncos number is better than Tuesday's -3 but costs more (-115 instead of -103), and the reason it dropped is that the bigger bets are on New England (34% of bets, 52% of dollars); Sunday night in Foxborough is forecast around 26\u00b0F with gusts near 27 mph. The Seahawks are -3.5 at every book on the board, so a 3-point Seattle win loses this leg. The Jets just won 34-0 with rookie Cade Klubnik throwing for 260 yards in relief, and the Vikings lost outright as 7-point favorites last Saturday. Seahawks RB Zach Charbonnet is coming back from a concussion. The first full practice reports for these three games come out Wednesday afternoon.",
    "legs": [
     {
      "game_id": "den-ne",
      "market": "spread",
      "side": "away",
-     "line": -3.0,
-     "pick": "Broncos -3 (spread)",
-     "odds": -103,
+     "line": -2.5,
+     "pick": "Broncos -2.5 (spread)",
+     "odds": -115,
      "book": "DraftKings",
      "model_win_pct": 62.4
     },
@@ -6597,7 +6650,7 @@
      "side": "away",
      "line": -4.5,
      "pick": "Vikings -4.5 (spread)",
-     "odds": -111,
+     "odds": -109,
      "book": "DraftKings",
      "model_win_pct": 58.7
     },
@@ -6617,15 +6670,15 @@
    "id": "longshot",
    "label": "Longshot",
    "title": "Three underdogs win outright: Lions, Panthers, Texans",
-   "why": "Small-stake flyer on three underdogs priced between about +140 and +190. Lions at Bears is a meeting of 12-3 teams; the public is heavily on Detroit (77% of spread bets, 80% of the dollars) even as an underdog, and the Lions' price got longer on Tuesday (+167 to +187) as the spread moved from Bears -3.5 to -5.5. The Panthers (9-6) are at home against a Seahawks team that opened -5.5 and is now -3.5. The Texans visit the 8-7 Packers on Monday night in what is forecast to be a windy Lambeau (about 39\u00b0F, gusts near 31 mph), and bigger bets showed up on Houston on Tuesday: 34% of spread bets but 59% of the dollars, with the moneyline shortening from +151 to +140. Underdogs won outright several times last week, including the Commanders at +285. DraftKings prices as of 2:57 PM PT Tuesday.",
-   "risk": "Expect to lose this ticket most of the time: ESPN's model gives the Lions about 42%, the Panthers about 37% and the Texans about 40% to win, which works out to roughly a 6% chance of all three. The market moved two points against the Lions on Tuesday. They are on a short week after Monday night, Jahmyr Gibbs has a hip contusion, safety Brian Branch is in the concussion protocol, and LT Penei Sewell and C Cade Mays are on injured reserve. The bigger bets are on the Seahawks (61% of dollars), and that line moved toward Seattle on Tuesday (-3 to -3.5). Also note this ticket takes the Panthers while the Medium idea takes the Seahawks to cover in the same game, so do not play both expecting both to win.",
+   "why": "Small-stake flyer on three underdogs priced between about +150 and +190. Lions at Bears is a meeting of 12-3 teams; the public is heavily on Detroit (80% of spread bets, 82% of the dollars) even as an underdog, and the Lions' price got longer on Tuesday (+167 to +187, now +190) as the spread moved from Bears -3.5 to -5.5. The Panthers (9-6) are at home against a Seahawks team that opened -5.5 and is now -3.5. The Texans visit the 8-7 Packers on Monday night in what is forecast to be a very windy Lambeau (about 37\u00b0F, gusts near 37 mph), and the bigger bets are on Houston's side of the spread: 33% of bets but 52% of the dollars. Underdogs won outright several times last week, including the Commanders at +285. DraftKings prices as of 7:00 AM PT Wednesday.",
+   "risk": "Expect to lose this ticket most of the time: ESPN's model gives the Lions about 42%, the Panthers about 37% and the Texans about 40% to win, which works out to roughly a 6% chance of all three. The market moved two points against the Lions on Tuesday and has not come back. They are on a short week after Monday night, Jahmyr Gibbs has a hip contusion, safety Brian Branch is in the concussion protocol, and LT Penei Sewell and C Cade Mays are on injured reserve. The Texans' price drifted out overnight (+140 to +148) and the money edge on Houston shrank from 59% to 52% of spread dollars. The bigger bets are on the Seahawks (59% of dollars). Also note this ticket takes the Panthers while the Medium idea takes the Seahawks to cover in the same game, so do not play both expecting both to win.",
    "legs": [
     {
      "game_id": "det-chi",
      "market": "moneyline",
      "side": "away",
      "pick": "Lions to win (moneyline)",
-     "odds": 187,
+     "odds": 190,
      "book": "DraftKings",
      "model_win_pct": 42.2
     },
@@ -6634,7 +6687,7 @@
      "market": "moneyline",
      "side": "home",
      "pick": "Panthers to win (moneyline)",
-     "odds": 152,
+     "odds": 154,
      "book": "DraftKings",
      "model_win_pct": 37.3
     },
@@ -6643,7 +6696,7 @@
      "market": "moneyline",
      "side": "away",
      "pick": "Texans to win (moneyline)",
-     "odds": 140,
+     "odds": 148,
      "book": "DraftKings",
      "model_win_pct": 39.5
     }
@@ -6673,7 +6726,7 @@
    ],
    "price": null,
    "price_note": "Price varies by book",
-   "why": "A 6-point teaser moves the Chiefs from -7.5 to -1.5 and the Jaguars from -6.5 to -0.5, taking both favorites down through the two most common winning margins, 7 and 3, so each basically just has to win. The Chiefs replace the Bengals in this teaser: Cincinnati's line moved from -8.5 to -10.5 on Tuesday, and teasing -10.5 down to -4.5 no longer gets under 3. ESPN's model gives the Chiefs about a 78% chance and the Jaguars about an 82% chance to win. Both games are on Saturday. Both legs must still win. Chiefs WR Xavier Worthy (shoulder) is not practicing Wednesday, and check for news about playoff teams resting starters before betting."
+   "why": "A 6-point teaser moves the Chiefs from -7.5 to -1.5 and the Jaguars from -6.5 to -0.5, taking both favorites down through the two most common winning margins, 7 and 3, so each basically just has to win. Both lines were unchanged overnight and are the same at all seven books. ESPN's model gives the Chiefs about a 78% chance and the Jaguars about an 82% chance to win. Both games are on Saturday. Both legs must still win. Chiefs WR Xavier Worthy (shoulder) is not practicing Wednesday, Jaguars WR Brian Thomas Jr. (hamstring) sat out Tuesday, and check for news about playoff teams resting starters before betting."
   },
   {
    "id": "teaser-dogs",
@@ -6684,7 +6737,7 @@
      "game_id": "pit-ten",
      "side": "home",
      "team": "Titans",
-     "line": 1.5,
+     "line": 2.5,
      "book": "DraftKings"
     },
     {
@@ -6697,7 +6750,7 @@
    ],
    "price": null,
    "price_note": "Price varies by book",
-   "why": "A 6-point teaser moves the Titans from +1.5 to +7.5 and the Panthers from +3.5 to +9.5, so both home underdogs can lose by a touchdown and still cash. The Steelers are starting rookie Drew Allar after Will Howard threw four interceptions on Sunday, and that game has the lowest total on the board (37.5), which makes extra points more valuable. The Panthers opened +5.5 and are +3.5 now (they were +3 on Tuesday morning). Both legs must still win. The Titans are 3-12."
+   "why": "A 6-point teaser moves the Titans from +2.5 to +8.5 and the Panthers from +3.5 to +9.5, so both home underdogs can lose by more than a touchdown and still cash. The Titans number improved overnight (it was +1.5 on Tuesday), which takes the teased line past 7. The Steelers are starting rookie Drew Allar after Will Howard threw four interceptions on Sunday, and that game has the lowest total on the board (37.5), which makes extra points more valuable. The Panthers opened +5.5 and are +3.5 now. Both legs must still win. The Titans are 3-12, and the bigger bets have been on Pittsburgh (65% of spread dollars)."
   }
  ]
 }
