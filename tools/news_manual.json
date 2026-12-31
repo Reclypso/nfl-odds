@@ -2,83 +2,83 @@
  "_note": "Hand-written news items (injuries, QB status). tools/build_data.py merges these with auto-generated line-move, betting-split and weather items.",
  "items": [
   {
-   "game_id": "kc-lac",
-   "type": "Injury",
-   "published_at": "2026-12-30T11:53-08:00",
-   "headline": "Chiefs at Chargers (Saturday): WR Xavier Worthy (shoulder) does not practice Wednesday; Chiefs moneyline climbs back to -404",
-   "summary": "Xavier Worthy (left shoulder) was not taking part in Wednesday's practice, per the Kansas City Star, as Andy Reid had said. With the game on Saturday he has two practices left; books still have props up for him, which are voided if he sits. For the Chargers, WR Tre' Harris (back) was limited again, LT Rashawn Slater (ankle) will not return this season, and FB Alec Ingold, WR Brenen Thompson and QB Trey Lance cannot come off injured reserve because the team has used all of its return slots. The spread is still Chiefs -7.5 at all seven books; the moneyline went from -377 back to -404. 81% of spread bets and 81% of the dollars are on Kansas City. Patrick Mahomes' passing line is 238.5 yards (was 240.5), Justin Herbert's is 214.5 (was 217.5) and Travis Kelce's receiving line is 55.5.",
+   "game_id": "nyg-dal",
+   "type": "QB status",
+   "published_at": "2026-12-31T07:00-08:00",
+   "headline": "Giants at Cowboys: line slips again to Cowboys -2.5; no Thursday word yet on CeeDee Lamb (concussion); Giants coach says Jaxson Dart playing again this season is a \"stretch\"",
+   "summary": "The spread keeps moving toward the Giants: Cowboys -3.5 on Wednesday morning, -3 in the afternoon and -2.5 (-120) at DraftKings this morning. FanDuel, Caesars, bet365 and Fanatics are also -2.5, BetMGM is -3 and BetRivers is still -3.5. The Cowboys moneyline is -156 (was -160). The Giants have 60% of spread bets and 61% of the dollars. Cowboys WR CeeDee Lamb (concussion protocol) did not take part in Wednesday's walkthrough and there is no newer update in the feed; DT Quinnen Williams (ribs) and RB Tyler Goodson (knee) were limited. For the Giants, WR Darnell Mooney (knee) and G Jon Runyan (knee) practiced in full, CB Deonte Banks (concussion) was limited, and coach John Harbaugh said it would be a \"stretch\" for QB Jaxson Dart (knee, injured reserve) to play again this season. J.J. McCarthy (fractured thumb) is out and Jameis Winston starts; his passing line is 229.5 yards and Cam Skattebo's rushing line is 51.5. The total is 53.5, the highest on the board. The feeds do not state a cause for the line move.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "game_id": "league",
-   "type": "Other",
-   "published_at": "2026-12-29T07:00-08:00",
-   "headline": "Week 16 recap: Lions beat the Giants 17-10 on Monday night; the board has moved to Week 17",
-   "summary": "The Lions won 17-10. The last spread on this board before kickoff was Lions -7 (2:57 PM PT Monday), so bets at that number were a push and refunded, and the game stayed well under the 50.5 total. Across Week 16, 13 of 16 games finished under the total shown on this board. Other results that matter this week: the Jets beat the Patriots 34-0, the Commanders upset the Vikings 17-10 as 7-point underdogs, the Chiefs beat the 49ers 20-9 and the Panthers won 16-6 in Pittsburgh. The board now shows all 16 Week 17 games (Thursday Dec 31 to Monday Jan 4). No teams are on bye. Official practice reports start Wednesday (the Thursday teams, Ravens and Bengals, began Tuesday), so injury statuses below are early-week reports, not final designations.",
-   "source_name": "ESPN NFL scoreboard",
-   "source_url": "https://www.espn.com/nfl/scoreboard/_/week/16/year/2026/seasontype/2"
+   "type": "Line move",
+   "published_at": "2026-12-31T07:00-08:00",
+   "headline": "Thursday morning line check: Cowboys down to -2.5, Raiders back to -6, Colts-Browns total up to 41.5; Bengals moneyline -630 for tonight",
+   "summary": "Changes on DraftKings between the 2:50 PM PT Wednesday and 7:00 AM PT Thursday pulls. It was a quiet night. Spreads: Cowboys -3 to -2.5 over the Giants; Raiders -5.5 to -6 at Arizona. Total: Colts-Browns 40.5 to 41.5. Moneylines: Bengals -577 to -630, Seahawks -184 to -196, Browns -271 to -278, Jaguars -305 to -310, Saints -142 to -133, Chiefs -404 to -399. The other 14 spreads kept the same number. Betting splits moved more than the lines did: the Broncos are up to 69% of spread dollars (from 56%), the Packers to 60% (from 50%), and the Rams are down to 59% of spread bets (from 73%). Percentages come from bets tracked in Action Network's app, not the whole market.",
+   "source_name": "Action Network NFL odds",
+   "source_url": "https://www.actionnetwork.com/nfl/odds"
+  },
+  {
+   "game_id": "hou-gb",
+   "type": "Public vs sharp money",
+   "published_at": "2026-12-31T07:00-08:00",
+   "headline": "Texans at Packers (Monday): money swings to Green Bay, now 60% of spread dollars; Lambeau forecast gets windier (gusts near 41 mph)",
+   "summary": "The lean toward Houston among bigger bets is gone. The Texans had 59% of the spread dollars on Tuesday, 50% on Wednesday afternoon and 40% this morning, on 29% of the bets. Green Bay now has 71% of the bets and 60% of the dollars. The spread has not moved (Packers -3.5 at all seven books) and the Texans moneyline is still +146 at DraftKings. The total is 41.5 and the under got a little more expensive (-114, was -110), which fits the forecast: about 44°F at Lambeau with wind near 21 mph, gusts up to 41 and a 45% chance of rain. That is four days out and will change. The Packers placed G Aaron Banks on injured reserve and activated DE Collin Oliver (calf) on Wednesday. These teams file their first practice report today because the game is Monday.",
+   "source_name": "Action Network public betting",
+   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
   },
   {
    "game_id": "bal-cin",
    "type": "QB status",
-   "published_at": "2026-12-30T12:25-08:00",
-   "headline": "Ravens at Bengals (Thursday): Ravens rule out S Kyle Hamilton and CBs Marlon Humphrey and Chidobe Awuzie; Bengals RB Chase Brown returns; line goes to Bengals -11.5",
-   "summary": "Final injury report for Thursday night. Ravens: safety Kyle Hamilton (groin) and cornerbacks Marlon Humphrey (neck) and Chidobe Awuzie (neck) are out, which takes three starters out of the secondary against Joe Burrow. CB Nate Wiggins (concussion) has no injury designation and can play. ESPN's feed also lists LT Ronnie Stanley (ankle) as out; its latest note on him only covers his missed practice Tuesday. Lamar Jackson (thumb, injured reserve) is out for the final two games and Jacoby Brissett starts; his passing line is 233.5 yards. Bengals: RBs Chase Brown (ankle) and Samaje Perine (knee) have no designation and will play; CB Dax Hill (concussion/shoulder), G Dalton Risner (knee) and DEs Shemar Stewart and Cedric Johnson are out. After the report DraftKings moved the Bengals from -10.5 to -11.5 (moneyline -535 to -577); five of seven books are at -11.5, FanDuel is still -10.5. Burrow's passing line went from 280.5 to 283.5 and Chase Brown's rushing line is 47.5. The total is 51.5 with 73% of bets on the under but 55% of the dollars on the over. The Bengals can clinch the AFC North with a win, per ESPN. The line opened Bengals -2.5. Thursday night forecast: about 33°F, light wind.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
+   "published_at": "2026-12-31T06:41-08:00",
+   "headline": "Ravens at Bengals (tonight, 5:15 PM PT): Bengals RG Dalton Risner has emergency surgery for a knee infection; Ravens LT Ronnie Stanley confirmed out; Bengals moneyline up to -630",
+   "summary": "Game-day picture for Thursday night. ESPN reported this morning that Bengals right guard Dalton Risner needed emergency surgery for an infection in his left knee and is in the hospital; he was already ruled out. Also out for Cincinnati: DEs Shemar Stewart (knee) and Cedric Johnson (shoulder) and LB Swayze Bozeman (neck). RB Chase Brown (ankle) is cleared to play. For Baltimore, LT Ronnie Stanley (ankle) is now confirmed out, along with S Kyle Hamilton (groin) and CBs Marlon Humphrey (neck) and Chidobe Awuzie (neck), so the Ravens are missing their left tackle and three starters in the secondary against Joe Burrow. Lamar Jackson (thumb) is on injured reserve and Jacoby Brissett starts; his passing line is 234.5 yards. DraftKings still has Bengals -11.5 but the moneyline went from -577 to -630 overnight. The other books are a little lower: bet365 is also -11.5, BetMGM, Caesars and Fanatics are -11, and FanDuel and BetRivers are -10.5, so Ravens backers can get an extra half point or point by shopping. 64% of spread bets and 73% of the dollars are on the Bengals. Burrow's passing line is 281.5 (was 283.5) and Chase Brown's rushing line is 44.5 (was 47.5). The total is 51.5 with 57% of bets on the under. The line opened Bengals -2.5. Forecast at kickoff: about 30°F, almost no wind, dry. Inactives come out about 90 minutes before kickoff.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
   },
   {
-   "game_id": "den-ne",
-   "type": "QB status",
-   "published_at": "2026-12-30T11:45-08:00",
-   "headline": "Broncos at Patriots (Sunday night): RB Rhamondre Stevenson (knee) absent from Wednesday's practice; Drake Maye still not practicing, Tommy DeVito priced as the starter",
-   "summary": "Patriots RB Rhamondre Stevenson was not present for Wednesday's practice with a knee injury, per the team site, a new name on the report. His props are still posted but his rushing line slipped from 65.5 to 63.5 yards. RB TreVeyon Henderson (illness, injured reserve) and LB Christian Elliss (head) also did not practice. Coach Mike Vrabel said Monday that Drake Maye (fibula) will not practice this week; he has not been formally ruled out, but DraftKings has a passing line for Tommy DeVito (176.5 yards). For the Broncos, OT Frank Crum (knee) went on injured reserve and LB Jonah Elliss cannot return this regular season. The spread is unchanged at Broncos -2.5 (-115) at DraftKings; FanDuel and BetRivers have -3. The money has shifted since the morning: Denver still has 66% of spread bets and now 56% of the dollars (it was 48%), so the bigger bets no longer lean to New England. The Broncos moneyline moved from -144 to -148 and Bo Nix's passing line from 228.5 to 233.5. The line opened Patriots -2.5 and the total is 38.5, down from 42.5. Sunday night forecast: about 28°F with gusts near 25 mph.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "buf-mia",
-   "type": "QB status",
-   "published_at": "2026-12-30T13:40-08:00",
-   "headline": "Bills at Dolphins: spread drops from Bills -17.5 to -15.5; DJ Moore and Dawson Knox sit out Wednesday, Kyle McCord's passing line rises",
-   "summary": "DraftKings cut the Bills from -17.5 to -15.5 between the morning and afternoon pulls; the other six books are at -16.5. The Bills' first practice report (a walkthrough) had WR DJ Moore (knee) and TE Dawson Knox (ankle) not taking part and TE Dalton Kincaid (hip) limited; LBs Greg Rousseau (knee) and Terrel Bernard (chest) are listed as questionable, and WR Joshua Palmer will not come off injured reserve this week. For Miami, Malik Willis is on injured reserve and will have core muscle surgery, so Kyle McCord is expected to start; his passing line climbed from 171.5 to 180.5 yards. RB Ollie Gordon II (ankle) was limited. Oddly, the Bills moneyline got more expensive (-1300 to -1420) even as the spread shrank. The Bills have 68% of spread bets and 74% of the dollars. The line opened at 7.5. With a spread this big in Week 17, check whether the 13-2 Bills plan to rest starters; nothing in the feeds says so yet.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "min-nyj",
-   "type": "QB status",
-   "published_at": "2026-12-30T09:06-08:00",
-   "headline": "Vikings at Jets: Geno Smith (MCL sprain) listed as limited Wednesday; still no Jets passing line, total up to 38.5",
-   "summary": "Jets coach Aaron Glenn said Geno Smith (low-grade MCL sprain) would be listed as limited in Wednesday's walkthrough, the first sign he has a chance to play Sunday. No starter has been named. Rookie Cade Klubnik replaced him last week and threw for 260 yards and two touchdowns in the 34-0 win over the Patriots. As of 2:50 PM PT Wednesday there is still no Jets passing-yards line at DraftKings for either quarterback, so the book is still waiting. The total moved up from 37.5 to 38.5 at DraftKings (FanDuel, BetMGM and Caesars are also 38.5; bet365 and BetRivers are 37.5). The spread is still Vikings -4.5 but the price on Minnesota got cheaper, from -109 to +100 (even money), which means the book is taking more interest in the Jets +4.5 (now -120); BetMGM and Fanatics are down to -4. The Vikings still have 56% of spread bets and 68% of the dollars. Kirk Cousins' passing line is 235.5 (was 231.5). Jets C Josh Myers (knee) is questionable. Sunday's forecast in East Rutherford is about 41°F with gusts near 20 mph.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "no-atl",
-   "type": "QB status",
-   "published_at": "2026-12-30T13:21-08:00",
-   "headline": "Saints at Falcons: Bijan Robinson practices in full and says he will play; Drake London limited; Tyler Shough goes on injured reserve; Saints dip to -2.5",
-   "summary": "Good news for Atlanta on Wednesday: RB Bijan Robinson (knee) was a full participant and told reporters he will play Sunday, per ESPN. WR Drake London (concussion) was limited, so he still has to clear the protocol, and TE Kyle Pitts Sr. (foot) was limited. The Falcons also signed QB Daniel Jones from the practice squad to the active roster; his passing line is 222.5 yards. Michael Penix Jr. remains on injured reserve. For the Saints, Tyler Shough (shoulder) was placed on injured reserve, ending his season, and Spencer Rattler starts the rest of the way (passing line 241.5). The market moved toward Atlanta: Saints -3 to -2.5 at DraftKings (all seven books are now -2.5), Saints moneyline -161 to -142, and the total rose from 44.5 to 45.5. Robinson's rushing line is 72.5 yards (-170 to score) and London's receiving line is 72.5. The Saints still have 65% of spread bets and 59% of the dollars. The line opened Falcons -1.5.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "nyg-dal",
-   "type": "QB status",
-   "published_at": "2026-12-30T11:46-08:00",
-   "headline": "Giants at Cowboys: CeeDee Lamb (concussion) misses Wednesday's walkthrough; line slips from Cowboys -3.5 to -3",
-   "summary": "Cowboys WR CeeDee Lamb, still in the concussion protocol, did not take part in Wednesday's walkthrough per ESPN's Todd Archer. Some books have props up for him, but they are voided if he does not play. The Cowboys also listed DT Quinnen Williams (ribs) and LT Tyler Guyton (shoulder) as questionable; TE Luke Schoonmaker (high ankle sprain) is expected to miss the last two games and CB Shavon Revel Jr. had ankle surgery. The spread moved toward the Giants, from Cowboys -3.5 to -3 at DraftKings (FanDuel and bet365 are -2.5, BetRivers still -3.5), and the Cowboys moneyline went from -179 to -160. The Giants have 63% of spread bets and 66% of the dollars. For the Giants, J.J. McCarthy (fractured right thumb) is out and Jameis Winston starts; his passing line went up from 222.5 to 230.5 yards. Coach John Harbaugh said Cam Skattebo is still the starting running back after a lighter workload Monday; his rushing line is 49.5. The total is 53.5, the highest on the board, with 74% of total bets on the under.",
+   "game_id": "phi-sf",
+   "type": "Injury",
+   "published_at": "2026-12-30T16:21-08:00",
+   "headline": "Eagles at 49ers: Eagles WR DeVonta Smith (calf) and DT Jalen Carter (neck/hand) do not practice Wednesday; long Eagles injury list; 49ers still -16.5",
+   "summary": "The Eagles' first report of the week was long. WR DeVonta Smith did not practice because of a calf injury, DT Jalen Carter (neck/hand) also sat out, and WR Darius Cooper (knee) and RB Will Shipley (abdomen) did not practice. LB Jihaad Campbell (neck/hand) was limited. ESPN's feed also lists LT Jordan Mailata, G Landon Dickerson, G Tyler Steen, CB Quinyon Mitchell, CB Kenny Moore II, LB Nolan Smith Jr. and S Marcus Epps as questionable without details. Smith's receiving line is still posted at 49.5 yards; a bet on a player who does not play is voided. Tanner McKee's passing line is 155.5 yards, the lowest on the board. For the 49ers, WRs Deebo Samuel (shoulder) and Mike Evans (Achilles) did not practice Wednesday and neither is ruled out; Kyle Shanahan said he \"doubts\" G Dominick Puni will practice this week, and S Ji'Ayir Brown (groin) sat out. The 49ers are -16.5 at five books, -17 at BetMGM and -17.5 at FanDuel; the moneyline is -1820. 64% of spread bets and 58% of the dollars are on San Francisco. The total is 41.5 and Brock Purdy's passing line is 248.5. Sunday's forecast in Santa Clara is about 55°F with a 79% chance of rain. With a spread this large, check whether San Francisco plans to rest starters.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
    "game_id": "det-chi",
    "type": "Injury",
-   "published_at": "2026-12-30T14:10-08:00",
-   "headline": "Lions at Bears: Jahmyr Gibbs (hip) is not on Wednesday's injury report; Bears list CB Jaylon Johnson and RT Darnell Wright as questionable; line stays Bears -5.5",
-   "summary": "Lions RB Jahmyr Gibbs, who had a hip contusion after Monday night, was not listed on Wednesday's injury report, so he is on track to play; his rushing line is 92.5 yards (-210 to score). RB Isiah Pacheco (ankle) practiced in full. The Lions' offensive line is still thin: LT Penei Sewell and C Cade Mays are on injured reserve, and tackles Larry Borom (ankle) and Kelvin Beachum (triceps) are listed as questionable. Safety Brian Branch was in the concussion protocol after Monday; the feed has no Wednesday update on him. For the Bears, CB Jaylon Johnson (illness), RT Darnell Wright (back) and S Dillon Thieneman (hamstring) are questionable, CB Kyler Gordon (hamstring) is doubtful, RB Kyle Monangai (MCL sprain) is out, and coach Ben Johnson said S Coby Bryant (knee, injured reserve) could \"potentially\" return. The spread has not moved since Tuesday's jump from -3.5: Bears -5.5 at six books, -6.5 at BetRivers. The Lions moneyline drifted from +190 to +196. The public is still on Detroit: 79% of spread bets and 82% of the dollars. Both teams are 12-3. Sunday's forecast in Chicago is about 41°F with gusts near 34 mph.",
+   "published_at": "2026-12-30T16:05-08:00",
+   "headline": "Lions at Bears: Lions S Brian Branch (concussion) does not practice Wednesday; Jahmyr Gibbs is off the injury report; line stays Bears -5.5",
+   "summary": "Lions safety Brian Branch, in the concussion protocol since Monday night, did not take part in Wednesday's walkthrough, and RB Sione Vaki (ribs) also sat out. RB Jahmyr Gibbs (hip) was not on the report, so he is on track to play; his rushing line is 92.5 yards (-220 to score). LB Malcolm Rodriguez (ankle) was designated to return from injured reserve and practiced in full. The Lions' line is still thin: LT Penei Sewell and C Cade Mays are on injured reserve, and tackles Larry Borom (ankle) and Kelvin Beachum (triceps) are questionable. For the Bears, G Jonah Jackson (back) did not practice, CB Clark Phillips III (knee) was limited, and CB Jaylon Johnson (illness) and RT Darnell Wright (back) are listed as questionable. The spread is Bears -5.5 at all seven books this morning (BetRivers came down from -6.5). The Lions moneyline is +199 (was +196). The public is still on Detroit with 82% of spread bets, but its share of the dollars fell from 82% to 76%. Both teams are 12-3. Sunday's forecast in Chicago is about 42°F with gusts near 32 mph.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "sea-car",
+   "type": "Injury",
+   "published_at": "2026-12-30T15:51-08:00",
+   "headline": "Seahawks at Panthers: Zach Charbonnet (concussion) practices in full Wednesday; Seahawks moneyline goes from -184 to -196",
+   "summary": "Seahawks RB Zach Charbonnet, who missed last week with a concussion, practiced in full Wednesday per the team site, a strong sign he will be cleared for Sunday. His props are posted (67.5 rushing yards, -120 to score). RB Emanuel Wilson (shoulder) was limited, and ESPN's feed lists G Quenton Nelson, RT Abraham Lucas and pass rushers DeMarcus Lawrence and Derick Hall as questionable without details, so check Thursday's report. For Carolina, TE Darren Waller (knee) was limited and longtime left tackle Ickey Ekwonu is set to make his 2026 debut at left guard. The Seahawks are still -3.5 at all seven books, but the price moved back toward Seattle overnight: -3.5 now costs -109 (was -103) and the moneyline went from -184 to -196. Seattle has 43% of spread bets and 52% of the dollars. The line opened Seahawks -5.5.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "den-ne",
+   "type": "QB status",
+   "published_at": "2026-12-30T15:09-08:00",
+   "headline": "Broncos at Patriots (Sunday night): Tommy DeVito shows up on the injury report (chest, limited); Rhamondre Stevenson officially limited; Drake Maye still not practicing",
+   "summary": "Wednesday's official Patriots report listed QB Tommy DeVito as limited with a chest injury. He is the expected starter because Drake Maye (fibula) is not practicing this week, so this is worth watching on Thursday and Friday; DraftKings still has DeVito's passing line up at 176.5 yards. RB Rhamondre Stevenson (knee) was officially listed as limited, which is better than the earlier report that he was absent; his rushing line is 63.5 yards. LB Christian Elliss (concussion) did not practice, and ESPN's feed lists RT Morgan Moses as questionable without details. For the Broncos, LB Jonathon Cooper (ankle) was limited and CB Riley Moss is off the report. The spread is unchanged at Broncos -2.5 (-115) at DraftKings and five other books; FanDuel has -3. The public and the money have both moved further toward Denver since Wednesday afternoon: 74% of spread bets (was 66%) and 69% of the dollars (was 56%). The total is still 38.5, but the over now costs -119, a hint it could tick up. The line opened Patriots -2.5. Sunday night forecast: about 29°F with gusts near 27 mph.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "lv-ari",
+   "type": "QB status",
+   "published_at": "2026-12-30T14:31-08:00",
+   "headline": "Raiders at Cardinals: Cardinals TE Trey McBride (knee) limited Wednesday; Maxx Crosby not practicing but \"nearing a return\"",
+   "summary": "Carson Beck starts again for Arizona (passing line 208.5 yards). His top target, TE Trey McBride, was limited Wednesday with a knee injury, per the team site; his receiving line is 59.5 yards. The Cardinals also put G Jon Gaines II (ankle) on injured reserve. For the Raiders, coach Klint Kubiak said DE Maxx Crosby (shoulder) would not practice Wednesday but is nearing a return, and RB Mike Washington Jr. and TE Ian Thomas are both still in the concussion protocol and did not practice. Fernando Mendoza's passing line is 239.5 and Brock Bowers' receiving line is 86.5. DraftKings and BetMGM came back from Raiders -6 to -5.5, so all seven books now agree on -5.5; the Raiders moneyline is -264. The Raiders have 75% of spread bets and 82% of the dollars. The line opened Raiders -1.5. Update 7:00 AM Thursday: DraftKings, BetMGM and Caesars are back to Raiders -6; the other four books are -5.5. Cardinals backup QB Kedon Slovis (chest) was estimated as a non-participant Wednesday.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -92,38 +92,11 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "lv-ari",
+   "game_id": "buf-mia",
    "type": "QB status",
-   "published_at": "2026-12-30T14:31-08:00",
-   "headline": "Raiders at Cardinals: Cardinals TE Trey McBride (knee) limited Wednesday; Maxx Crosby not practicing but \"nearing a return\"; line back to Raiders -5.5",
-   "summary": "Carson Beck starts again for Arizona (passing line 208.5 yards). His top target, TE Trey McBride, was limited Wednesday with a knee injury, per the team site; his receiving line is 59.5 yards. The Cardinals also put G Jon Gaines II (ankle) on injured reserve. For the Raiders, coach Klint Kubiak said DE Maxx Crosby (shoulder) would not practice Wednesday but is nearing a return, and RB Mike Washington Jr. and TE Ian Thomas are both still in the concussion protocol and did not practice. Fernando Mendoza's passing line is 239.5 and Brock Bowers' receiving line is 86.5. DraftKings and BetMGM came back from Raiders -6 to -5.5, so all seven books now agree on -5.5; the Raiders moneyline is -264. The Raiders have 75% of spread bets and 82% of the dollars. The line opened Raiders -1.5.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "sea-car",
-   "type": "Injury",
-   "published_at": "2026-12-30T12:45-08:00",
-   "headline": "Seahawks at Panthers: Zach Charbonnet (concussion) expected to practice Wednesday; Panthers to play Ickey Ekwonu at left guard in his season debut",
-   "summary": "Mike Macdonald said RB Zach Charbonnet, who missed last week with a concussion, was expected to practice in some capacity Wednesday. That is a step forward but he still has to clear the protocol. His props are posted (67.5 rushing yards, -120 to score) and would be voided if he does not play. For Carolina, longtime left tackle Ickey Ekwonu will make his 2026 debut Sunday at a new position, left guard, per ESPN. The Seahawks are still -3.5 at all seven books, but the price on Seattle got a little cheaper (-105 to -103) and the Panthers +3.5 now costs -117. Bets are split almost evenly (49% on Seattle) with 58% of the dollars on the Seahawks. The line opened Seahawks -5.5.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "lar-tb",
-   "type": "Injury",
-   "published_at": "2026-12-30T13:01-08:00",
-   "headline": "Rams at Buccaneers: Davante Adams will not practice this week; Rams backup QB Stetson Bennett suspended; Bucs put S Antoine Winfield Jr. on injured reserve",
-   "summary": "Sean McVay said Wednesday that WR Davante Adams (hamstring, injured reserve) will not practice this week, so he is not expected to play Sunday. The NFL suspended Rams backup QB Stetson Bennett IV for the final two games for violating the performance-enhancing substance policy; rookie Ty Simpson becomes Matthew Stafford's backup. That only matters if Stafford gets hurt. DE Myles Garrett (knee) was listed as not practicing in the Rams' walkthrough, though the team is optimistic he plays, and TE Colby Parkinson (hip) was limited. The Buccaneers placed S Antoine Winfield Jr. (ankle) and LB Josiah Trotter (ACL) on injured reserve, and RB Bucky Irving (ankle/personal) was absent again. Sean Tucker is priced as the lead back (76.5 rushing yards). The lines did not move: Rams -3.5, total 40.5 (it opened 48.5), Baker Mayfield's passing line 190.5. The Rams have 73% of spread bets and 76% of the dollars.",
-   "source_name": "ESPN NFL injuries",
-   "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "phi-sf",
-   "type": "Injury",
-   "published_at": "2026-12-30T11:38-08:00",
-   "headline": "Eagles at 49ers: Deebo Samuel (shoulder) and Mike Evans (Achilles) do not practice Wednesday; total ticks up to 41.5",
-   "summary": "Kyle Shanahan said WRs Deebo Samuel (shoulder) and Mike Evans (Achilles), who both missed last week's loss to the Chiefs, would not practice Wednesday. Neither is ruled out. Books have touchdown prices up for both (Evans is +110 at DraftKings) but no receiving-yards line for either; any bet on a player who sits is voided. WR De'Zhaun Stribling (ankle) had his practice window opened, and DE Romello Height (MCL) went on injured reserve. For the Eagles, WR DeVonta Smith was not seen during the open part of practice (no reason given), and WR Darius Cooper (knee) and RB Will Shipley (oblique) were also absent; Tanner McKee's passing line is 153.5 yards, the lowest on the board. Coach Nick Sirianni declined to say whether he has assurances about his job. The 49ers are still -16.5 (FanDuel -17.5); the total moved from 40.5 to 41.5 and Brock Purdy's passing line from 241.5 to 247.5. Sunday's forecast in Santa Clara is about 54°F with an 87% chance of rain. With a spread this large, check later in the week whether San Francisco plans to rest starters.",
+   "published_at": "2026-12-30T13:40-08:00",
+   "headline": "Bills at Dolphins: spread drops from Bills -17.5 to -15.5; DJ Moore and Dawson Knox sit out Wednesday, Kyle McCord's passing line rises",
+   "summary": "DraftKings cut the Bills from -17.5 to -15.5 between the morning and afternoon pulls; the other six books are at -16.5. The Bills' first practice report (a walkthrough) had WR DJ Moore (knee) and TE Dawson Knox (ankle) not taking part and TE Dalton Kincaid (hip) limited; LBs Greg Rousseau (knee) and Terrel Bernard (chest) are listed as questionable, and WR Joshua Palmer will not come off injured reserve this week. For Miami, Malik Willis is on injured reserve and will have core muscle surgery, so Kyle McCord is expected to start; his passing line climbed from 171.5 to 180.5 yards. RB Ollie Gordon II (ankle) was limited. Oddly, the Bills moneyline got more expensive (-1300 to -1420) even as the spread shrank. The Bills have 68% of spread bets and 74% of the dollars. The line opened at 7.5. With a spread this big in Week 17, check whether the 13-2 Bills plan to rest starters; nothing in the feeds says so yet.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
@@ -137,40 +110,22 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "ind-cle",
+   "game_id": "no-atl",
    "type": "QB status",
-   "published_at": "2026-12-26T17:51-08:00",
-   "headline": "Colts at Browns: Anthony Richardson will start again for Indianapolis",
-   "summary": "Colts coach Shane Steichen said after Saturday's 41-23 loss to the Bengals that Anthony Richardson will start in Cleveland. His passing line is 172.5 yards (176.5 Wednesday morning); Shedeur Sanders' is 217.5 for the Browns after he threw for 232 in an overtime loss to the Ravens. WR Alec Pierce (heel) is on injured reserve and LT Bernhard Raimann (hip) is now out for the season. The favorite has flipped since the open, from Colts -2.5 to Browns -6, and 72% of spread bets are on Cleveland.",
+   "published_at": "2026-12-30T13:21-08:00",
+   "headline": "Saints at Falcons: Bijan Robinson practices in full and says he will play; Drake London limited; Tyler Shough goes on injured reserve; Saints dip to -2.5",
+   "summary": "Good news for Atlanta on Wednesday: RB Bijan Robinson (knee) was a full participant and told reporters he will play Sunday, per ESPN. WR Drake London (concussion) was limited, so he still has to clear the protocol, and TE Kyle Pitts Sr. (foot) was limited. The Falcons also signed QB Daniel Jones from the practice squad to the active roster; his passing line is 222.5 yards. Michael Penix Jr. remains on injured reserve. For the Saints, Tyler Shough (shoulder) was placed on injured reserve, ending his season, and Spencer Rattler starts the rest of the way (passing line 241.5). The market moved toward Atlanta: Saints -3 to -2.5 at DraftKings (all seven books are now -2.5), Saints moneyline -161 to -142, and the total rose from 44.5 to 45.5. Robinson's rushing line is 72.5 yards (-170 to score) and London's receiving line is 72.5. The Saints still have 65% of spread bets and 59% of the dollars. The line opened Falcons -1.5.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "lv-ari",
+   "game_id": "lar-tb",
    "type": "Injury",
-   "published_at": "2026-12-29T16:02-08:00",
-   "headline": "Raiders at Cardinals: Raiders put TE Michael Mayer and C Tyler Linderbaum on injured reserve; Cardinals fire their GM",
-   "summary": "The Raiders placed TE Michael Mayer (knee) and C Tyler Linderbaum (biceps) on injured reserve Tuesday, per ESPN's Ryan McFadden. Losing the starting center matters for the run game and pass protection. Brock Bowers' receiving line jumped from 72.5 to 87.5 yards after the move and is 86.5 now. Arizona fired general manager Monti Ossenfort on Tuesday after a 19-47 record in four seasons; coach Mike LaFleur said Wednesday he was not surprised. The spread touched Raiders -6 on Wednesday morning and is back to -5.5 at all seven books.",
+   "published_at": "2026-12-30T13:01-08:00",
+   "headline": "Rams at Buccaneers: Davante Adams will not practice this week; Rams backup QB Stetson Bennett suspended; Bucs put S Antoine Winfield Jr. on injured reserve",
+   "summary": "Sean McVay said Wednesday that WR Davante Adams (hamstring, injured reserve) will not practice this week, so he is not expected to play Sunday. The NFL suspended Rams backup QB Stetson Bennett IV for the final two games for violating the performance-enhancing substance policy; rookie Ty Simpson becomes Matthew Stafford's backup. That only matters if Stafford gets hurt. DE Myles Garrett (knee) was listed as not practicing in the Rams' walkthrough, though the team is optimistic he plays, and TE Colby Parkinson (hip) was limited. The Buccaneers placed S Antoine Winfield Jr. (ankle) and LB Josiah Trotter (ACL) on injured reserve, and RB Bucky Irving (ankle/personal) was absent again. Sean Tucker is priced as the lead back (76.5 rushing yards). The lines did not move: Rams -3.5, total 40.5 (it opened 48.5), Baker Mayfield's passing line 190.5. The Rams have 73% of spread bets and 76% of the dollars.",
    "source_name": "ESPN NFL injuries",
    "source_url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "game_id": "nyg-dal",
-   "type": "QB status",
-   "published_at": "2026-12-30T06:53-08:00",
-   "headline": "Giants at Cowboys: Giants looking at adding a quarterback, Aaron Rodgers among the names; Jameis Winston still the starter Sunday",
-   "summary": "A source told ESPN on Wednesday morning that the Giants are considering all options to add another quarterback after J.J. McCarthy's fractured thumb, and Aaron Rodgers is among them. As of Wednesday afternoon nothing has been reported as signed, and Jameis Winston is still the announced starter for Sunday; DraftKings has his passing line at 230.5 yards. The spread is now Cowboys -3 (it was -3.5 in the morning).",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
-  },
-  {
-   "game_id": "league",
-   "type": "Line move",
-   "published_at": "2026-12-30T14:50-08:00",
-   "headline": "Wednesday afternoon line check: Browns to -6, Bengals to -11.5, Bills down to -15.5, Saints and Cowboys both drop half a point; four totals tick up",
-   "summary": "Changes on DraftKings between the 7:00 AM and 2:50 PM PT Wednesday pulls. Spreads: Browns -4.5 to -6 over the Colts; Bengals -10.5 to -11.5 over the Ravens; Bills -17.5 to -15.5 at Miami; Saints -3 to -2.5 at Atlanta; Cowboys -3.5 to -3 over the Giants; Raiders -6 back to -5.5 at Arizona. Totals: Vikings-Jets 37.5 to 38.5, Steelers-Titans 37.5 to 38.5, Saints-Falcons 44.5 to 45.5, Eagles-49ers 40.5 to 41.5. Moneylines: Chiefs -377 to -404, Jaguars -294 to -305, Browns -236 to -271, Cowboys -179 to -160, Saints -161 to -142. The other ten spreads did not change line. Most of these moves line up with Wednesday's practice reports and roster news, covered game by game below.",
-   "source_name": "Action Network NFL odds",
-   "source_url": "https://www.actionnetwork.com/nfl/odds"
   },
   {
    "game_id": "ind-cle",
@@ -182,13 +137,58 @@
    "source_url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "game_id": "hou-gb",
-   "type": "Public vs sharp money",
-   "published_at": "2026-12-30T14:50-08:00",
-   "headline": "Texans at Packers (Monday): spread dollars now split 50-50 with 68% of bets on Green Bay; Packers put G Aaron Banks on injured reserve",
-   "summary": "The lean toward Houston among bigger bets keeps shrinking. The Texans had 59% of the spread dollars on Tuesday afternoon, 52% on Wednesday morning and 50% now, on 32% of the bets. That still means the average Texans bet is larger than the average Packers bet, but it is no longer a clear signal. The spread has not moved (Packers -3.5 at all seven books); the Texans moneyline is +146 at DraftKings and as high as +168 at FanDuel. The total is 41.5, with 68% of total dollars on the under. The Packers placed G Aaron Banks (undisclosed) on injured reserve Wednesday. These teams do not have to file a practice report until Thursday because the game is Monday. Forecast at Lambeau: about 37°F, wind near 19 mph with gusts up to 36, and a 29% chance of rain or snow; that is five days out and will change. Percentages come from bets tracked in Action Network's app, not the whole market.",
-   "source_name": "Action Network public betting",
-   "source_url": "https://www.actionnetwork.com/nfl/public-betting"
+   "game_id": "kc-lac",
+   "type": "Injury",
+   "published_at": "2026-12-30T11:53-08:00",
+   "headline": "Chiefs at Chargers (Saturday): WR Xavier Worthy (shoulder) does not practice Wednesday",
+   "summary": "Xavier Worthy (left shoulder) was not taking part in Wednesday's practice, per the Kansas City Star, as Andy Reid had said. With the game on Saturday he has two practices left; books still have props up for him, which are voided if he sits. For the Chargers, WR Tre' Harris (back) was limited again, LT Rashawn Slater (ankle) will not return this season, and FB Alec Ingold, WR Brenen Thompson and QB Trey Lance cannot come off injured reserve because the team has used all of its return slots. The spread is still Chiefs -7.5 at all seven books; the moneyline went from -377 back to -404. 81% of spread bets and 81% of the dollars are on Kansas City. Patrick Mahomes' passing line is 238.5 yards (was 240.5), Justin Herbert's is 214.5 (was 217.5) and Travis Kelce's receiving line is 55.5. Update 7:00 AM Thursday: the Chiefs moneyline is -399, the spread is still -7.5 everywhere, and Kansas City has 81% of spread bets and 74% of the dollars; Mahomes' passing line is 240.5 and Herbert's 215.5.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "min-nyj",
+   "type": "QB status",
+   "published_at": "2026-12-30T09:06-08:00",
+   "headline": "Vikings at Jets: Geno Smith (MCL sprain) listed as limited Wednesday; still no Jets passing line, total up to 38.5",
+   "summary": "Jets coach Aaron Glenn said Geno Smith (low-grade MCL sprain) would be listed as limited in Wednesday's walkthrough, the first sign he has a chance to play Sunday. No starter has been named. Rookie Cade Klubnik replaced him last week and threw for 260 yards and two touchdowns in the 34-0 win over the Patriots. As of 2:50 PM PT Wednesday there is still no Jets passing-yards line at DraftKings for either quarterback, so the book is still waiting. The total moved up from 37.5 to 38.5 at DraftKings (FanDuel, BetMGM and Caesars are also 38.5; bet365 and BetRivers are 37.5). The spread is still Vikings -4.5 but the price on Minnesota got cheaper, from -109 to +100 (even money), which means the book is taking more interest in the Jets +4.5 (now -120); BetMGM and Fanatics are down to -4. The Vikings still have 56% of spread bets and 68% of the dollars. Kirk Cousins' passing line is 235.5 (was 231.5). Jets C Josh Myers (knee) is questionable. Sunday's forecast in East Rutherford is about 41°F with gusts near 20 mph.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "nyg-dal",
+   "type": "QB status",
+   "published_at": "2026-12-30T06:53-08:00",
+   "headline": "Giants at Cowboys: Giants looking at adding a quarterback, Aaron Rodgers among the names; Jameis Winston still the starter Sunday",
+   "summary": "A source told ESPN on Wednesday morning that the Giants are considering all options to add another quarterback after J.J. McCarthy's fractured thumb, and Aaron Rodgers is among them. As of Thursday morning nothing has been reported as signed in the feeds we pull, and Jameis Winston is still the expected starter for Sunday; books have his passing line posted.",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
+  },
+  {
+   "game_id": "lv-ari",
+   "type": "Injury",
+   "published_at": "2026-12-29T16:02-08:00",
+   "headline": "Raiders at Cardinals: Raiders put TE Michael Mayer and C Tyler Linderbaum on injured reserve; Cardinals fire their GM",
+   "summary": "The Raiders placed TE Michael Mayer (knee) and C Tyler Linderbaum (biceps) on injured reserve Tuesday, per ESPN's Ryan McFadden. Losing the starting center matters for the run game and pass protection. Brock Bowers' receiving line jumped from 72.5 to 87.5 yards after the move and is 86.5 now. Arizona fired general manager Monti Ossenfort on Tuesday after a 19-47 record in four seasons; coach Mike LaFleur said Wednesday he was not surprised. The spread touched Raiders -6 on Wednesday morning and is back to -5.5 at all seven books.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "game_id": "league",
+   "type": "Other",
+   "published_at": "2026-12-29T07:00-08:00",
+   "headline": "Week 16 recap: Lions beat the Giants 17-10 on Monday night; the board has moved to Week 17",
+   "summary": "The Lions won 17-10. The last spread on this board before kickoff was Lions -7 (2:57 PM PT Monday), so bets at that number were a push and refunded, and the game stayed well under the 50.5 total. Across Week 16, 13 of 16 games finished under the total shown on this board. Other results that matter this week: the Jets beat the Patriots 34-0, the Commanders upset the Vikings 17-10 as 7-point underdogs, the Chiefs beat the 49ers 20-9 and the Panthers won 16-6 in Pittsburgh. The board now shows all 16 Week 17 games (Thursday Dec 31 to Monday Jan 4). No teams are on bye. Official practice reports start Wednesday (the Thursday teams, Ravens and Bengals, began Tuesday), so injury statuses below are early-week reports, not final designations.",
+   "source_name": "ESPN NFL scoreboard",
+   "source_url": "https://www.espn.com/nfl/scoreboard/_/week/16/year/2026/seasontype/2"
+  },
+  {
+   "game_id": "ind-cle",
+   "type": "QB status",
+   "published_at": "2026-12-26T17:51-08:00",
+   "headline": "Colts at Browns: Anthony Richardson will start again for Indianapolis",
+   "summary": "Colts coach Shane Steichen said after Saturday's 41-23 loss to the Bengals that Anthony Richardson will start in Cleveland. His passing line is 172.5 yards (176.5 Wednesday morning); Shedeur Sanders' is 217.5 for the Browns after he threw for 232 in an overtime loss to the Ravens. WR Alec Pierce (heel) is on injured reserve and LT Bernhard Raimann (hip) is now out for the season. The favorite has flipped since the open, from Colts -2.5 to Browns -6, and 72% of spread bets are on Cleveland.",
+   "source_name": "ESPN NFL injuries",
+   "source_url": "https://www.espn.com/nfl/injuries"
   }
  ]
 }
